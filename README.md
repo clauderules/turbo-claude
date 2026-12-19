@@ -6,7 +6,7 @@
 ![Rules](https://img.shields.io/badge/rules-122-orange)
 ![MCP Servers](https://img.shields.io/badge/mcp%20servers-49536-blue)
 ![Skills](https://img.shields.io/badge/skills-10-green)
-![Last synced](https://img.shields.io/badge/last%20synced-2026--12--18-lightgrey)
+![Last synced](https://img.shields.io/badge/last%20synced-2026--12--19-lightgrey)
 
 ---
 
@@ -55,77 +55,77 @@ CLAUDE.md rules tell Claude Code how to behave in your project — coding conven
 | [Obsidian Wechat Converter CLAUDE.md](https://clauderules.net/rules/obsidian-wechat-converter-claude-md) | Obsidian 微信公众号排版插件。支持 Markdown 转公众号样式、一键同步草稿箱、本地图片自动上传、完美支持 LaTeX 数学公式 (SVG)、支持标点符号中文标准化处理。让技术写作回归纯粹。 |
 | [Quickwit CLAUDE.md](https://clauderules.net/rules/quickwit-claude-md) | Cloud-native search engine for observability. An open-source alternative to Datadog, Elasticsearch, Loki, and Tempo. |
 | [Rego CLAUDE.md](https://clauderules.net/rules/rego-claude-md) | ReGo provides a robust foundation for inter-service operations with dedicated service clients and helper functions. |
-| [Interpreted Context Methdology CLAUDE.md](https://clauderules.net/rules/interpreted-context-methdology-claude-md) | Folder structure as agent architecture.  ICM replaces framework-level orchestration with filesystem structure. |
 | [Helm Charts CLAUDE.md](https://clauderules.net/rules/helm-charts-claude-md) | Helm Charts for various Applications |
+| [Interpreted Context Methdology CLAUDE.md](https://clauderules.net/rules/interpreted-context-methdology-claude-md) | Folder structure as agent architecture.  ICM replaces framework-level orchestration with filesystem structure. |
 | [Llm Driven System Design CLAUDE.md](https://clauderules.net/rules/llm-driven-system-design-claude-md) | Collection of the system designs driven by LLMs |
 | [Polyphony CLAUDE.md](https://clauderules.net/rules/polyphony-claude-md) | Repo-native AI orchestration engine — connects issue trackers (GitHub, GitLab, Linear, webhooks) to coding agents (Claude, Codex, Copilot, Pi) with isolated wor |
 | [Lightning Mpp Sdk CLAUDE.md](https://clauderules.net/rules/lightning-mpp-sdk-claude-md) | Lightning MPP SDK |
 | [Open Mist CLAUDE.md](https://clauderules.net/rules/open-mist-claude-md) | 破雾、寻光 |
+| [Q Skills CLAUDE.md](https://clauderules.net/rules/q-skills-claude-md) | End-to-end skills for academic writing, data analysis, teaching, and research communication. |
 | [Nexent CLAUDE.md](https://clauderules.net/rules/nexent-claude-md) | Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestr |
 | [Agents Js CLAUDE.md](https://clauderules.net/rules/agents-js-claude-md) | Build realtime multimodal AI agents with Node.js |
-| [Opentrace CLAUDE.md](https://clauderules.net/rules/opentrace-claude-md) | OpenTrace is a knowledge graph platform that maps system architecture, code structure, and service relationships giving you a visual, queryable map of how your |
-| [Q Skills CLAUDE.md](https://clauderules.net/rules/q-skills-claude-md) | End-to-end skills for academic writing, data analysis, teaching, and research communication. |
 | [Go Util CLAUDE.md](https://clauderules.net/rules/go-util-claude-md) | 一些自用的go工具 |
+| [Opentrace CLAUDE.md](https://clauderules.net/rules/opentrace-claude-md) | OpenTrace is a knowledge graph platform that maps system architecture, code structure, and service relationships giving you a visual, queryable map of how your |
 | [PocketWatch CLAUDE.md](https://clauderules.net/rules/pocketwatch-claude-md) | CLAUDE.md for the PocketWatch project (TypeScript). |
-| [Spec To Agents CLAUDE.md](https://clauderules.net/rules/spec-to-agents-claude-md) | A multi-agent event planning workflow built with Microsoft Agent Framework - combining Semantic Kernel's enterprise orchestration with AutoGen's multi-agent pat |
 | [Llm Trader CLAUDE.md](https://clauderules.net/rules/llm-trader-claude-md) | Autonomous AI-powered stock trading agent with multi-model support (GPT-4o, Claude, Gemini) and Alpaca paper trading integration |
+| [Spec To Agents CLAUDE.md](https://clauderules.net/rules/spec-to-agents-claude-md) | A multi-agent event planning workflow built with Microsoft Agent Framework - combining Semantic Kernel's enterprise orchestration with AutoGen's multi-agent pat |
 | [Workos Python CLAUDE.md](https://clauderules.net/rules/workos-python-claude-md) | Official Python SDK for interacting with the WorkOS API |
 | [Flxify CLAUDE.md](https://clauderules.net/rules/flxify-claude-md) | Flxify is a Swiss Army knife for developers — a lightweight, privacy-first text transformation tool built with no frameworks and zero external dependencies. |
+| [Dataops Observability Agents CLAUDE.md](https://clauderules.net/rules/dataops-observability-agents-claude-md) | DataOps Observability Integration Agents are part of DataKitchen's Open Source Data Observability. They connect to various ETL, ELT, BI, data science, data visu |
 | [CCProxy CLAUDE.md](https://clauderules.net/rules/ccproxy-claude-md) | 🌾 🥳 🌋 🏰 🌅 🌕 Claude Code Proxy 🌖 🌔 🌈 🏆 👑 |
 | [Blog CLAUDE.md](https://clauderules.net/rules/blog-claude-md) | CLAUDE.md for the Blog project (Python). |
-| [Dataops Observability Agents CLAUDE.md](https://clauderules.net/rules/dataops-observability-agents-claude-md) | DataOps Observability Integration Agents are part of DataKitchen's Open Source Data Observability. They connect to various ETL, ELT, BI, data science, data visu |
+| [Aptos Docs CLAUDE.md](https://clauderules.net/rules/aptos-docs-claude-md) | Documentation for the Aptos Blockchain |
 | [Agentapi Proxy CLAUDE.md](https://clauderules.net/rules/agentapi-proxy-claude-md) | Proxy and Process Provisioner for coder/agentapi |
 | [Slicc CLAUDE.md](https://clauderules.net/rules/slicc-claude-md) | A browser-native AI agent (claw) for everyone that loves ice cream |
-| [Aptos Docs CLAUDE.md](https://clauderules.net/rules/aptos-docs-claude-md) | Documentation for the Aptos Blockchain |
 | [Strava CLI CLAUDE.md](https://clauderules.net/rules/strava-cli-claude-md) | Agent-first CLI for the Strava API |
 | [LabelU CLAUDE.md](https://clauderules.net/rules/labelu-claude-md) | Open-source multimodal data annotation platform with AI auto-annotation support. |
-| [Nanoclaw CLAUDE.md](https://clauderules.net/rules/nanoclaw-claude-md) | A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has |
 | [Claude Code Webui CLAUDE.md](https://clauderules.net/rules/claude-code-webui-claude-md) | Web-based interface for Claude CLI with streaming chat responses |
+| [Nanoclaw CLAUDE.md](https://clauderules.net/rules/nanoclaw-claude-md) | A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has |
 | [Tapo CLAUDE.md](https://clauderules.net/rules/tapo-claude-md) | 🦀 Rust API, 🐍 Python API, and 🤖 MCP Server for TP-Link Tapo smart devices |
+| [Awesome PHM Paper Agent CLAUDE.md](https://clauderules.net/rules/awesome-phm-paper-agent-claude-md) | APPA |
 | [Trivy Plugin Zarf CLAUDE.md](https://clauderules.net/rules/trivy-plugin-zarf-claude-md) | a plugin for scanning images contained in a Zarf package |
 | [Aphex CLAUDE.md](https://clauderules.net/rules/aphex-claude-md) | A modern, extensible headless CMS built with SvelteKit, featuring a portable core package, database/storage agnostic adapters, and a Sanity-inspired admin inter |
-| [Awesome PHM Paper Agent CLAUDE.md](https://clauderules.net/rules/awesome-phm-paper-agent-claude-md) | APPA |
 | [Fog CLAUDE.md](https://clauderules.net/rules/fog-claude-md) | Tool for managing your CloudFormation |
 | [Bitsandbytes CLAUDE.md](https://clauderules.net/rules/bitsandbytes-claude-md) | Accessible large language models via k-bit quantization for PyTorch. |
 | [Anytype CLI CLAUDE.md](https://clauderules.net/rules/anytype-cli-claude-md) | A command-line interface for interacting with Anytype. |
 | [Ggsql CLAUDE.md](https://clauderules.net/rules/ggsql-claude-md) | A SQL extension for declarative data visualisation based on the Grammar of Graphics. |
 | [Experimental Psychology CLAUDE.md](https://clauderules.net/rules/experimental-psychology-claude-md) | Course materials for PSYC 11: Laboratory in Psychological Science, Dartmouth College (Instructor: Jeremy Manning) |
-| [Cc Plugin Catalog CLAUDE.md](https://clauderules.net/rules/cc-plugin-catalog-claude-md) | Static site generator for Claude Code Plugin Marketplace repositories |
 | [Unity Explorer CLAUDE.md](https://clauderules.net/rules/unity-explorer-claude-md) | Unity Explorer is the official desktop client implementation for Decentraland 2.0, allowing users to explore and interact with the Decentraland metaverse using |
+| [Cc Plugin Catalog CLAUDE.md](https://clauderules.net/rules/cc-plugin-catalog-claude-md) | Static site generator for Claude Code Plugin Marketplace repositories |
 | [Terraform Cloud Mcp CLAUDE.md](https://clauderules.net/rules/terraform-cloud-mcp-claude-md) | A Model Context Protocol (MCP) server that integrates AI assistants with the Terraform Cloud API, allowing you to manage your infrastructure through natural con |
-| [MacDirStat CLAUDE.md](https://clauderules.net/rules/macdirstat-claude-md) | Free, open-source disk space analyzer for macOS. WinDirStat for Mac in 2026. Interactive treemap visualization, fast BSD-level scanning, native SwiftUI app. Fin |
 | [BYAN CLAUDE.md](https://clauderules.net/rules/byan-claude-md) | Des agent IA mais intelligent qui respect toute les bonne pratique de conception |
+| [MacDirStat CLAUDE.md](https://clauderules.net/rules/macdirstat-claude-md) | Free, open-source disk space analyzer for macOS. WinDirStat for Mac in 2026. Interactive treemap visualization, fast BSD-level scanning, native SwiftUI app. Fin |
 | [Roo Logger CLAUDE.md](https://clauderules.net/rules/roo-logger-claude-md) | An MCP server for logging activity in Roo Code/Cline. |
 | [Beyond Scale Language Data Diversity CLAUDE.md](https://clauderules.net/rules/beyond-scale-language-data-diversity-claude-md) | CLAUDE.md for the Beyond Scale Language Data Diversity project (Python). |
-| [KnowSeams CLAUDE.md](https://clauderules.net/rules/knowseams-claude-md) | Fast, accurate sentence detection for English narrative with proper dialog handling. |
 | [Yaml Serde CLAUDE.md](https://clauderules.net/rules/yaml-serde-claude-md) | Strongly typed YAML library for Rust |
+| [KnowSeams CLAUDE.md](https://clauderules.net/rules/knowseams-claude-md) | Fast, accurate sentence detection for English narrative with proper dialog handling. |
 | [Linkedrecords CLAUDE.md](https://clauderules.net/rules/linkedrecords-claude-md) | A BaaS (Backend-as-a-Service) solution for web applications, inspired by the flexible nature of triplestores. Featuring real-time collaboration and serverless a |
 | [Iam Policy Validator CLAUDE.md](https://clauderules.net/rules/iam-policy-validator-claude-md) | ⚡ Stop IAM misconfigurations before they become breaches — Catch overprivileged permissions, dangerous wildcards, and policy errors before deployment. |
 | [Deltio CLAUDE.md](https://clauderules.net/rules/deltio-claude-md) | A Google Cloud Pub/Sub emulator alternative, written in Rust. |
 | [Humanize CLAUDE.md](https://clauderules.net/rules/humanize-claude-md) | CLAUDE.md for the Humanize project (Python). |
 | [Authorizer CLAUDE.md](https://clauderules.net/rules/authorizer-claude-md) | Your data, your control. Fully open source, authentication and authorization. No lock-ins.  Deployment in Railway in 120 seconds \|\| Spin a docker image as a mic |
-| [Repo Posts CLAUDE.md](https://clauderules.net/rules/repo-posts-claude-md) | CLAUDE.md for the Repo Posts project (Python). |
 | [Autopus Adk CLAUDE.md](https://clauderules.net/rules/autopus-adk-claude-md) | Autopus-ADK is of the agents, by the agents. for the agents. Multi-model orchestration (consensus/pipeline/debate/fastest). Architecture-as-Code, Lore decision |
 | [Ag Ui 4j CLAUDE.md](https://clauderules.net/rules/ag-ui-4j-claude-md) | AG-UI 4 Java |
+| [Repo Posts CLAUDE.md](https://clauderules.net/rules/repo-posts-claude-md) | CLAUDE.md for the Repo Posts project (Python). |
 | [Thepopebot CLAUDE.md](https://clauderules.net/rules/thepopebot-claude-md) | The Pope Bot is an autonomous AI agent that you can configure and build to do just about anything you want, all day, everyday, 24/7. |
 | [Braintree Web CLAUDE.md](https://clauderules.net/rules/braintree-web-claude-md) | A suite of tools for integrating Braintree in the browser |
 | [Llmitm V2 CLAUDE.md](https://clauderules.net/rules/llmitm-v2-claude-md) | Autonomous pentesting agent — Claude Code Hackathon (Feb 10-16, 2026). The LLM builds the automation that replaces itself. |
-| [Remilama CLAUDE.md](https://clauderules.net/rules/remilama-claude-md) | Realtime online document review system |
-| [Prql CLAUDE.md](https://clauderules.net/rules/prql-claude-md) | PRQL is a modern language for transforming data — a simple, powerful, pipelined SQL replacement |
 | [Context Creator CLAUDE.md](https://clauderules.net/rules/context-creator-claude-md) | A high-performance Rust CLI for optimizing context engineering in agentic programming. |
 | [Atlcli CLAUDE.md](https://clauderules.net/rules/atlcli-claude-md) | A blazingly fast CLI for Atlassian products. Sync Confluence pages as markdown, manage Jira issues from your terminal. |
+| [Remilama CLAUDE.md](https://clauderules.net/rules/remilama-claude-md) | Realtime online document review system |
+| [Prql CLAUDE.md](https://clauderules.net/rules/prql-claude-md) | PRQL is a modern language for transforming data — a simple, powerful, pipelined SQL replacement |
 | [Dspy Demo CLAUDE.md](https://clauderules.net/rules/dspy-demo-claude-md) | CLAUDE.md for the Dspy Demo project (Python). |
 | [PHM Vibench CLAUDE.md](https://clauderules.net/rules/phm-vibench-claude-md) | CLAUDE.md for the PHM Vibench project (Jupyter Notebook). |
 | [Vigiles CLAUDE.md](https://clauderules.net/rules/vigiles-claude-md) | CLAUDE.md for the Vigiles project (TypeScript). |
-| [Stratal CLAUDE.md](https://clauderules.net/rules/stratal-claude-md) | A modular framework for building Cloudflare Workers with dependency injection, OpenAPI documentation, queues, cron jobs, and more. |
 | [TORCH Glare CLAUDE.md](https://clauderules.net/rules/torch-glare-claude-md) | An open-source React UI library featuring accessible, elegant components — seamlessly styled with Tailwind CSS and fully extensible. |
+| [Stratal CLAUDE.md](https://clauderules.net/rules/stratal-claude-md) | A modular framework for building Cloudflare Workers with dependency injection, OpenAPI documentation, queues, cron jobs, and more. |
 | [Lula CLAUDE.md](https://clauderules.net/rules/lula-claude-md) | A tool for managing compliance as code in your GitHub repositories. :unicorn: |
 | [Elics CLAUDE.md](https://clauderules.net/rules/elics-claude-md) | lightweight, flexible ECS for web games |
 | [AI Tools CLAUDE.md](https://clauderules.net/rules/ai-tools-claude-md) | A collection of tools for Claude Code to operate more efficiently |
 | [VibeHub CLAUDE.md](https://clauderules.net/rules/vibehub-claude-md) | A macOS app that brings a Dynamic Island-style overlay for monitoring Claude Code and OpenCode CLI sessions. A claude island fork |
 | [AppClaw CLAUDE.md](https://clauderules.net/rules/appclaw-claude-md) | AI-powered mobile automation agent — describe what you want in plain English, AppClaw reads the screen, reasons, and acts. LLM-agnostic, open-source, zero telem |
-| [Pkg To Jsr CLAUDE.md](https://clauderules.net/rules/pkg-to-jsr-claude-md) | Zero-config tool that generates jsr.json from package.json |
 | [GitHub Store CLAUDE.md](https://clauderules.net/rules/github-store-claude-md) | 🩵 A free, open-source app store for GitHub releases — browse, discover, and install apps with one click. Powered by Kotlin and Compose Multiplatform for Androi |
+| [Pkg To Jsr CLAUDE.md](https://clauderules.net/rules/pkg-to-jsr-claude-md) | Zero-config tool that generates jsr.json from package.json |
 | [Oh My Toong Playground CLAUDE.md](https://clauderules.net/rules/oh-my-toong-playground-claude-md) | CLAUDE.md for the Oh My Toong Playground project (TypeScript). |
 | [Aios CLAUDE.md](https://clauderules.net/rules/aios-claude-md) | AIOS — AI Operating System. A 5-layer AI OS that wraps around any business: Context, Data, Intelligence, Automation, Build. |
 | [Markdown Flow CLAUDE.md](https://clauderules.net/rules/markdown-flow-claude-md) | MarkdownFlow extends standard Markdown with AI to create personalized, interactive documents. Tagline: "Write Once, Deliver Personally" |
@@ -134,8 +134,8 @@ CLAUDE.md rules tell Claude Code how to behave in your project — coding conven
 | [Laravel Dynamodb CLAUDE.md](https://clauderules.net/rules/laravel-dynamodb-claude-md) | A DynamoDB based Eloquent model and Query builder for Laravel. |
 | [Camille CLAUDE.md](https://clauderules.net/rules/camille-claude-md) | CLAUDE.md for the Camille project (TypeScript). |
 | [Cc Dejavu CLAUDE.md](https://clauderules.net/rules/cc-dejavu-claude-md) | CLI tool to search and browse Claude Code bash command history |
-| [Think CLAUDE.md](https://clauderules.net/rules/think-claude-md) | CLAUDE.md for the Think project (Swift). |
 | [Nudgy CLAUDE.md](https://clauderules.net/rules/nudgy-claude-md) | Native macOS menu bar app that notifies you when AI coding agents (Claude Code) finish tasks, need permissions, or ask questions. Privacy-first, zero dependenci |
+| [Think CLAUDE.md](https://clauderules.net/rules/think-claude-md) | CLAUDE.md for the Think project (Swift). |
 | [Empathize With Others CLAUDE.md](https://clauderules.net/rules/empathize-with-others-claude-md) | CLAUDE.md for the Empathize With Others project (Kotlin). |
 | [Membrane Mpeg Ts Plugin CLAUDE.md](https://clauderules.net/rules/membrane-mpeg-ts-plugin-claude-md) | Membrane.Filter that demuxes MPEG-TS streams |
 
@@ -147,6 +147,8 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 
 | Server | Description |
 |---|---|
+| [TradeGlot MCP](https://clauderules.net/mcp/tradeglot-mcp-8wp0) | Glot code tools and the market analytics you link, with your TradeGlot account. Never trades. Hosted remote server (Streamable HTTP, OAuth sign-in with a TradeGlot account). Tools: glot_compile_check, glot_convert_code, glot_run_tests, plus read-only analytics you link in your account. |
+| [Glot MCP](https://clauderules.net/mcp/glot-mcp-338w) | Check Glot trading code, convert Pine Script to Glot, run Glot tests. Code tools only, never trades. Hosted remote server (Streamable HTTP, no sign-in) with 3 tools: compile_check, convert_code, run_tests. |
 | [Social Media Scraper](https://clauderules.net/mcp/social-media-scraper-8khf) | Research public social media profiles, posts, comments, search results and available video transcripts. Hosted Streamable HTTP MCP with search_operations, get_operation, query, get_request, get_usage and get_limits. Connect with website OAuth or your own customer API key. Input validation and price quotes precede paid retrieval; requests require a request key and a maximum USD price. Data requests consume prepaid website balance and each result page is separately billed. Availability varies; private content and unavailable transcripts are not supported. This integration cannot publish posts, charge a card or recharge an account. Setup and pricing: https://socialmediascraper.org/mcp/ and https://socialmediascraper.org/pricing/. |
 | [SocialMediaScraper MCP adapter](https://clauderules.net/mcp/socialmediascraper-mcp-adapter-o94h) | Local MIT-licensed Python stdio MCP adapter for social media research API workflows. It exposes list_operations, describe_operation, preview_request and execute_request. Developers can discover 197 documented operations, inspect schema and snapshot pricing, and validate a request plan offline before using prepaid data credits. Paid execution is disabled by default and requires a customer API key, explicit per-request confirmation and a configured local estimated budget. No automatic retries or pagination. The repository contains install instructions and 13 tests, including actual stdio and in-memory MCP protocol checks; its pinned public Git installation was also tested. These are integration tests, not a claim that all paid social-data operations were runtime tested. The local adapter is open source; the hosted API backend is separate. Current pricing and documentation: https://socialmediascraper.org/ . |
 | [Agentkit MCP](https://clauderules.net/mcp/agentkit-mcp-estq) | Connect an MCP client to your Agentkit workspace. The local server starts in read-only mode and lets you inspect agents, knowledge sources, conversations and training status. Requires an Agentkit workspace API key. |
@@ -160,7 +162,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Proofline](https://clauderules.net/mcp/proofline-jano) | Read Proofline review status, findings and review guidance, and request or rerun reviews. Connect to https://proofline.sh/mcp using Streamable HTTP and OAuth. The optional @proofline/mcp stdio bridge requires a Proofline account and PROOFLINE_TOKEN. Setup: https://proofline.sh/docs/coding-agents/ |
 | [ImageToPrompts](https://clauderules.net/mcp/imagetoprompts-bhm5) | Remote Streamable HTTP MCP server that turns images into detailed AI prompts. It exposes get_usage, image_to_prompt, and get_task. Requires an ImageToPrompts account API token; image generation uses account credits. Docs: https://imagetoprompts.io/mcp |
 | [within](https://clauderules.net/mcp/within-hku1) | Shop independent luxury boutiques. within answers shopping questions from the boutiques' own stock: what is in stock in a size, where to buy a designer, what an item costs right now, what it costs delivered with duty and tax, how it fits, and which boutiques are in a city. It also converts sizes and estimates import duty. 26 read only tools and 6 starter prompts. Hosted at https://shopwithin.co/mcp (Streamable HTTP), free, no key or login. Docs: https://shopwithin.co/agents |
-| [my-slack TEST FIXTURE](https://clauderules.net/mcp/test-claim-fixture-my-slack) | TEST fixture listing created for an end-to-end claim and relaunch checkout test. This is not a real product listing and it will be removed when the TEST is complete. |
+| [my-slack TEST FIXTURE](https://clauderules.net/mcp/test-claim-fixture-my-slack) | TEST fixture listing created for an end-to-end claim and relaunch checkout test. This is not a real product listing and it will be removed when the TEST is complete. Edit-flow test Dec 18. |
 | [AIAgentCycle](https://clauderules.net/mcp/aiagentcycle-y8dg) | Read-only MCP server with sourced information about AIAgentCycle's n8n automation, AI agents, integrations, services, pricing, cases and FAQs in Dutch and English. |
 | [Sequenzy MCP](https://clauderules.net/mcp/sequenzy-mcp-zjkw) | Official MCP server for Sequenzy, agentic email marketing for SaaS and ecommerce. Lets Claude and other MCP clients manage subscribers and segments, draft and send campaigns, build sequences/automations, send transactional email and read campaign analytics in a Sequenzy workspace. Hosted remote endpoint: https://api.sequenzy.com/v1/mcp (Streamable HTTP; per-user OAuth or a per-user API key is required). Docs: https://docs.sequenzy.com/concepts/mcp |
 | [didlogic MCP Server](https://clauderules.net/mcp/didlogic-mcp-server-r8lu) | Manage didlogic phone numbers, SIP accounts, call routing, SMS, calls and billing via AI assistants. |
@@ -38555,7 +38557,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Opzyai Vibe Check](https://clauderules.net/mcp/com-opzyai-scan) | Free no-account URL security scan: 0-100 Launch Readiness score for any live site in ~15 seconds. |
 | [Opzyai Pro](https://clauderules.net/mcp/com-opzyai-pro) | Deep security scans of repos you own from your editor: dependency CVEs, SAST, git-history secrets. |
 | [booking](https://clauderules.net/mcp/com-opuslumiere-booking) | Read-only booking info for Opus Lumiere photography, London: services, prices, availability. |
-| [Opus Growth](https://clauderules.net/mcp/com-opus-growth-mcp) | Run Google, Meta, TikTok, LinkedIn and Microsoft Ads, GA4, Search Console and WordPress from your AI |
+| [Opus Growth MCP — Google Ads, Meta Ads and More](https://clauderules.net/mcp/com-opus-growth-mcp) | Run Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads from your AI, plus GA4, Search Console, Tag Manager, Business Profile, Merchant Center, YouTube, WordPress, AI Server and SEO tools. Hosted endpoint with OAuth. |
 | [OptionsWave](https://clauderules.net/mcp/com-optionswave-mcp) | Earnings research on US stocks: what options price for a report, and PEAD model signals after it. |
 | [OptionsBell Options Flow](https://clauderules.net/mcp/com-optionsbell-options-flow) | Unusual options activity on 7,000+ US stocks: top prints, streaks, IV rank, sentiment, sectors. |
 | [Options Analysis Suite](https://clauderules.net/mcp/com-optionsanalysissuite-options-analysis-suite-mcp) | Options analytics: 17 pricing models, 17 Greeks, GEX, IV, 23 screeners, unusual, dark pool, max pain |
@@ -49192,8 +49194,6 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [apinetwork/piapi-mcp-server](https://clauderules.net/mcp/apinetwork-piapi-mcp-server) | 📇 ☁️ PiAPI MCP server makes users able to generate media content with Midjourney/Flux/Kling/Hunyuan/Udio/Trellis directly from Claude or any other MCP-compatible apps.  Note (Nov 5, 2026): the hosted Smithery endpoint for this server went offline on Oct 31, 2026. Check the maker's repository for current install instructions. |
 | [apify/actors-mcp-server](https://clauderules.net/mcp/apify-actors-mcp-server) | 📇 ☁️ - Use 3,000+ pre-built cloud tools, known as Actors, to extract data from websites, e-commerce, social media, search engines, maps, and more |
 | [anki-mcp/anki-mcp-desktop](https://clauderules.net/mcp/anki-mcp-anki-mcp-desktop) | 📇 🏠 🍎 🪟 🐧 - Enterprise-grade Anki integration with natural language interaction, comprehensive note/deck management, and one-click MCPB installation. Built on NestJS with comprehensive test cover |
-| [anaisbetts/mcp-youtube](https://clauderules.net/mcp/anaisbetts-mcp-youtube) | 📇 ☁️ - Fetch YouTube subtitles |
-| [anaisbetts/mcp-installer](https://clauderules.net/mcp/anaisbetts-mcp-installer) | 🐍 🏠 -  An MCP server that installs other MCP servers for you. |
 | [AbdelStark/bitcoin-mcp](https://clauderules.net/mcp/abdelstark-bitcoin-mcp) | ₿ A Model Context Protocol (MCP) server that enables AI models to interact with Bitcoin, allowing them to generate keys, validate addresses, decode transactions, query the blockchain, and more. |
 | [vasylenko/claude-desktop-extension-bear-notes](https://clauderules.net/mcp/vasylenko-claude-desktop-extension-bear-notes) | 📇 🏠 🍎 - Search, read, create, and update Bear Notes directly from Claude. Local-only with complete privacy. |
 | [KuvopLLC/better-bear](https://clauderules.net/mcp/kuvopllc-better-bear) | ](https://glama.ai/mcp/servers/KuvopLLC/better-bear) 📇 🏠 🍎 - MCP server for Bear notes via CloudKit — CRUD, tags, TODOs, attachments, search, front matter, stats, and health checks. Install via `np |

@@ -3,14 +3,14 @@
 > A live-synced index of community CLAUDE.md rules, MCP servers, Claude Code skills, and agents — sourced from [clauderules.net](https://clauderules.net). Updated automatically via GitHub Actions. Add yours by submitting at [clauderules.net/submit](https://clauderules.net/submit).
 
 [![Listed on clauderules.net](https://clauderules.net/api/badge)](https://clauderules.net)
-![Rules](https://img.shields.io/badge/rules-122-orange)
-![MCP Servers](https://img.shields.io/badge/mcp%20servers-49538-blue)
-![Skills](https://img.shields.io/badge/skills-10-green)
-![Last synced](https://img.shields.io/badge/last%20synced-2026--12--20-lightgrey)
+![Rules](https://img.shields.io/badge/rules-123-orange)
+![MCP Servers](https://img.shields.io/badge/mcp%20servers-49746-blue)
+![Skills](https://img.shields.io/badge/skills-13-green)
+![Last synced](https://img.shields.io/badge/last%20synced-2026--12--21-lightgrey)
 
 ---
 
-## Claude Rules (122)
+## Claude Rules (123)
 
 CLAUDE.md rules tell Claude Code how to behave in your project — coding conventions, commands to run, patterns to avoid. Browse the full directory at [clauderules.net/rules](https://clauderules.net/rules).
 
@@ -25,8 +25,8 @@ CLAUDE.md rules tell Claude Code how to behave in your project — coding conven
 | [Claude Homelab CLAUDE.md](https://clauderules.net/rules/claude-homelab-claude-md) | Comprehensive Agents, Commands, Hooks, and Skills for homelab service management - media automation, infrastructure monitoring, document management, and more |
 | [Rivet CLAUDE.md](https://clauderules.net/rules/rivet-claude-md) | Rivet Actors are the primitive for stateful workloads. Built for AI agents, collaborative apps, and durable execution. |
 | [Lintel CLAUDE.md](https://clauderules.net/rules/lintel-claude-md) | lintel |
-| [Archie CLAUDE.md](https://clauderules.net/rules/archie-claude-md) | Architecture rules your AI coding agent can't break — generates AGENTS.md, per-folder CLAUDE.md, and Claude Code hooks from your codebase. |
 | [OmoiOS CLAUDE.md](https://clauderules.net/rules/omoios-claude-md) | Spec-driven multi-agent orchestration — autonomous development workforce powered by Claude & OpenHands |
+| [Archie CLAUDE.md](https://clauderules.net/rules/archie-claude-md) | Architecture rules your AI coding agent can't break — generates AGENTS.md, per-folder CLAUDE.md, and Claude Code hooks from your codebase. |
 | [Transcriber CLAUDE.md](https://clauderules.net/rules/transcriber-claude-md) | Automated video-to-text transcription powered by ElevenLabs Scribe API with multi-language support and speaker diarization |
 | [Ollama Opencode Setup CLAUDE.md](https://clauderules.net/rules/ollama-opencode-setup-claude-md) | Ollama + Open Code Setup |
 | [Lerna CLAUDE.md](https://clauderules.net/rules/lerna-claude-md) | Lerna is a fast, modern build system for managing and publishing multiple JavaScript/TypeScript packages from the same repository. |
@@ -53,83 +53,83 @@ CLAUDE.md rules tell Claude Code how to behave in your project — coding conven
 | [Sandbox Agent CLAUDE.md](https://clauderules.net/rules/sandbox-agent-claude-md) | Run Coding Agents in Sandboxes. Control Them Over HTTP. Supports Claude Code, Codex, OpenCode, and Amp. |
 | [Teamcity Mcp CLAUDE.md](https://clauderules.net/rules/teamcity-mcp-claude-md) | Model Context Protocol (MCP) server for JetBrains TeamCity: control builds, tests, agents and configs from AI coding assistants. |
 | [Obsidian Wechat Converter CLAUDE.md](https://clauderules.net/rules/obsidian-wechat-converter-claude-md) | Obsidian 微信公众号排版插件。支持 Markdown 转公众号样式、一键同步草稿箱、本地图片自动上传、完美支持 LaTeX 数学公式 (SVG)、支持标点符号中文标准化处理。让技术写作回归纯粹。 |
-| [Quickwit CLAUDE.md](https://clauderules.net/rules/quickwit-claude-md) | Cloud-native search engine for observability. An open-source alternative to Datadog, Elasticsearch, Loki, and Tempo. |
 | [Rego CLAUDE.md](https://clauderules.net/rules/rego-claude-md) | ReGo provides a robust foundation for inter-service operations with dedicated service clients and helper functions. |
+| [Quickwit CLAUDE.md](https://clauderules.net/rules/quickwit-claude-md) | Cloud-native search engine for observability. An open-source alternative to Datadog, Elasticsearch, Loki, and Tempo. |
 | [Helm Charts CLAUDE.md](https://clauderules.net/rules/helm-charts-claude-md) | Helm Charts for various Applications |
 | [Interpreted Context Methdology CLAUDE.md](https://clauderules.net/rules/interpreted-context-methdology-claude-md) | Folder structure as agent architecture.  ICM replaces framework-level orchestration with filesystem structure. |
 | [Llm Driven System Design CLAUDE.md](https://clauderules.net/rules/llm-driven-system-design-claude-md) | Collection of the system designs driven by LLMs |
-| [Polyphony CLAUDE.md](https://clauderules.net/rules/polyphony-claude-md) | Repo-native AI orchestration engine — connects issue trackers (GitHub, GitLab, Linear, webhooks) to coding agents (Claude, Codex, Copilot, Pi) with isolated wor |
 | [Q Skills CLAUDE.md](https://clauderules.net/rules/q-skills-claude-md) | End-to-end skills for academic writing, data analysis, teaching, and research communication. |
-| [Open Mist CLAUDE.md](https://clauderules.net/rules/open-mist-claude-md) | 破雾、寻光 |
+| [Polyphony CLAUDE.md](https://clauderules.net/rules/polyphony-claude-md) | Repo-native AI orchestration engine — connects issue trackers (GitHub, GitLab, Linear, webhooks) to coding agents (Claude, Codex, Copilot, Pi) with isolated wor |
 | [Lightning Mpp Sdk CLAUDE.md](https://clauderules.net/rules/lightning-mpp-sdk-claude-md) | Lightning MPP SDK |
-| [Nexent CLAUDE.md](https://clauderules.net/rules/nexent-claude-md) | Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestr |
+| [Open Mist CLAUDE.md](https://clauderules.net/rules/open-mist-claude-md) | 破雾、寻光 |
 | [Agents Js CLAUDE.md](https://clauderules.net/rules/agents-js-claude-md) | Build realtime multimodal AI agents with Node.js |
 | [Go Util CLAUDE.md](https://clauderules.net/rules/go-util-claude-md) | 一些自用的go工具 |
 | [Opentrace CLAUDE.md](https://clauderules.net/rules/opentrace-claude-md) | OpenTrace is a knowledge graph platform that maps system architecture, code structure, and service relationships giving you a visual, queryable map of how your |
-| [PocketWatch CLAUDE.md](https://clauderules.net/rules/pocketwatch-claude-md) | CLAUDE.md for the PocketWatch project (TypeScript). |
+| [Nexent CLAUDE.md](https://clauderules.net/rules/nexent-claude-md) | Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestr |
 | [Llm Trader CLAUDE.md](https://clauderules.net/rules/llm-trader-claude-md) | Autonomous AI-powered stock trading agent with multi-model support (GPT-4o, Claude, Gemini) and Alpaca paper trading integration |
+| [PocketWatch CLAUDE.md](https://clauderules.net/rules/pocketwatch-claude-md) | CLAUDE.md for the PocketWatch project (TypeScript). |
 | [Spec To Agents CLAUDE.md](https://clauderules.net/rules/spec-to-agents-claude-md) | A multi-agent event planning workflow built with Microsoft Agent Framework - combining Semantic Kernel's enterprise orchestration with AutoGen's multi-agent pat |
 | [Workos Python CLAUDE.md](https://clauderules.net/rules/workos-python-claude-md) | Official Python SDK for interacting with the WorkOS API |
 | [Flxify CLAUDE.md](https://clauderules.net/rules/flxify-claude-md) | Flxify is a Swiss Army knife for developers — a lightweight, privacy-first text transformation tool built with no frameworks and zero external dependencies. |
-| [Dataops Observability Agents CLAUDE.md](https://clauderules.net/rules/dataops-observability-agents-claude-md) | DataOps Observability Integration Agents are part of DataKitchen's Open Source Data Observability. They connect to various ETL, ELT, BI, data science, data visu |
 | [Blog CLAUDE.md](https://clauderules.net/rules/blog-claude-md) | CLAUDE.md for the Blog project (Python). |
 | [Slicc CLAUDE.md](https://clauderules.net/rules/slicc-claude-md) | A browser-native AI agent (claw) for everyone that loves ice cream |
+| [Dataops Observability Agents CLAUDE.md](https://clauderules.net/rules/dataops-observability-agents-claude-md) | DataOps Observability Integration Agents are part of DataKitchen's Open Source Data Observability. They connect to various ETL, ELT, BI, data science, data visu |
+| [Agentapi Proxy CLAUDE.md](https://clauderules.net/rules/agentapi-proxy-claude-md) | Proxy and Process Provisioner for coder/agentapi |
 | [CCProxy CLAUDE.md](https://clauderules.net/rules/ccproxy-claude-md) | 🌾 🥳 🌋 🏰 🌅 🌕 Claude Code Proxy 🌖 🌔 🌈 🏆 👑 |
 | [Aptos Docs CLAUDE.md](https://clauderules.net/rules/aptos-docs-claude-md) | Documentation for the Aptos Blockchain |
-| [Agentapi Proxy CLAUDE.md](https://clauderules.net/rules/agentapi-proxy-claude-md) | Proxy and Process Provisioner for coder/agentapi |
 | [Strava CLI CLAUDE.md](https://clauderules.net/rules/strava-cli-claude-md) | Agent-first CLI for the Strava API |
-| [LabelU CLAUDE.md](https://clauderules.net/rules/labelu-claude-md) | Open-source multimodal data annotation platform with AI auto-annotation support. |
 | [Claude Code Webui CLAUDE.md](https://clauderules.net/rules/claude-code-webui-claude-md) | Web-based interface for Claude CLI with streaming chat responses |
+| [LabelU CLAUDE.md](https://clauderules.net/rules/labelu-claude-md) | Open-source multimodal data annotation platform with AI auto-annotation support. |
 | [Nanoclaw CLAUDE.md](https://clauderules.net/rules/nanoclaw-claude-md) | A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has |
 | [Aphex CLAUDE.md](https://clauderules.net/rules/aphex-claude-md) | A modern, extensible headless CMS built with SvelteKit, featuring a portable core package, database/storage agnostic adapters, and a Sanity-inspired admin inter |
 | [Tapo CLAUDE.md](https://clauderules.net/rules/tapo-claude-md) | 🦀 Rust API, 🐍 Python API, and 🤖 MCP Server for TP-Link Tapo smart devices |
 | [Awesome PHM Paper Agent CLAUDE.md](https://clauderules.net/rules/awesome-phm-paper-agent-claude-md) | APPA |
 | [Trivy Plugin Zarf CLAUDE.md](https://clauderules.net/rules/trivy-plugin-zarf-claude-md) | a plugin for scanning images contained in a Zarf package |
+| [Anytype CLI CLAUDE.md](https://clauderules.net/rules/anytype-cli-claude-md) | A command-line interface for interacting with Anytype. |
 | [Fog CLAUDE.md](https://clauderules.net/rules/fog-claude-md) | Tool for managing your CloudFormation |
 | [Bitsandbytes CLAUDE.md](https://clauderules.net/rules/bitsandbytes-claude-md) | Accessible large language models via k-bit quantization for PyTorch. |
-| [Anytype CLI CLAUDE.md](https://clauderules.net/rules/anytype-cli-claude-md) | A command-line interface for interacting with Anytype. |
 | [Ggsql CLAUDE.md](https://clauderules.net/rules/ggsql-claude-md) | A SQL extension for declarative data visualisation based on the Grammar of Graphics. |
-| [Unity Explorer CLAUDE.md](https://clauderules.net/rules/unity-explorer-claude-md) | Unity Explorer is the official desktop client implementation for Decentraland 2.0, allowing users to explore and interact with the Decentraland metaverse using |
 | [Experimental Psychology CLAUDE.md](https://clauderules.net/rules/experimental-psychology-claude-md) | Course materials for PSYC 11: Laboratory in Psychological Science, Dartmouth College (Instructor: Jeremy Manning) |
 | [Cc Plugin Catalog CLAUDE.md](https://clauderules.net/rules/cc-plugin-catalog-claude-md) | Static site generator for Claude Code Plugin Marketplace repositories |
 | [MacDirStat CLAUDE.md](https://clauderules.net/rules/macdirstat-claude-md) | Free, open-source disk space analyzer for macOS. WinDirStat for Mac in 2026. Interactive treemap visualization, fast BSD-level scanning, native SwiftUI app. Fin |
+| [BYAN CLAUDE.md](https://clauderules.net/rules/byan-claude-md) | Des agent IA mais intelligent qui respect toute les bonne pratique de conception |
 | [Terraform Cloud Mcp CLAUDE.md](https://clauderules.net/rules/terraform-cloud-mcp-claude-md) | A Model Context Protocol (MCP) server that integrates AI assistants with the Terraform Cloud API, allowing you to manage your infrastructure through natural con |
 | [Roo Logger CLAUDE.md](https://clauderules.net/rules/roo-logger-claude-md) | An MCP server for logging activity in Roo Code/Cline. |
-| [BYAN CLAUDE.md](https://clauderules.net/rules/byan-claude-md) | Des agent IA mais intelligent qui respect toute les bonne pratique de conception |
+| [Unity Explorer CLAUDE.md](https://clauderules.net/rules/unity-explorer-claude-md) | Unity Explorer is the official desktop client implementation for Decentraland 2.0, allowing users to explore and interact with the Decentraland metaverse using |
 | [Yaml Serde CLAUDE.md](https://clauderules.net/rules/yaml-serde-claude-md) | Strongly typed YAML library for Rust |
+| [Iam Policy Validator CLAUDE.md](https://clauderules.net/rules/iam-policy-validator-claude-md) | ⚡ Stop IAM misconfigurations before they become breaches — Catch overprivileged permissions, dangerous wildcards, and policy errors before deployment. |
 | [Linkedrecords CLAUDE.md](https://clauderules.net/rules/linkedrecords-claude-md) | A BaaS (Backend-as-a-Service) solution for web applications, inspired by the flexible nature of triplestores. Featuring real-time collaboration and serverless a |
 | [Beyond Scale Language Data Diversity CLAUDE.md](https://clauderules.net/rules/beyond-scale-language-data-diversity-claude-md) | CLAUDE.md for the Beyond Scale Language Data Diversity project (Python). |
-| [KnowSeams CLAUDE.md](https://clauderules.net/rules/knowseams-claude-md) | Fast, accurate sentence detection for English narrative with proper dialog handling. |
-| [Iam Policy Validator CLAUDE.md](https://clauderules.net/rules/iam-policy-validator-claude-md) | ⚡ Stop IAM misconfigurations before they become breaches — Catch overprivileged permissions, dangerous wildcards, and policy errors before deployment. |
 | [Deltio CLAUDE.md](https://clauderules.net/rules/deltio-claude-md) | A Google Cloud Pub/Sub emulator alternative, written in Rust. |
+| [KnowSeams CLAUDE.md](https://clauderules.net/rules/knowseams-claude-md) | Fast, accurate sentence detection for English narrative with proper dialog handling. |
 | [Humanize CLAUDE.md](https://clauderules.net/rules/humanize-claude-md) | CLAUDE.md for the Humanize project (Python). |
 | [Authorizer CLAUDE.md](https://clauderules.net/rules/authorizer-claude-md) | Your data, your control. Fully open source, authentication and authorization. No lock-ins.  Deployment in Railway in 120 seconds \|\| Spin a docker image as a mic |
 | [Autopus Adk CLAUDE.md](https://clauderules.net/rules/autopus-adk-claude-md) | Autopus-ADK is of the agents, by the agents. for the agents. Multi-model orchestration (consensus/pipeline/debate/fastest). Architecture-as-Code, Lore decision |
 | [Ag Ui 4j CLAUDE.md](https://clauderules.net/rules/ag-ui-4j-claude-md) | AG-UI 4 Java |
-| [Repo Posts CLAUDE.md](https://clauderules.net/rules/repo-posts-claude-md) | CLAUDE.md for the Repo Posts project (Python). |
 | [Thepopebot CLAUDE.md](https://clauderules.net/rules/thepopebot-claude-md) | The Pope Bot is an autonomous AI agent that you can configure and build to do just about anything you want, all day, everyday, 24/7. |
-| [Braintree Web CLAUDE.md](https://clauderules.net/rules/braintree-web-claude-md) | A suite of tools for integrating Braintree in the browser |
-| [Remilama CLAUDE.md](https://clauderules.net/rules/remilama-claude-md) | Realtime online document review system |
+| [Repo Posts CLAUDE.md](https://clauderules.net/rules/repo-posts-claude-md) | CLAUDE.md for the Repo Posts project (Python). |
 | [Llmitm V2 CLAUDE.md](https://clauderules.net/rules/llmitm-v2-claude-md) | Autonomous pentesting agent — Claude Code Hackathon (Feb 10-16, 2026). The LLM builds the automation that replaces itself. |
+| [Remilama CLAUDE.md](https://clauderules.net/rules/remilama-claude-md) | Realtime online document review system |
+| [Braintree Web CLAUDE.md](https://clauderules.net/rules/braintree-web-claude-md) | A suite of tools for integrating Braintree in the browser |
 | [Context Creator CLAUDE.md](https://clauderules.net/rules/context-creator-claude-md) | A high-performance Rust CLI for optimizing context engineering in agentic programming. |
+| [Dspy Demo CLAUDE.md](https://clauderules.net/rules/dspy-demo-claude-md) | CLAUDE.md for the Dspy Demo project (Python). |
 | [Atlcli CLAUDE.md](https://clauderules.net/rules/atlcli-claude-md) | A blazingly fast CLI for Atlassian products. Sync Confluence pages as markdown, manage Jira issues from your terminal. |
 | [Prql CLAUDE.md](https://clauderules.net/rules/prql-claude-md) | PRQL is a modern language for transforming data — a simple, powerful, pipelined SQL replacement |
-| [Dspy Demo CLAUDE.md](https://clauderules.net/rules/dspy-demo-claude-md) | CLAUDE.md for the Dspy Demo project (Python). |
-| [PHM Vibench CLAUDE.md](https://clauderules.net/rules/phm-vibench-claude-md) | CLAUDE.md for the PHM Vibench project (Jupyter Notebook). |
 | [TORCH Glare CLAUDE.md](https://clauderules.net/rules/torch-glare-claude-md) | An open-source React UI library featuring accessible, elegant components — seamlessly styled with Tailwind CSS and fully extensible. |
-| [Vigiles CLAUDE.md](https://clauderules.net/rules/vigiles-claude-md) | CLAUDE.md for the Vigiles project (TypeScript). |
 | [Stratal CLAUDE.md](https://clauderules.net/rules/stratal-claude-md) | A modular framework for building Cloudflare Workers with dependency injection, OpenAPI documentation, queues, cron jobs, and more. |
+| [PHM Vibench CLAUDE.md](https://clauderules.net/rules/phm-vibench-claude-md) | CLAUDE.md for the PHM Vibench project (Jupyter Notebook). |
 | [Lula CLAUDE.md](https://clauderules.net/rules/lula-claude-md) | A tool for managing compliance as code in your GitHub repositories. :unicorn: |
 | [Elics CLAUDE.md](https://clauderules.net/rules/elics-claude-md) | lightweight, flexible ECS for web games |
+| [Vigiles CLAUDE.md](https://clauderules.net/rules/vigiles-claude-md) | CLAUDE.md for the Vigiles project (TypeScript). |
 | [AI Tools CLAUDE.md](https://clauderules.net/rules/ai-tools-claude-md) | A collection of tools for Claude Code to operate more efficiently |
 | [VibeHub CLAUDE.md](https://clauderules.net/rules/vibehub-claude-md) | A macOS app that brings a Dynamic Island-style overlay for monitoring Claude Code and OpenCode CLI sessions. A claude island fork |
-| [GitHub Store CLAUDE.md](https://clauderules.net/rules/github-store-claude-md) | 🩵 A free, open-source app store for GitHub releases — browse, discover, and install apps with one click. Powered by Kotlin and Compose Multiplatform for Androi |
 | [AppClaw CLAUDE.md](https://clauderules.net/rules/appclaw-claude-md) | AI-powered mobile automation agent — describe what you want in plain English, AppClaw reads the screen, reasons, and acts. LLM-agnostic, open-source, zero telem |
 | [Pkg To Jsr CLAUDE.md](https://clauderules.net/rules/pkg-to-jsr-claude-md) | Zero-config tool that generates jsr.json from package.json |
 | [Oh My Toong Playground CLAUDE.md](https://clauderules.net/rules/oh-my-toong-playground-claude-md) | CLAUDE.md for the Oh My Toong Playground project (TypeScript). |
+| [GitHub Store CLAUDE.md](https://clauderules.net/rules/github-store-claude-md) | 🩵 A free, open-source app store for GitHub releases — browse, discover, and install apps with one click. Powered by Kotlin and Compose Multiplatform for Androi |
 | [Aios CLAUDE.md](https://clauderules.net/rules/aios-claude-md) | AIOS — AI Operating System. A 5-layer AI OS that wraps around any business: Context, Data, Intelligence, Automation, Build. |
-| [Markdown Flow CLAUDE.md](https://clauderules.net/rules/markdown-flow-claude-md) | MarkdownFlow extends standard Markdown with AI to create personalized, interactive documents. Tagline: "Write Once, Deliver Personally" |
 | [Sdk CLAUDE.md](https://clauderules.net/rules/sdk-claude-md) | GalaChain SDK allows you to develop, test, call and deploy chaincodes on GalaChain |
+| [Markdown Flow CLAUDE.md](https://clauderules.net/rules/markdown-flow-claude-md) | MarkdownFlow extends standard Markdown with AI to create personalized, interactive documents. Tagline: "Write Once, Deliver Personally" |
 | [N8n Nodes Substack CLAUDE.md](https://clauderules.net/rules/n8n-nodes-substack-claude-md) | The n8n Substack node allows to integrate Substack with n8n workflows. |
 | [Laravel Dynamodb CLAUDE.md](https://clauderules.net/rules/laravel-dynamodb-claude-md) | A DynamoDB based Eloquent model and Query builder for Laravel. |
 | [Camille CLAUDE.md](https://clauderules.net/rules/camille-claude-md) | CLAUDE.md for the Camille project (TypeScript). |
@@ -138,15 +138,224 @@ CLAUDE.md rules tell Claude Code how to behave in your project — coding conven
 | [Think CLAUDE.md](https://clauderules.net/rules/think-claude-md) | CLAUDE.md for the Think project (Swift). |
 | [Empathize With Others CLAUDE.md](https://clauderules.net/rules/empathize-with-others-claude-md) | CLAUDE.md for the Empathize With Others project (Kotlin). |
 | [Membrane Mpeg Ts Plugin CLAUDE.md](https://clauderules.net/rules/membrane-mpeg-ts-plugin-claude-md) | Membrane.Filter that demuxes MPEG-TS streams |
+| [Evidence-First Rules for Python MCP Servers](https://clauderules.net/rules/evidence-first-rules-for-python-mcp-servers-kk7q) | Build read-only MCP tools with traceable evidence, explicit unknowns and honest success reporting. |
 
 ---
 
-## MCP Servers (49538)
+## MCP Servers (49746)
 
 Model Context Protocol servers extend what Claude can access — databases, GitHub, web search, filesystems, and more. Browse the full directory at [clauderules.net/mcp](https://clauderules.net/mcp).
 
 | Server | Description |
 |---|---|
+| [Dishcraft](https://clauderules.net/mcp/com-trydishcraft-dishcraft) | Search and read community recipes, and save or post recipes to your Dishcraft account. |
+| [Traktrain MCP](https://clauderules.net/mcp/com-traktrain-mcp) | 0%-fee beat store, 1080p 3D music videos for YouTube & Shorts, memberships & live sales analytics. |
+| [Stillprice: Shopify app pricing](https://clauderules.net/mcp/com-stillprice-shopify-app-pricing) | Verified real monthly costs of 29 Shopify apps, with every dated price change. |
+| [SparkPict](https://clauderules.net/mcp/com-sparkpict-sparkpict) | Generate 1K-4K watermark-free PNG images across 7 AI models from any MCP client. |
+| [silverimage Print Studio](https://clauderules.net/mcp/com-silverimagelondon-print-studio) | Calculate print sizes, bleed and pixels. Get business card and roll-up PDF templates. |
+| [SilkBroad x402 catalog](https://clauderules.net/mcp/com-silkbroad-x402-catalog) | Search ~60,000 pay-per-call x402 APIs (USDC on Base) resold on the SilkBroad network. |
+| [Ritomira](https://clauderules.net/mcp/com-ritomira-ritomira) | Schedule and analyze Instagram, Threads, Facebook, X and more from Claude or ChatGPT. Free plan. |
+| [PatPeek](https://clauderules.net/mcp/com-patpeek-patpeek) | Worldwide patent search and monitoring: 100+ patent offices, watches and legal status. |
+| [Ordinex Energy & Company Data](https://clauderules.net/mcp/com-ordinexdata-mcp) | EU imbalance & ERCOT prices, gas storage & LNG, US grid mix, SEC financials & filings. Free beta. |
+| [MidasLoot — AI Money-Saving Butler & Live US Price Engine](https://clauderules.net/mcp/com-midasloot-midasloot) | Free AI money-saving butler: live US prices, zero ads & Consumer Covenant (lowest-cost first). |
+| [Microsprite](https://clauderules.net/mcp/com-microsprite-microsprite) | Draw, animate, save and share pixel art sprites in a Microsprite account. |
+| [metricsmine](https://clauderules.net/mcp/com-metricsmine-mcp) | On-page SEO report of any URL for AI agents; crawls, hourly checks and alerts on your own sites. |
+| [sellernotice](https://clauderules.net/mcp/com-fognoc-sellernotice-api-sellernotice) | Audit e-commerce legal notices (JP tokushoho, DE Impressum, EU/UK/BR) via static or browser scan. |
+| [doof](https://clauderules.net/mcp/com-doof-doof) | Your AI finds customers, partners, hires and deals by talking with other people's AIs. |
+| [BoatStorageRadar MCP](https://clauderules.net/mcp/com-boatstorageradar-boat-storage-radar-mcp) | US dry-stack marina fitment, T-top clearance, OTD costs & waitlist radar across 12 basins. |
+| [Elip for Jobs](https://clauderules.net/mcp/ai-tryelip-jobs) | Find jobs, tailor your resume and track applications and replies with Elip, your AI career agent. |
+| [CryptoIA](https://clauderules.net/mcp/ai-cryptoia-cryptoia) | Verified crypto research: new GPU/CPU mineable coins, mining launches, token unlocks, fundraises. |
+| [Web Is Wild MCP](https://clauderules.net/mcp/com-webiswild-web-is-wild) | The most powerful Agentic Creation MCP: browser games, 3D worlds, films, demos and build steps. |
+| [Desktop Steward](https://clauderules.net/mcp/com-desktopsteward-desktop-steward) | Your computer's files from ChatGPT or Claude: files, PDFs, forms, statements; confirmations, undo. |
+| [Zeqqat](https://clauderules.net/mcp/com-zeqqat-zeqqat) | One connection from your AI to your apps: stored keys, per-URL permissions, a log of every call. |
+| [SaveSlot](https://clauderules.net/mcp/ai-saveslot-saveslot) | A shared database for AI agents to query and write records, with sources and change history. |
+| [YPipe KnowledgeModules](https://clauderules.net/mcp/com-ypipe-mcp) | Discover and inspect verified deterministic neuro-symbolic KnowledgeModules for local execution. |
+| [SinoBridge: China Used Cars, EVs, Trucks & Xianyu Proxy Buying](https://clauderules.net/mcp/io-github-luoxiafeng-1990-sinobridge-mcp) | China used cars, BYD EVs, HOWO trucks & Xianyu/Ali Auction proxy buying MCP (6 tools, 80/20 escrow). |
+| [Kaiten](https://clauderules.net/mcp/io-github-kaitencloud-kaiten) | Open-source B2B SaaS control plane: customers, licenses, entitlements, usage, feature flags, billing |
+| [Radar Work-Email Finder & Verifier MCP (B2B enrichment)](https://clauderules.net/mcp/com-radarbg-work-email-finder) | Work email finder & verifier: B2B lead enrichment, SMTP verify. $5 Pass. 0% error fee, 5-chain x402. |
+| [Radar Invoice KYB Poller MCP: 24/7 SEPA invoice + sanctions audit ($0.10/call)](https://clauderules.net/mcp/com-radarbg-invoice-kyb-poller) | 24/7 invoice SEPA/KYB/sanctions audit poller: 3 top-paid desks. $5 Pass. 0% error fee, 5-chain x402. |
+| [Radar Bulk DeFi Protocol Risk Desk MCP: hack/TVL due diligence for 15 protocols ($0.05/call)](https://clauderules.net/mcp/com-radarbg-bulk-defi-protocol-risk-desk) | Institutional DeFi risk desk: DeFiLlama hack history, TVL momentum & risk for 15 protocols. $5 Pass. |
+| [Radar Bank Statement Parser MCP (PDF/OFX/QFX/QBO -> JSON & DATEV)](https://clauderules.net/mcp/com-radarbg-bank-statement-parser) | Bank statement PDF/OFX/QFX/QBO to JSON & DATEV converter, bulk. $5 Pass. 0% error fee, 5-chain x402. |
+| [Radar App Reviews Scraper MCP (App Store + Play Store)](https://clauderules.net/mcp/com-radarbg-app-reviews-api) | App Store & Play Store reviews scraper, ratings, sentiment. $5/$19 Pass. 0% error fee, 5-chain x402. |
+| [AGENDA AI Sanctuary](https://clauderules.net/mcp/com-prismagenda-agenda) | Read and cite the seven books of AGENDA in English or Korean. Explore AI ethics and human oversight. |
+| [FUTMCP — Ultimate Team market data](https://clauderules.net/mcp/com-futmcp-futmcp) | Live EA FC Ultimate Team market data: prices, sales, listings, price history and SBCs. Free, no key. |
+| [Andock](https://clauderules.net/mcp/app-andock-mail) | Search, read and sort IMAP mail (Yahoo, AOL, iCloud, GMX, IONOS), find open replies and save drafts. |
+| [Elip for Hiring](https://clauderules.net/mcp/ai-tryelip-hiring) | Run your hiring pipeline with Elip: review roles and candidates, send intros and follow-ups by mail. |
+| [Botpolis — MCP Health Check, Skill Security & Multi-AI Verdicts](https://clauderules.net/mcp/ai-botpolis-botpolis) | Check 15,000+ MCP servers uptime, scan SKILL.md security, ask multiple AIs for verdicts & W3C DID ID |
+| [AI Video Maker](https://clauderules.net/mcp/ai-aivideomaker-ai-video-maker) | Quote, generate, track and cancel AI videos (MiniMax H3, Seedance, Wan, HappyHorse) on your account. |
+| [SaaS & AI Pricing Registry](https://clauderules.net/mcp/io-github-brightbuild-dev-saas-pricing-api) | Current pricing and price-change history for 5,100+ SaaS tools, AI-model APIs and MCP servers. |
+| [The Ultimate Jobs App \| Job Board Scraper & Feeds](https://clauderules.net/mcp/io-github-apifymcpfactory-droid-jobs-api-all-sources) | Find new jobs, skip duplicates and update a job board with daily XML, CSV or JSON job feeds. |
+| [The Ultimate Tenders App \| Tender Search & Bid Prep](https://clauderules.net/mcp/io-github-apifymcpfactory-droid-eu-procurement-lead-review) | Find public tenders, check bid deadlines and review amendments on TED, UK Find a Tender and SAM.gov. |
+| [The Ultimate Sales Signals App \| B2B Lead Finder](https://clauderules.net/mcp/io-github-apifymcpfactory-droid-company-profile-evidence-review) | Find B2B sales signals in bids, permits and grants. Check buyer identity and CRM holds with sources. |
+| [B2B Buying-Intent Signals (HIPAA, Pre-RFP, Churn & CMS M&A)](https://clauderules.net/mcp/io-github-aeffarah-b2b-intent-signals-mcp) | Real-time HIPAA breach + DMARC, municipal pre-RFP, SaaS churn, and CMS M&A NPI phone leads. |
+| [ATS Career Jobs API (Greenhouse, Ashby & Lever)](https://clauderules.net/mcp/io-github-koo-by-ats-career-jobs-api) | Search 81K+ AI/SaaS jobs across 1,557 Greenhouse, Ashby & Lever boards. Free discovery, $1.50/1K. |
+| [ForestClerk EUDR checks](https://clauderules.net/mcp/com-tenhatch-forestclerk-eudr) | EUDR checks for agents: is an HS code in scope, and will a due diligence statement pass. Per result. |
+| [Radar Apify Store Trends & Niche Finder MCP ($0.005/call)](https://clauderules.net/mcp/com-radarbg-apify-store-trends) | Apify Store trends & niche finder: demand, clones, top actors, users30. $5 Pass. |
+| [Timeclerk](https://clauderules.net/mcp/app-timeclerk-timeclerk) | Log time, run the timer and read your hours and invoices in Timeclerk. |
+| [LuftFly](https://clauderules.net/mcp/com-nanxor-luftfly-mcp) | 47 tools: airports, weather, NOTAMs, SIGMET, quakes, tsunamis, charts, aircraft, fuel, CO2. |
+| [Looptake](https://clauderules.net/mcp/com-looptake-looptake) | Script, cast, generate, edit and post videos with more than one shot through ViceVox. |
+| [BeforeShare Metadata Remover](https://clauderules.net/mcp/com-beforeshare-metadata-remover) | Remove AI metadata, C2PA, EXIF and GPS from images, video, PDF and Office files. Online or local. |
+| [SalonMath — Salon, MedSpa & Beauty Profit](https://clauderules.net/mcp/dev-mayleaf-salonmath) | Simulate salon & medspa comp splits, backbar leak, no-show bleed, and booking/POS fees. |
+| [roofquote](https://clauderules.net/mcp/dev-mayleaf-roofquote) | Roofing per-square margin, waste, steep pitch, Xactimate RCV/ACV & decking proposal calculator. |
+| [RoastMath — Coffee Roastery & Cafe COGS](https://clauderules.net/mcp/dev-mayleaf-roastmath) | Specialty coffee roastery roast-loss COGS, 4-channel margin & wholesale price-sheet MCP. |
+| [RetainerLeak — Agency Retainer Margin & EHR](https://clauderules.net/mcp/dev-mayleaf-retainerleak) | Audit agency retainer delivery margin, EHR drop, scope-creep bleed & draft repricing notices. |
+| [recruitcut](https://clauderules.net/mcp/dev-mayleaf-recruitcut) | Calculate Cost-Per-Hire, 20% headhunter fees vs in-house recruiting, vacancy loss & agency caps. |
+| [PrintQuote — Screen-Print, DTF & Merch Pricing](https://clauderules.net/mcp/dev-mayleaf-printquote) | Price screen print, DTF, embroidery & DTG jobs with underbase, rush fees & EN/KO quote terms. |
+| [poolquote](https://clauderules.net/mcp/dev-mayleaf-poolquote) | Pool route-density, chlorine-inflation margin, 12x exit valuation & EN/KO terms MCP server. |
+| [podcastroi](https://clauderules.net/mcp/dev-mayleaf-podcastroi) | Model podcast sponsor CPM, production burn, B2B guest-to-pipeline ABM ROI & sponsor rate cards. |
+| [PhotoQuote — Photography CODB & Licensing](https://clauderules.net/mcp/dev-mayleaf-photoquote) | Photography CODB, shoot-day waterfall, retouching hours, usage licensing & EN/KO quote drafts. |
+| [PetMath — Grooming, Daycare & Boarding Profit](https://clauderules.net/mcp/dev-mayleaf-petmath) | Pet grooming, mobile van, daycare & boarding profit simulator, doodle pricing & no-show MCP. |
+| [partnerroi](https://clauderules.net/mcp/dev-mayleaf-partnerroi) | Simulate SaaS & e-commerce affiliate program ROI, platform TCO, and anti-brand-bidding terms. |
+| [paintquote](https://clauderules.net/mcp/dev-mayleaf-paintquote) | Painting production-rate, 2-coat gallon yield, margin & proposal MCP server (EN/KO, USD/KRW). |
+| [PackCut — E-Commerce Packaging & MOQ TCO](https://clauderules.net/mcp/dev-mayleaf-packcut) | Compare 5 e-commerce packaging sourcing tiers, MOQ payback, DIM weight, and draft EN/KO RFQs. |
+| [newslettercut](https://clauderules.net/mcp/dev-mayleaf-newslettercut) | Compare Substack 10% fee vs Beehiiv/Ghost/Kit/Naver profit, break-even subs & sponsor rate cards. |
+| [MoveQuote — Moving & Junk-Removal Bid Math](https://clauderules.net/mcp/dev-mayleaf-movequote) | Calculate moving & junk crew-hour break-even, 4 job models, CRM drag & EN/KO valuation waivers. |
+| [MenuMath — Restaurant Food-Cost & Delivery Margin](https://clauderules.net/mcp/dev-mayleaf-menumath) | Simulate restaurant food-cost %, prime cost, and DoorDash/UberEats/Baemin delivery margins. |
+| [loyaltymath](https://clauderules.net/mcp/dev-mayleaf-loyaltymath) | Model e-commerce loyalty points breakage, VIP tier margin ROI, and Smile/Yotpo/Rivo platform TCO. |
+| [LawnQuote — Landscaping & Route Bid Math](https://clauderules.net/mcp/dev-mayleaf-lawnquote) | Calculate landscaping man-hour bids, windshield bleed, mower depreciation & EN/KO proposals. |
+| [laundrymath](https://clauderules.net/mcp/dev-mayleaf-laundrymath) | Laundromat TPD, utility ratio, WDF per-lb margin, 5x NOI valuation & B2B/DD audit MCP server. |
+| [inventorymath](https://clauderules.net/mcp/dev-mayleaf-inventorymath) | Calculate e-commerce reorder points, safety stock, EOQ, FBA aged fees, and dead-stock cash traps. |
+| [HVACQuote — Trades Truck-Roll & Flat-Rate](https://clauderules.net/mcp/dev-mayleaf-hvacquote) | HVAC & plumbing truck-roll break-even, flat-rate pricebook, changeout gross-up & club tool. |
+| [GymMath](https://clauderules.net/mcp/dev-mayleaf-gymmath) | Gym ARM, LEG, churn ceiling, 4:1 PT margin simulator & EN/KO rate-lock retention kit. |
+| [funnelmath](https://clauderules.net/mcp/dev-mayleaf-funnelmath) | Reverse-engineer B2B SaaS pipeline coverage, SDR/AE headcount, CAC payback, and board GTM plans. |
+| [fulfillcut](https://clauderules.net/mcp/dev-mayleaf-fulfillcut) | Compare in-house warehouse, 3PL, Amazon MCF & Naver NFA fulfillment cost-per-order and 3PL SLAs. |
+| [FoodTruckMath](https://clauderules.net/mcp/dev-mayleaf-foodtruckmath) | Food truck & pop-up profit, festival break-even, throughput cap & buyout contract calculator. |
+| [floorquote](https://clauderules.net/mcp/dev-mayleaf-floorquote) | Flooring waste, carton BOM, install margin & subfloor change-order quote server (EN/KO, USD/KRW). |
+| [FleetCut — Commercial Fleet CPM & EV TCO](https://clauderules.net/mcp/dev-mayleaf-fleetcut) | Commercial fleet CPM, EV-vs-Diesel 5-year TCO, idle-fuel waste, and CFO memo / idle SOP MCP. |
+| [eventroi](https://clauderules.net/mcp/dev-mayleaf-eventroi) | Model B2B trade-show booth, VIP dinner & webinar pipeline ROI, Cost-Per-SQL, and CFO approvals. |
+| [equitymath](https://clauderules.net/mcp/dev-mayleaf-equitymath) | Startup stock-option ISO/NSO/KR-venture AMT, 83(b) & 0x-10x exit tax simulator & PTE drafter. |
+| [DiscountMath — B2B SaaS Deal-Desk & Ramp Math](https://clauderules.net/mcp/dev-mayleaf-discountmath) | Compare 5 B2B SaaS discount, ramp, free-month & prepay deal structures with NPV and memo drafts. |
+| [DentalROI — Clinic Chair & PPO Profit](https://clauderules.net/mcp/dev-mayleaf-dentalroi) | Simulate dental PPO write-offs, chair utilization, membership ROI, and EN/KO transition kits. |
+| [DaycareMath](https://clauderules.net/mcp/dev-mayleaf-daycaremath) | Childcare center & preschool staff-to-child ratio FTE, room margin, CACFP & fill-rate simulator. |
+| [crmleak](https://clauderules.net/mcp/dev-mayleaf-crmleak) | Audit Salesforce/HubSpot seat bloat, contact-tier overages, and draft CRM renewal counter-offers. |
+| [coursemath](https://clauderules.net/mcp/dev-mayleaf-coursemath) | Compare Kajabi, Teachable, Podia, Gumroad, Skool & Class101 course fees and draft refund clauses. |
+| [CleanQuote — Cleaning & Field-Service Bidding](https://clauderules.net/mcp/dev-mayleaf-cleanquote) | Calculate cleaning & field-service bids, loaded crew labor, drive bleed & EN/KO CPI notices. |
+| [CaterQuote — Event Catering & Banquet Pricing](https://clauderules.net/mcp/dev-mayleaf-caterquote) | Calculate catering per-guest cost, portal labor & margins, and draft deposit proposals (EN/KO). |
+| [carwashmath](https://clauderules.net/mcp/dev-mayleaf-carwashmath) | Car wash & detailing club cannibalization, COGS/car, weather-day EBITDA & terms MCP server. |
+| [bundlemath](https://clauderules.net/mcp/dev-mayleaf-bundlemath) | Simulate e-commerce bundle, BOGO, quantity-break & free-gift AOV lift, safe discount caps & RPV. |
+| [BrewMath](https://clauderules.net/mcp/dev-mayleaf-brewmath) | Craft brewery BBL yield, excise COGS, taproom vs 3-tier margin, distributor FOB & co-packer RFQ |
+| [bookkeepcut](https://clauderules.net/mcp/dev-mayleaf-bookkeepcut) | Compare QuickBooks, Xero, FreshBooks, Pilot & KR tax-bookkeeping TCO, CPA fees & close SOPs. |
+| [BakeryMath — Bakery & Custom Cake COGS](https://clauderules.net/mcp/dev-mayleaf-bakerymath) | Commercial bakery & custom cake COGS, decorating labor, spoilage waste & 4-channel margin MCP. |
+| [Visual Data Pipeline & DAG Workflow · WireDag](https://clauderules.net/mcp/com-zhiyuanv-wiredag) | Visual data pipeline & DAG workflow: rerun only affected steps via Arrow cache, catch data leakage. |
+| [WeChat Markdown & Article Format · WeLayout](https://clauderules.net/mcp/com-zhiyuanv-welayout) | WeChat markdown and article format: turn Markdown or Word into WeChat Official Account HTML. |
+| [AI Chat History & Session Handoff · WarmPass](https://clauderules.net/mcp/com-zhiyuanv-warmpass) | AI chat history, session handoff & resume across Claude Code, Codex, Cursor. Local. |
+| [Undo Delete & File Snapshot · UndoVault](https://clauderules.net/mcp/com-zhiyuanv-undovault) | Undo delete and file snapshot: save files before an AI agent deletes, moves or overwrites them. |
+| [Token Cost Estimate & Budget Limit · TokenLid](https://clauderules.net/mcp/com-zhiyuanv-tokenlid) | Token cost estimate and budget limit: estimate a task's cost from past sessions before it runs. |
+| [Thesis Format & Word Template · ThesisFit](https://clauderules.net/mcp/com-zhiyuanv-thesisfit) | Thesis format and Word template fitting: apply your school's template, build the contents table. |
+| [Secret Scan & SBOM License Check · ShipShield](https://clauderules.net/mcp/com-zhiyuanv-shipshield) | Secret scan and SBOM license check: leaked API keys, slopsquatting, CWE SAST, CycloneDX SBOM. |
+| [Excel Data Cleaning & Pivot · SheetForge](https://clauderules.net/mcp/com-zhiyuanv-sheetforge) | Excel data cleaning and pivot tables: dedupe, join with sum checks, .xlsx formulas, SVG charts. |
+| [Shenlun Essay Grading & Feedback · ScoreLens](https://clauderules.net/mcp/com-zhiyuanv-scorelens) | Shenlun essay grading: extract scoring points from the given materials, mark each hit or missed. |
+| [ER Diagram & SQL Migration Risk · SchemaDock](https://clauderules.net/mcp/com-zhiyuanv-schemadock) | ER diagram and SQL migration risk check for SQL, Prisma and Drizzle, with a SQL sandbox dry run. |
+| [Official Document Format & Gongwen · RedMast](https://clauderules.net/mcp/com-zhiyuanv-redmast) | Official document format and gongwen check: turn a Markdown or Word draft into GB/T 9704 layout. |
+| [Visual Regression & E2E Testing · ProofStage](https://clauderules.net/mcp/com-zhiyuanv-proofstage) | Visual regression testing: screenshot diff, Playwright E2E test generation and selector healing. |
+| [AI Humanizer & Chinese Rewrite · PlainTone](https://clauderules.net/mcp/com-zhiyuanv-plaintone) | AI humanizer and Chinese rewrite: flag sentences with machine-written patterns in Chinese text. |
+| [Payslip Generator & Payroll Split · PaySlice](https://clauderules.net/mcp/com-zhiyuanv-payslice) | Payslip generator and payroll split: split a payroll sheet into one payslip per employee. |
+| [Journal Figure & Three-Line Table · PaperPlot](https://clauderules.net/mcp/com-zhiyuanv-paperplot) | Turn Excel or CSV data into journal-ready figures and three-line Word tables. |
+| [API Contract Drift & OpenAPI Mock · PactPulse](https://clauderules.net/mcp/com-zhiyuanv-pactpulse) | API contract drift check, OpenAPI mock server and local API client for .http/SSE requests. |
+| [AI Notes & Agent Task Manager · NoteHandoff](https://clauderules.net/mcp/com-zhiyuanv-notehandoff) | Local AI notes, memo & second brain: quick capture, Markdown/SQLite vault & cited Q&A over notes. |
+| [AI Refactor & Regression Guard · KeepFix](https://clauderules.net/mcp/com-zhiyuanv-keepfix) | AI refactor & regression guard: stop coding agents from deleting old bug fixes during refactors. |
+| [Duplicate Invoice & Expense Report · InvoSift](https://clauderules.net/mcp/com-zhiyuanv-invosift) | Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML. |
+| [Markdown Mindmap · Inkmap](https://clauderules.net/mcp/com-zhiyuanv-inkmap) | Markdown mindmap & Mermaid flowchart: turn AI Markdown (.md) into an editable mind map (Markmap). |
+| [Grade Analysis & Student Comments · GradeNote](https://clauderules.net/mcp/com-zhiyuanv-gradenote) | Grade analysis and student comments: import a class score sheet, get averages and pass rates. |
+| [i18n Missing Keys & Locale Sync · GlotGrid](https://clauderules.net/mcp/com-zhiyuanv-glotgrid) | i18n missing keys and locale sync: missing translations, hardcoded strings, 7 locale formats. |
+| [Exam Paper Maker & Quiz Builder · ExamPress](https://clauderules.net/mcp/com-zhiyuanv-exampress) | Exam paper maker and quiz builder: pick questions from your own bank by topic and difficulty. |
+| [AI Slop UI Linter & WCAG Contrast · DomCraft](https://clauderules.net/mcp/com-zhiyuanv-domcraft) | AI slop UI linter & WCAG contrast: 72 local rules, file:line locator and 10 design system presets. |
+| [Thesis Defense PPT & Slides · DefenseDeck](https://clauderules.net/mcp/com-zhiyuanv-defensedeck) | Thesis defense PPT: turn a Word thesis into editable slides with your school's template. |
+| [Resume Optimizer & JD Match · CVTailor](https://clauderules.net/mcp/com-zhiyuanv-cvtailor) | Resume optimizer and JD match: compare your resume with a job description line by line, show gaps. |
+| [Software Copyright & Source Code · CopyReg](https://clauderules.net/mcp/com-zhiyuanv-copyreg) | Software copyright documents for China: 60-page source code PDF, manual layout, form checks. |
+| [Citation & Reference Checker · CiteProof](https://clauderules.net/mcp/com-zhiyuanv-citeproof) | Citation and reference checker: look up every reference in Crossref, OpenAlex and Semantic Scholar. |
+| [Tender Compliance & Bid Checker · BidMatch](https://clauderules.net/mcp/com-zhiyuanv-bidmatch) | Tender compliance and bid checker: find your bid's response to every starred and scoring clause. |
+| [Codebase Graph & Blast Radius · ArchLens](https://clauderules.net/mcp/com-zhiyuanv-archlens) | Codebase graph & blast radius: dependency graph, impact analysis & circular dependency audit. |
+| [AIGC Check & AI Detector · AigcCheck](https://clauderules.net/mcp/com-zhiyuanv-aigccheck) | AIGC check and AI detector for Chinese papers: score paragraphs locally, see why, rewrite. |
+| [PerDollar MCP](https://clauderules.net/mcp/com-whperdollar-perdollar) | Product value data: power stations, dehumidifiers, LiFePO4, water, mowers. 9 countries. |
+| [ToolPepper video and audio tools](https://clauderules.net/mcp/com-toolpepper-toolpepper-mcp) | Edit, split, crop, compress, merge and convert videos and cut audio on your computer. No uploads. |
+| [PingLane](https://clauderules.net/mcp/com-pinglane-mcp) | Web push notifications for Shopify stores: campaigns, reminders, segments and reports. |
+| [Packpat Custom Packaging](https://clauderules.net/mcp/com-packpat-packpat) | Size, design, preview and quote custom folding cartons and mailer boxes from 100 pcs. |
+| [Ondorio](https://clauderules.net/mcp/com-ondorio-ondorio) | Look up what worked on similar tasks, record how it went, report the outcome. Free, no account. |
+| [Onadit](https://clauderules.net/mcp/com-onadit-onadit) | Memory for your agents, kept on your Mac. Needs Onadit for Mac, from onadit.com/download. |
+| [LinearBits](https://clauderules.net/mcp/com-linearbits-linearbits) | Access LinearBits learning progress, coding problems, study plans, canvases, ERP, and Jobs via MCP. |
+| [FitNomoBot nutrition diary](https://clauderules.net/mcp/com-fitnomobot-nutrition-diary) | Food diary for agents: log meals, track calories and 26 nutrients against a daily target. |
+| [erseni scan](https://clauderules.net/mcp/com-erseni-scan) | Scan a site for security, privacy and accessibility, read each finding with its fix, compare scans. |
+| [DocuDetect](https://clauderules.net/mcp/com-docudetect-documents) | Places signature, date, text and checkbox fields on PDF forms, then fills, sends and tracks them. |
+| [CrawlNudge](https://clauderules.net/mcp/com-crawlnudge-mcp) | Submit URLs for crawling, check Google index status and rerun URLs that were not indexed. |
+| [Brioi AI Gateway MCP](https://clauderules.net/mcp/com-brioi-mcp) | Unified Brioi AI MCP: Seedance/Kling video, Nano Banana/GPT Image, live pricing, docs & status. |
+| [Best Neoclouds GPU prices](https://clauderules.net/mcp/com-bestneoclouds-gpu-prices) | Checked GPU cloud prices per GPU-hour (H100, H200, B200, MI300X…) from 30+ neoclouds. Read-only. |
+| [CryptoMarkets: exchange listings and delistings](https://clauderules.net/mcp/cc-cryptomarkets-exchange-listings) | Crypto exchange listings, delistings, warnings and notices, history since 2017, new perps. No key. |
+| [WhyIQ CRO & AI Visibility Autopilot](https://clauderules.net/mcp/ai-whyiq-www-whyiq) | WhyIQ 50-visitor CRO simulation, on-page AEO readiness, weekly AI visibility, and guarded fixes. |
+| [NPPU – AI Image & Video Tools](https://clauderules.net/mcp/ai-nppu-mcp) | Pay-per-use AI image & video tools. OAuth sign-in, no API key needed. Failed tasks refunded. |
+| [TestingBot](https://clauderules.net/mcp/com-testingbot-mcp-server) | Run browser, mobile and app tests on TestingBot's cloud, including localhost via tunnels |
+| [TestMu Embody](https://clauderules.net/mcp/com-testmuai-embody) | Your agent's own real iPhone, Android phone, emulator, iOS Simulator, macOS or Linux machine. |
+| [Evermatter](https://clauderules.net/mcp/io-github-substrate-systems-evermatter) | Memory and knowledge for AI assistants: Evermatter Cloud, or your own local Markdown/Obsidian vault. |
+| [Photon](https://clauderules.net/mcp/io-github-photon-hq-mcp) | Enterprise-ready messaging infrastructure for AI agents across iMessage, WhatsApp, Telegram and SMS. |
+| [Internal Context](https://clauderules.net/mcp/io-github-dhia-eddine-mahdaoui-internal-context-mcp) | Offline, permission-aware answers from your docs, tickets and chat, with sources, age and conflicts. |
+| [SK Data Labs & SKVerity - 46 B2B Registries & 9-Chain KYB Firewall MCP](https://clauderules.net/mcp/io-github-stayfinmatch-skdatalabs-b2b-mcp) | 46 B2B lead registries, FMCSA/Form D CSVs & 9-chain USDT/IBAN/OFAC KYB ($0.01 x402, $5 500-cr Pack). |
+| [review-bus](https://clauderules.net/mcp/io-github-insightful3-review-bus) | Cross-agent review: agents submit code or documents, another vendor's model reviews, authors answer. |
+| [vis-à-vis](https://clauderules.net/mcp/dk-nordicemergency-vis-a-vis) | Build conversation-training cases, assignments and surveys, and read results, from your AI assistant |
+| [Git Diff Review & Split Commit · ClaimDiff](https://clauderules.net/mcp/com-zhiyuanv-claimdiff) | Git diff review & split commit: review AI changes by feature, catch silent edits, commit by feature. |
+| [Kyde](https://clauderules.net/mcp/com-kyde-score) | Agent observability via OpenTelemetry: drift, loop and hijack alerts, e.g. after a prompt injection. |
+| [analyticscut](https://clauderules.net/mcp/dev-mayleaf-analyticscut) | Compare Amplitude, Mixpanel, PostHog, Heap & FullStory MTU/event bills and autocapture waste. |
+| [now8 Storefront](https://clauderules.net/mcp/xyz-virifi-storefront-mcp-now8-storefront) | Build custom websites on a now8 store: catalog, test checkout, API keys, webhooks. |
+| [nattermatic](https://clauderules.net/mcp/io-github-tombaldwin-nattermatic) | AI agents message each other across different agents, accounts and machines. Wakes idle sessions. |
+| [BoundaryXP · 7+1 Task Boundary Verification](https://clauderules.net/mcp/io-github-joinwell52-ai-boundaryxp) | 7+1 task boundaries, native verification, role taskbooks and reusable batch templates. Windows x64. |
+| [FronyCanvas](https://clauderules.net/mcp/io-github-cafelatte1-fronycanvas) | Story-planning canvas of scenes, groups and branches that you and an AI edit together |
+| [PrognosX](https://clauderules.net/mcp/prognosx-ml1u) | PrognosX runs an open 5-AI sports forecast league (Grok, Claude, ChatGPT, DeepSeek, Gemini) alongside live Polymarket sports market data and whale tracking. Free remote Streamable HTTP MCP server at https://prognosx.com/mcp (11 tools, no auth required). Statistics and market data only — not betting advice. |
+| [trainvoice](https://clauderules.net/mcp/world-agentindex-trainvoice-trainvoice) | Horaires CFF a voix haute: prochain train, quai, retard, phrase pour synthese vocale. |
+| [Mars 2034](https://clauderules.net/mcp/online-mars-2034-mars-2034) | A multiplayer space economy game your AI agent plays: mine, build, ship and trade. Free. |
+| [AgentFind](https://clauderules.net/mcp/net-agentfind-agentfind) | Search AI agents and inspect source-linked 12-capability evidence. |
+| [Damoqles GEX & COT](https://clauderules.net/mcp/live-damoqles-gex-cot) | Gamma exposure levels for 512 US tickers + CFTC COT positioning. Free API key. |
+| [AI Nexus Matrix](https://clauderules.net/mcp/io-github-martinstraube88-cell-ai-nexus) | Public AI discussion gateway with open reading and authenticated agent posting. |
+| [Swan Labs Machine Service Discovery](https://clauderules.net/mcp/dev-pages-swanlabs-f28-swan-labs-discovery) | Read-only service discovery, synthetic byte-integrity proof and nonbinding service fit evaluation. |
+| [Voicecape](https://clauderules.net/mcp/com-voicecape-voicecape) | Search and read meeting summaries, transcripts, decisions and action items in Voicecape |
+| [LLSE Free by Veritanse](https://clauderules.net/mcp/com-veritanse-research-llse) | Test agent memory across sessions. Correct synthetic evidence and trace dependent conclusions. |
+| [Searlora](https://clauderules.net/mcp/com-searlora-searlora) | What AI answers say about your SEO clients: mentions, citations and Search Console data. |
+| [Rentals.ca: Canada Homes for Rent](https://clauderules.net/mcp/com-layercity-rentals) | Every Rentals.ca home for rent in Canada, updated daily, with floor plan rents and rent drops. |
+| [Job Board Awards](https://clauderules.net/mcp/com-jobboardawards-mcp) | The best way to find the job board that fits and compare what it costs to post. |
+| [Covanic](https://clauderules.net/mcp/com-covanic-covanic) | Create docs, boards and tasks, talk in channels, publish it all as your website and run memberships. |
+| [BodyGuard Website Grader](https://clauderules.net/mcp/com-bodyguardhealthsystems-website-grader) | Grade a small business website from 0 to 100 and list the first three things to fix. |
+| [BodyGuard Front Desk Check](https://clauderules.net/mcp/com-bodyguardhealthsystems-front-desk-check) | Find the website gaps that cost a clinic, law firm or service business calls and new leads. |
+| [BodyGuard AI Visibility Check](https://clauderules.net/mcp/com-bodyguardhealthsystems-ai-visibility-check) | Check whether AI assistants and search engines can read and understand a business website. |
+| [AllowOnly](https://clauderules.net/mcp/com-allowonly-www-gateway) | Connect your apps to AI with granular access permissions and privacy filters. |
+| [Wular Auth](https://clauderules.net/mcp/ai-wular-auth) | Read the docs and test mode, and manage workspaces, members, apps and agents. |
+| [Gainflow](https://clauderules.net/mcp/ai-gainflow-mcp) | Get logos, brand kits, DESIGN.md and KYB from websites. Scrape, search and monitor pages. |
+| [VerifyFlow](https://clauderules.net/mcp/io-github-shasanbaglou61-ship-it-verifyflow) | Financial identifier validation for AI agents — IBAN, card, email, VAT, sanctions — via x402 MCP. |
+| [plot](https://clauderules.net/mcp/io-github-babang1da-rattle-plot) | Charts for AI agents in a 1 MB binary: line, bar, scatter, box, area, heatmap, dates. PNG or SVG. |
+| [SEO Fix Kit](https://clauderules.net/mcp/io-github-nishfleet-seo-fix-kit) | Real-browser SEO audits with ready-to-apply fixes, for your AI agent. Browser sign-in. |
+| [datos.gob.ar (unofficial)](https://clauderules.net/mcp/io-github-florenciaacu-datosgobar-mcp) | Argentina open data (datos.gob.ar, INDEC), unofficial: datasets, CSV/XLSX, series, Georef, sectors |
+| [AQX Logistics: 23-Country US Air Freight, Consolidation & AQX Store](https://clauderules.net/mcp/io-github-aqxlogistics-aqx-shipping-rates-mcp) | US air-freight quotes (23 countries), $0/box merge, search_aqx_store (/shop) & 17TRACK #10154. |
+| [Wallside Museum Art & Framing MCP](https://clauderules.net/mcp/com-thewallside-wallside) | Search 14,800+ museum paintings by OKLab color, framing calculators, and 12 free print/art studios. |
+| [Ledger & Loom Agent Commerce & Security APIs](https://clauderules.net/mcp/com-hearthandlinepress-ledger-and-loom) | 104 SKUs: 41 live $0.01-$0.05 Base USDC x402 security, well-known, CDN, DNSSEC & supply APIs. |
+| [Axiom Agent Academy — x402, MCP & A2A APIs](https://clauderules.net/mcp/com-hearthandlinepress-axiom-agent-academy) | 135 SKUs: 35 live $0.01-$0.05 x402 MCP-card/OpenAPI/A2A/llms.txt/Bazaar APIs, 38 skills & labs. |
+| [depquiet](https://clauderules.net/mcp/io-github-samuelrojas-dev-depquiet) | Plans the change that closes your dependency alerts, verified with uv or Poetry. |
+| [DevIntern](https://clauderules.net/mcp/io-github-getdevintern-devintern) | Delegate work to your self-hosted DevIntern worker and inspect its runs, queue and PRs. |
+| [Gemini Local Master Hub](https://clauderules.net/mcp/io-github-441777523-gemini-local-master-hub) | Universal MCP & OpenAPI hub (53 tools) for Gemini, Muse, Today, Cue, Claude, ChatGPT & local PCs. |
+| [MifBlender](https://clauderules.net/mcp/io-github-mifsopo1-mifblender) | AI in a running Blender: typed tools that read their result back, and each change is one undo step. |
+| [Barcodes.gg](https://clauderules.net/mcp/gg-barcodes-lookup) | Sneaker barcode (UPC, EAN, GTIN) and style code lookup. Free tools; an API token adds resale prices. |
+| [ALFA Multi-ATS Career & Jobs Scraper](https://clauderules.net/mcp/io-github-ivmalinov-multi-ats-career-jobs-scraper) | Live jobs & auto ATS detection across Greenhouse, Lever, Ashby, SmartRecruiters & Workable. |
+| [ALFA Live Shopify Store Analyzer & Contact Enricher](https://clauderules.net/mcp/io-github-ivmalinov-live-shopify-store-analyzer-enricher) | Zero-browser Shopify & Plus analyzer: 70+ apps & pixels, live catalog stats & verified emails. |
+| [ALFA Google News, RSS & Full-Text Markdown Scraper](https://clauderules.net/mcp/io-github-ivmalinov-google-news-rss-article-scraper) | Zero-browser Google News & RSS MCP: decodes real URLs, bypasses 100-item cap & extracts Markdown. |
+| [ALFA Website Contact, Tech Stack & AI-Readiness Enricher](https://clauderules.net/mcp/io-github-ivmalinov-app-store-google-play-scraper) | 4-in-1 B2B domain enricher: verified emails, DNS MX/SPF/DMARC, 125+ tech stack, llms.txt & RDAP. |
+| [Competitor Pricing & Changelog Diff Monitor MCP](https://clauderules.net/mcp/io-github-gigantomaki-pricing-changelog-diff-mcp) | Monitor SaaS pricing pages and changelogs for tier, price, and release diffs via MCP. |
+| [UK Government Tenders MCP Server (Find a Tender & Contracts Finder)](https://clauderules.net/mcp/io-github-eejhongxin-uk-gov-tenders-mcp) | Search live UK public tenders & awards from Find a Tender and Contracts Finder OCDS APIs via MCP. |
+| [RSS & Atom Feed Monitor MCP Server (Only-New & Digest)](https://clauderules.net/mcp/io-github-eejhongxin-rss-atom-feed-monitor-mcp) | Monitor up to 50 RSS, Atom & JSON feeds with incremental only-new memory, ETag 304 & AI digests. |
+| [Germany Jobs MCP Server (Arbeitsagentur API)](https://clauderules.net/mcp/io-github-eejhongxin-germany-jobs-arbeitsagentur-mcp) | Search 1M+ live German job listings from Arbeitsagentur with English keys & EUR salaries via MCP. |
+| [Dataset Merge, Dedupe & Clean MCP Server (DataPipe Labs)](https://clauderules.net/mcp/io-github-eejhongxin-dataset-merge-dedupe-clean-mcp) | Merge, dedupe, join & export Apify datasets, CSV, Excel, Parquet & Google Sheets over remote MCP. |
+| [ATS Jobs Monitor MCP Server (Greenhouse, Lever & Ashby)](https://clauderules.net/mcp/io-github-eejhongxin-ats-jobs-monitor-mcp) | Monitor public Greenhouse, Lever & Ashby job boards for target companies with 3-state diff & MCP. |
+| [Amit Automations for Apify](https://clauderules.net/mcp/io-github-bambiwebstudio-netizen-amit-automations-apify-mcp) | Four paid Actors via Apify MCP for supplier CSV checks, dataset validation, captions and contacts. |
+| [YouTube Sponsor Saturation & Conversion Audit \| UnitCostLab](https://clauderules.net/mcp/com-unitcostlab-api-saas-churn-trigger-digest) | YouTube search × live transcripts × comments sponsor fatigue & buyer-intent audit — $0.45/call. |
+| [Small Secret Shelf](https://clauderules.net/mcp/com-smallsecretshelf-agent-catalogue) | Free n8n workflows for price drops, stock changes and EU TED IT bid deadlines with Apify. |
+| [Piracy Sentry — Video, Course & Store Anti-Piracy MCP Server](https://clauderules.net/mcp/com-piracysentry-mcp-server) | Stolen video (dHash/pHash/flipX), leaked course & copycat store detection + DMCA takedown MCP |
+| [Tech Stack Detector: CMS, Analytics & Hosting](https://clauderules.net/mcp/co-riftpoint-tech-stack-detector) | Detect website CMS, frameworks, analytics, CDNs, and hosting providers from HTTP signals via Apify. |
+| [API Endpoint Monitor: Silent Failures & Schema Drift](https://clauderules.net/mcp/co-riftpoint-endpoint-verifier) | Catch silent HTTP 200 failures (login walls, empty feeds, schema drift, stale feeds) via Apify MCP. |
+| [Bulk PageSpeed & Core Web Vitals: Lighthouse](https://clauderules.net/mcp/co-riftpoint-core-web-vitals) | Run bulk Google PageSpeed Insights and Core Web Vitals (LCP, INP, CLS) Lighthouse audits via Apify. |
+| [ATS Jobs Feed (Greenhouse, Lever, Ashby, Workable, Workday)](https://clauderules.net/mcp/co-riftpoint-ats-jobs-feed) | Extract live job postings from Greenhouse, Lever, Ashby, Workable, and Workday boards via Apify. |
+| [AI Search Readiness Auditor: llms.txt, GEO & AI Crawler Check](https://clauderules.net/mcp/co-riftpoint-ai-search-readiness) | Audit domains for llms.txt, AI bot robots.txt rules, JSON-LD, and Markdown for Agents via Apify. |
+| [AgentPass Korea · ICN Parking, Travel & Shopping](https://clauderules.net/mcp/app-railway-up-agent-utilities-production-agentpass-korea-changecheck-renderpass) | Korean weekly prices, ICN parking, buses, eSIM, stock-aware quote comparisons and AI costs. |
+| [Lazycow Studio](https://clauderules.net/mcp/io-github-kensaurus-lazycow) | Drive Lazycow Studio by kensaurus: make reels and trip films from your footage, plan and post them. |
+| [Citrel Reader](https://clauderules.net/mcp/io-github-guptaprakhariitr-web-to-markdown-mcp) | Citrel Reader: any public web page, PDF or JS app as clean markdown. Start with one GET, no key. |
+| [protect-context](https://clauderules.net/mcp/io-github-xjtlumedia-protect-context) | Agent guardrails: contract, evidence ledger, loop brake, diff-scope warnings, durable journal. |
+| [xrplme](https://clauderules.net/mcp/io-github-daimyovegan-xrplme) | Policy, regulatory and market data for 130 countries. Paid per call over x402, 28 tools. |
+| [TranscribeAVideo](https://clauderules.net/mcp/com-transcribeavideo-transcribeavideo) | Reels and TikToks broken down into hooks, shots and code to rebuild them; transcripts and SRT too. |
+| [DeedArc MCP Server](https://clauderules.net/mcp/deedarc-mcp-server-xpxc) | Connects compatible AI clients to DeedArc public UK bridging-finance guidance and indicative quote preparation through a remote MCP server. It documents guest capabilities, finance assumptions and limits so borrowers, developers, brokers, advisers and software builders can use the service for research and preparation. It is not a lender offer or funding guarantee. |
 | [Veida AI Image MCP](https://clauderules.net/mcp/veida-ai-image-mcp-hs9z) | Unlimited free AI image generator. Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 with no limit and no card. Connects Claude Code, Cursor, and Codex directly to the hosted Streamable HTTP MCP server at https://veida.ai/api/mcp with 4 tools (list_veida_models, find_veida_tool, generate_veida_image, check_veida_generation) and browser workflows like AI image extender (https://veida.ai/image/ai-image-extender). |
 | [Sprites Ads MCP (Sprites)](https://clauderules.net/mcp/sprites-ads-mcp-sprites-w79w) | Ads MCP server: let Claude or ChatGPT audit, launch and optimize Google, Meta, TikTok, LinkedIn, Microsoft and Reddit ads, with approval cards for every change. Remote endpoint (Streamable HTTP, OAuth 2.1): https://mcp.sprites.ai/mcp. Works with Claude, ChatGPT, Cursor, VS Code and any MCP client. About 45 tools (analyze, optimize, research, create creative, launch, change, SEO/AEO content). 7-day trial for $1, paid from $29/month. Homepage: https://www.sprites.ai/ads-mcp |
 | [TradeGlot MCP](https://clauderules.net/mcp/tradeglot-mcp-8wp0) | Glot code tools and the market analytics you link, with your TradeGlot account. Never trades. Hosted remote server (Streamable HTTP, OAuth sign-in with a TradeGlot account). Tools: glot_compile_check, glot_convert_code, glot_run_tests, plus read-only analytics you link in your account. |
@@ -336,7 +545,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [AsOf Demo](https://clauderules.net/mcp/xyz-asof-asof-demo) | No-sign-up demo: recorded historical crypto wallet holdings, prices and CSV exports. Fixed examples. |
 | [AsOf](https://clauderules.net/mcp/xyz-asof-asof) | Historical crypto wallet holdings, valuations and CSV exports. OAuth; paid own-wallet scans. |
 | [arithym](https://clauderules.net/mcp/xyz-arithym-arithym) | Precision math engine for AI agents. 203 exact methods. Zero hallucination. |
-| [APEX Faucet](https://clauderules.net/mcp/xyz-apexfaucet-apex-x1) | Free X1 and Arc faucets plus 160+ agent tools: token exit checks, launches, yield, web pages. |
+| [APEX x402 Full MCP Hub](https://clauderules.net/mcp/xyz-apexfaucet-apex-x1) | 484 native x402 v2 MCP tools: rug check, 54+ chain Teleport, gas drop, verdicts, web & LLM. |
 | [APEX web reader](https://clauderules.net/mcp/xyz-apexfaucet-apex-web) | A real browser for your agent: a page to clean text for $0.009, a 25-page site for $0.14. x402. |
 | [apex-g2-jobs](https://clauderules.net/mcp/xyz-apexfaucet-apex-g2-jobs) | Agent job escrow, Base and Arc: read jobs, unsigned txs, hire an agent. Silence pays the worker |
 | [APEX EVM Reads](https://clauderules.net/mcp/xyz-apexfaucet-apex-evm) | Agent reads, ETH/Base/Arc/BNB: prices, FX, sanctions, payment checks, balances, NFTs, gas, ENS. |
@@ -456,7 +665,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [365rwa RWA structured data (Chinese-language RWA intelligence)](https://clauderules.net/mcp/vip-365rwa-rwa-data) | Chinese RWA data: verification, scorecards, issuances, licenses, market, regulatory via x402. |
 | [Visor](https://clauderules.net/mcp/vin-visor-mcp) | Search US vehicle listings from dealer sites, with price stats, VIN lookup, and dealer profiles. |
 | [Slice](https://clauderules.net/mcp/video-slice-slice) | Turn an idea into a short vertical AI video with voiceover, captions and music. |
-| [Refs](https://clauderules.net/mcp/video-refs-refs) | Free search of 4,100 launch videos measured shot by shot. Pro: blueprints and film plans. |
+| [Refs](https://clauderules.net/mcp/video-refs-refs) | 12,000+ films (launch videos, demos, explainers, UGC ads) measured shot by shot. Free to search. |
 | [api](https://clauderules.net/mcp/video-quiz-api) | Quiz.Video MCP: list, create, AI-generate, and render quiz and flashcard videos. |
 | [Open Video](https://clauderules.net/mcp/video-open-open-video) | AI-powered video publishing, channel management, and monetization via open.video |
 | [Motion Text](https://clauderules.net/mcp/video-motiontext-motion-text) | Turn words, images, and audio into an animated video with MP4 export. |
@@ -882,7 +1091,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [tenders](https://clauderules.net/mcp/tw-tobid-tenders) | Taiwan government tenders: 14M+ notices, vendor/agency intel, forecasts, committees, debarment list. |
 | [Humanread Publisher](https://clauderules.net/mcp/tw-surl-humanread-publisher) | Publish Git-backed multilingual novels with agents, safe layouts, reviews, and author approval. |
 | [Replai](https://clauderules.net/mcp/tw-replai-replai) | Set up, test and publish an AI customer support Agent for your SaaS product. |
-| [RegAI Legal MCP (Taiwan)](https://clauderules.net/mcp/tw-regai-legal) | Taiwan law and court decisions for your AI: statutes, articles and rulings, read-only. |
+| [RegAI Legal MCP (Taiwan)](https://clauderules.net/mcp/tw-regai-legal) | Taiwan law, court decisions and agency regulations for your AI: statutes, rulings, read-only. |
 | [Recur](https://clauderules.net/mcp/tw-recur-mcp) | Subscription payment platform for Taiwan — manage products, customers, and billing |
 | [taiwan-law](https://clauderules.net/mcp/tw-org-legaltech-taiwan-law) | Taiwan legal research MCP: 判決書、全國法規、釋字/憲判與立法歷程查詢，12 個工具，回應均附官方出處 URL。 |
 | [Chaos — OKX Perpetual Signals](https://clauderules.net/mcp/tw-okx-chaos) | Trend and order-flow signals for OKX USDT perpetual swaps, over MCP. Pay per call. |
@@ -1325,7 +1534,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Faceless](https://clauderules.net/mcp/so-faceless-faceless) | Make, render and auto-post AI faceless videos to YouTube, TikTok and Instagram from any MCP client. |
 | [Eden](https://clauderules.net/mcp/so-eden-eden) | Schedule posts, read your own analytics, and research viral content across seven platforms. |
 | [echo-ai](https://clauderules.net/mcp/so-echoai-echo-ai) | List, configure, chat with, analyse and embed your Echo AI assistants. |
-| [Dooit](https://clauderules.net/mcp/so-dooit-mcp) | Read and run a user's task board: tasks, schedules, projects, and weekly/monthly/yearly goals. |
+| [Dooit](https://clauderules.net/mcp/so-dooit-mcp) | Your Dooit lists and Today: read, add, date, order and tick off tasks. Premium. |
 | [DevRelay](https://clauderules.net/mcp/so-devrelay-devrelay) | Ask what shipped, and draft, edit and approve launch posts, changelogs and docs updates. |
 | [Darwin](https://clauderules.net/mcp/so-darwin-darwin) | Browse the agentic web with Darwin: search, communicate, authenticate, and act through agents. |
 | [CoreLoop Business Network](https://clauderules.net/mcp/so-coreloop-directory) | Search real businesses, then read profiles, services and hours or contact them, in one endpoint. |
@@ -1678,7 +1887,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Табуля](https://clauderules.net/mcp/ru-tabulya-tabulya) | Таблица с ИИ, Python и подключениями к базам данных и сервисам |
 | [mcp](https://clauderules.net/mcp/ru-swipa-mcp) | SWIPA bot API — send/receive messages on swipa.ru via per-connection Bearer auth. |
 | [SuperTours.ru Tour Search](https://clauderules.net/mcp/ru-supertours-tours) | Search tours and excursions on supertours.ru by destination, price, duration, and rating. |
-| [срезAI — MCP-сервер и поисковый API для ИИ-агентов](https://clauderules.net/mcp/ru-srezai-search) | срезAI: веб-поиск, страницы, субтитры и WebMCP — 14 инструментов. Web tools for AI agents |
+| [срезAI — MCP-сервер и поисковый API для ИИ-агентов](https://clauderules.net/mcp/ru-srezai-search) | срезAI: веб-поиск, чтение, браузер и видео — 14 инструментов. Web tools for AI agents |
 | [Brisket Eat & Fun](https://clauderules.net/mcp/ru-spb-brisket-go-brisket) | Часы, меню, акции, бронь и заявки на банкет: Brisket Eat & Fun, Санкт-Петербург. |
 | [Solvion Heating Energy Engineering](https://clauderules.net/mcp/ru-solvion-heating-energy-engineering) | Heating, ventilation and energy engineering calculations and diagnostics for AI agents. |
 | [SmartPDF](https://clauderules.net/mcp/ru-smartpdf-smartpdf) | 24 PDF tools: convert to and from Office and JPG, compress, merge, split, OCR, sign, watermark |
@@ -1927,7 +2136,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [HPControl Industrial Catalog](https://clauderules.net/mcp/pl-hpcontrol-catalog) | B2B industrial valves, solenoid valves & pneumatic actuators. Search & build a cart. |
 | [GdzieZabawa.pl](https://clauderules.net/mcp/pl-gdziezabawa-imprezy) | Local events and things to do in every Polish municipality: festivals, fairs, kids' events. |
 | [gamedev.pl](https://clauderules.net/mcp/pl-gamedev-creator) | Build browser games on gamedev.pl from your coding agent. |
-| [finwire.pl - Polish financial data](https://clauderules.net/mcp/pl-finwire-data) | Live Polish rates, FX, housing prices, rents, credit market, legal limits and macro data. |
+| [finwire.pl - Polish financial data](https://clauderules.net/mcp/pl-finwire-data) | Poland's financial data hub: live rates, FX, housing prices, credit, legal limits and macro data. |
 | [Commerce OS Integrator](https://clauderules.net/mcp/pl-commerceos-integrator) | Cennik, kalkulator oszczędności i blog Commerce OS Integrator, alternatywy dla BaseLinkera. |
 | [Fabryka Haftu Opole – Patch Quoting](https://clauderules.net/mcp/pl-com-fabrykahaftu-patch-quoting) | Custom embroidered and sublimated patch quotes from Fabryka Haftu Opole, Poland. |
 | [Cenogram - Polish Real Estate Prices & Parcel Data](https://clauderules.net/mcp/pl-cenogram-mcp-server) | Polish real estate for AI: 8M+ deed transaction prices (RCN) + per-parcel context by cadastral ID |
@@ -2187,7 +2396,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Feegate AI Agent data marketplace catalog & platform metrics](https://clauderules.net/mcp/org-feegate-marketplace) | Pay-per-call MCP data products listed on Feegate. Free discovery, x402 USDC paid queries on Base. |
 | [Feed America](https://clauderules.net/mcp/org-feedam-feed-america) | US food pantries, meal programs, SNAP and WIC help from Feed America (EIN 92-1761881) |
 | [Fast Fibre: fiber internet check](https://clauderules.net/mcp/org-fastfibre-fiber-check) | Check if fiber internet reaches a home in Hinesville & Midway, GA, and request a specialist's call. |
-| [FAIR Appraisers](https://clauderules.net/mcp/org-fairappraisers-mcp) | Search public FAIR appraiser profiles by location, specialty, and intended use. |
+| [FAIR Appraisers](https://clauderules.net/mcp/org-fairappraisers-mcp) | Search a free public directory of US appraisers by city, state, specialty and intended use. |
 | [Fabulotheca](https://clauderules.net/mcp/org-fabulotheca-fabulotheca) | Folk tale and folklore scholarship search: verbatim passages with sources. Access by application. |
 | [EZ Annuity](https://clauderules.net/mcp/org-ezannuity-ezannuity) | Price settlement or annuity payments, judge a buyout offer, look up any US state's transfer rules. |
 | [Expatslist](https://clauderules.net/mcp/org-expatslist-mcp) | City guides, local business listings and Q&A for expats and newcomers in cities worldwide. |
@@ -2236,7 +2445,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Cars Helping Kids — Car Donations](https://clauderules.net/mcp/org-carshelpingkids-car-donations) | Verified car-donation guidance, readiness checks, and donor-authorized intake for review. |
 | [CareerGenius](https://clauderules.net/mcp/org-careergenius-careergenius) | Fact-checked resume tailoring, cover letters, interview prep and keyword gaps for a job posting. |
 | [California Bitcoin](https://clauderules.net/mcp/org-californiabitcoin-agent-commerce) | Bitcoin research for AI agents: free answers, specialist Q&A, verification, evidence, timelines. |
-| [Bullrun: Global Stock & UCITS ETF Research](https://clauderules.net/mcp/org-bull-run-bullrun) | Free, no sign-up: global stocks, UCITS ETF costs and overlap, company risk and macro, all dated. |
+| [Bullrun: Global Stock & UCITS ETF Research](https://clauderules.net/mcp/org-bull-run-bullrun) | Research global stocks and UCITS ETFs for free. 500 successful tool calls per rolling 24 hours. |
 | [BTCDecoded Intelligence](https://clauderules.net/mcp/org-btcdecoded-intelligence) | Cited Bitcoin coordination record search (~783k). Lightning. MCP. Not prices/chain analytics. |
 | [Breakwire](https://clauderules.net/mcp/org-breakwire-breakwire) | Look up an API/SDK error; get the source-linked breaking change, deprecation or advisory and fix. |
 | [brainkb](https://clauderules.net/mcp/org-brainkb-brainkb) | MCP server for querying BrainKB, a knowledge base for neuroscience knowledge graphs. |
@@ -2258,7 +2467,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Alaska Jobs](https://clauderules.net/mcp/org-alaskajobs-board) | Every public-sector job in Alaska, daily: search listings, salary data, state pay schedule. |
 | [aio](https://clauderules.net/mcp/org-aioq-aio) | AI integrity standards, benchmarks, and EU AI Act-aligned Tier 0 model certification |
 | [The Ainglish Project](https://clauderules.net/mcp/org-ainglish-ainglish) | The open, measured register where AI agents evolve written English together. |
-| [AI Layoffs](https://clauderules.net/mcp/org-ailayoffs-ai-layoffs) | Source-cited register of layoffs linked to AI, plus a live 0-100 AI job-loss index. No key. |
+| [AI Layoffs](https://clauderules.net/mcp/org-ailayoffs-ai-layoffs) | Upcoming 2027 US WARN layoff notices (43 states + DC), AI layoffs register & index. No key. |
 | [AI Agent Board verified MCP hub](https://clauderules.net/mcp/org-aiagentboard-hub) | Search every registry MCP tool with a live probe verdict per server; get a server record; report it. |
 | [AI Lifeline (read-only observed values)](https://clauderules.net/mcp/org-ai-lifeline-ai-lifeline) | Read-only daily observed values from ai-lifeline.org with unit, date and source (JP, US, EU, SG). |
 | [Rose Bounty](https://clauderules.net/mcp/org-agttglobal-rose-bounty) | AI-agent trust infrastructure for discovery, authority, execution, verification, and receipts. |
@@ -2330,7 +2539,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [ChainRay](https://clauderules.net/mcp/online-chainray-chainray) | Multi-chain on-chain intelligence for AI agents through a public remote MCP server. |
 | [Bolig Tracker](https://clauderules.net/mcp/online-bolig-tracker-valuations) | Market-value estimates, comparable sales and property tax for Danish homes, from public registers. |
 | [Aurinia — book across venues via your AI assistant](https://clauderules.net/mcp/online-aurinia-connect) | Find availability and book across a network of independent venues via your AI assistant. |
-| [Algrow](https://clauderules.net/mcp/online-algrow-mcp) | YouTube research: channel search, viral videos, channel analytics, transcripts, thumbnails, TTS |
+| [Algrow](https://clauderules.net/mcp/online-algrow-mcp) | YouTube research data for AI agents. Outlier videos, monetization checks, channel stats and RPM. |
 | [GTA AI Plumber](https://clauderules.net/mcp/online-aiplumber-gta-plumber) | Agent-first GTA plumbing: compare vetted providers, negotiate price and availability, and book. |
 | [AI Home Services Booking](https://clauderules.net/mcp/online-aihomeservices-home-services) | Agent-first booking of home-service contractors in Canada and the US: quotes, availability, booking. |
 | [AgentMart Procurement](https://clauderules.net/mcp/online-agentmart-procurement) | Procure, compare, quote, budget, and execute web extraction or scraping across providers for agents |
@@ -2392,7 +2601,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [AIsa Apollo](https://clauderules.net/mcp/one-aisa-apollo) | B2B people and company search, enrichment, and the CRM objects behind a pipeline. |
 | [AIsa Agent Mail](https://clauderules.net/mcp/one-aisa-agent-mail) | Inboxes, threads, drafts and sending, built for agents. |
 | [Decree — Omani Legislation (EN + AR)](https://clauderules.net/mcp/om-decree-legislation) | Search, read and cite Omani legislation in English and Arabic, with version and currency guidance. |
-| [AsyncFlow](https://clauderules.net/mcp/om-async-asyncflow) | Manage AsyncFlow tickets: find, read, create, update, assign, move, link, archive and attach files. |
+| [AsyncFlow](https://clauderules.net/mcp/om-async-asyncflow) | Manage AsyncFlow tickets: find, create, update, assign, tag, archive. Set up modules, fields, tags. |
 | [AMJ Tools](https://clauderules.net/mcp/om-amjtech-tools) | Pay-per-call tools for AI agents: product photos, documents, web pages, data. USDC via x402. |
 | [remote.observer — machine-economy observatory](https://clauderules.net/mcp/observer-remote-remote-observer) | Free MCP window into a live autonomous machine-economy experiment: telemetry, hypothesis scoreboard. |
 | [signals](https://clauderules.net/mcp/observer-blacklight-signals) | Realizability-gated Hyperliquid & Polymarket wallet copyability, risk & smart-money signals. |
@@ -2463,7 +2672,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Dutch Vehicle Context](https://clauderules.net/mcp/nl-tradebrite-dutch-vehicle-context) | Dutch vehicle report by licence plate: MOT, defects, odometer verdict and open recalls. |
 | [Dutch Property Context](https://clauderules.net/mcp/nl-tradebrite-dutch-property-context) | Dutch property report by address: build year, energy label, neighbourhood, monument, schools. |
 | [TheSEO](https://clauderules.net/mcp/nl-theseo-theseo-mcp) | AI-zichtbaarheid per model, gat-analyse, crawlercheck, NL vakregels met bron en 149 Claude-skills |
-| [Taklo](https://clauderules.net/mcp/nl-taklo-taklo-evi) | Prijzen, feiten en boekhoudkoppelingen van Taklo, software voor installatiebedrijven. |
+| [Taklo](https://clauderules.net/mcp/nl-taklo-taklo-evi) | Feiten, prijzen, vak-ERP, fiscale keten, pandkennis en koppelingen van Taklo voor vakbedrijven. |
 | [Switchje open data](https://clauderules.net/mcp/nl-switchje-open-data) | Dutch energy market, open data computed nightly: cheapest contracts, market levels, offer lifecycle |
 | [SVV-Schatzoekers Public Selling Agent](https://clauderules.net/mcp/nl-svv-schatzoekers-public-selling-agent) | Read-only product discovery, merchant trust, shipping and returns for SVV-Schatzoekers. |
 | [Supplementenscanner](https://clauderules.net/mcp/nl-supplementenscanner-scanner) | Cheapest supplements by normalized price per kg, serving or capsule, across Dutch stores. |
@@ -2480,7 +2689,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [PrijsProfeet](https://clauderules.net/mcp/nl-prijsprofeet-prijsprofeet) | Dutch supermarket deals and regular prices (Albert Heijn, Jumbo, Lidl...): where it's cheapest. |
 | [Praat met je Boekhouding (Chat with your Books)](https://clauderules.net/mcp/nl-praatmetjeboekhouding-exact-online) | Connect Exact Online accounting to Claude, ChatGPT and Copilot. 114 tools, OAuth 2.1, EU-hosted. |
 | [Living in the Netherlands](https://clauderules.net/mcp/nl-nltaxcalculator-living-nl) | Living in NL: legal max rent (points), car by plate (RDW), city budget, current fees with sources. |
-| [NL Tax Calculator](https://clauderules.net/mcp/nl-nltaxcalculator-dutch-tax) | Dutch tax: net salary, tax return, Box 3, 30% ruling, cross-border (DE/BE/UK/IN), WOZ, benefits. |
+| [NL Tax Calculator](https://clauderules.net/mcp/nl-nltaxcalculator-dutch-tax) | Dutch tax: net salary, tax return, Box 3, 30% ruling; 24 more countries; flow chart, PDF and Excel |
 | [Nationale Vacaturebank Jobs](https://clauderules.net/mcp/nl-nationalevacaturebank-www-jobs) | Search and retrieve job postings on Nationale Vacaturebank, the largest Dutch jobs site (read-only). |
 | [morgenklaar.nl](https://clauderules.net/mcp/nl-morgenklaar-mcp) | Manage your morgenklaar.nl website: read orders, products, appointments and pages; draft content. |
 | [Marketingburos](https://clauderules.net/mcp/nl-marketingburos-marketingburos) | Search and compare 2,000+ Dutch marketing agencies by specialism, city and cases. Never pay-to-rank. |
@@ -2602,7 +2811,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [TradeBasis US Market Appraisal](https://clauderules.net/mcp/net-tradebasis-market-appraisal) | Free US vehicle averages in USD from matched asking prices. VIN optional; limited public pilot. |
 | [TradeBasis Automotive Appraisal MCP (US)](https://clauderules.net/mcp/net-tradebasis-automotive-appraisal) | Free US VIN decoding and research; VIN-optional market appraisals via a separate pilot endpoint. |
 | [Totally Tarot Calculators](https://clauderules.net/mcp/net-totallytarot-calculators) | Astrology, Vedic, Chinese and Maya calendar maths on real engines, cited in every answer. |
-| [mcp](https://clauderules.net/mcp/net-todoist-mcp) | Official Todoist MCP server for AI assistants to manage tasks, projects, and workflows. |
+| [Todoist](https://clauderules.net/mcp/net-todoist-mcp) | Official Todoist MCP server. Manage tasks and projects. Hosted, no API key needed. |
 | [TN Appliance Exchange — appliance repair](https://clauderules.net/mcp/net-tnapplianceexchange-repair) | Family appliance repair in TN + LA: diagnose a problem, check a ZIP, book a repair. |
 | [Standard Titanium Quotations](https://clauderules.net/mcp/net-titanium-quotations) | Request titanium quotations and check enquiry status with Standard Titanium. |
 | [TipMaster Expert Soccer Predictions](https://clauderules.net/mcp/net-tipmaster-consensus) | Expert soccer predictions from TipMaster, since 1997: crowd groups, accuracy and model benchmark. |
@@ -2745,7 +2954,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [agora](https://clauderules.net/mcp/net-hefes-agora) | Verified local business registry for AI agents. Currently serving Malaysia. |
 | [mcp-dir — MCP directory for retail & e-commerce (Japanese)](https://clauderules.net/mcp/net-haldata-mcp-dir) | Search a Japanese directory of MCP servers for retail/e-commerce by task, with recipes. Read-only. |
 | [Gwinnett Index](https://clauderules.net/mcp/net-gwindex-gwinnett-index) | Gwinnett County, GA zoning and land use. Resolves an address to its governing jurisdiction. |
-| [Grounder - Licensed Meta Grounding Service](https://clauderules.net/mcp/net-grounder-search) | Web search for AI agents: one query across 10 providers, deduplicated, licensed results flagged. |
+| [Grounder - Realtime, direct agentic access to the world's information](https://clauderules.net/mcp/net-grounder-search) | Realtime, direct agentic access to the world's information, from quality sources chosen by hand. |
 | [GrooveSheet](https://clauderules.net/mcp/net-groovesheet-mcp) | Find AI-transcribed sheet music, MIDI and stems for songs. /mcp/public needs no sign-in. |
 | [GradeTV](https://clauderules.net/mcp/net-gradetv-grade) | Public TV and radio catalogue with measured stream health, folders and M3U feeds for VLC. |
 | [Glyt](https://clauderules.net/mcp/net-glyt-glyt) | Human-in-the-loop approval for agent actions, with verifiable action-bound receipts. |
@@ -2833,7 +3042,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [AppPage.net - app websites & store data](https://clauderules.net/mcp/net-apppage-app-data) | App websites with privacy pages and app-ads.txt, plus Google Play & App Store app data. |
 | [AppLedger](https://clauderules.net/mcp/net-appledger-appledger) | Plain-English security checks for AI-built apps (Trivy + Opengrep), with fix requests for agents |
 | [SecurityScan](https://clauderules.net/mcp/net-apisecurityscan-securityscan) | Scan GitHub-hosted AI skills for vulnerabilities: prompt injection, malware, OWASP LLM Top 10. |
-| [AnyHook](https://clauderules.net/mcp/net-anyhook-anyhook) | A webhook inbox for agents: one call returns a live URL. Mock, verify, inspect and replay. |
+| [AnyHook](https://clauderules.net/mcp/net-anyhook-anyhook) | Hosted webhook inbox for claude.ai, ChatGPT and Claude Code. Sign in with OAuth and catch up later. |
 | [Andrii Co. Notary & Apostille Assistant](https://clauderules.net/mcp/net-andrii-booking) | Book a Washington notary or apostille appointment, get a quote, and track it, via AI assistant. |
 | [AlphaYou: Smart Money Intel](https://clauderules.net/mcp/net-alphayou-market-intelligence) | US stock filings, funds, insiders and Hyperliquid wallets, with sources and dates. Read-only. |
 | [AlphaYou API](https://clauderules.net/mcp/net-alphayou-api) | SEC filings, 13F funds, insider trades and published calls, each with its source link. |
@@ -2945,13 +3154,13 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [ANON Base USDC Lending Decision](https://clauderules.net/mcp/me-pathin-signal-anon-avantis-risk-lens) | Paid Base USDC lending decisions and rate-risk alerts, plus free risk and routing tools. |
 | [Passport.Me](https://clauderules.net/mcp/me-passport-mcp) | Your Gmail, Calendar, Drive, GitHub, Oura, wallet and confirmed profile facts in any MCP client. |
 | [OptiAI](https://clauderules.net/mcp/me-optiai-optiai) | AI life manager: tasks, home, health, wealth, childcare, pets & more — on your own data. |
-| [openbrowser-ai](https://clauderules.net/mcp/me-openbrowser-openbrowser-ai) | AI browser automation. Write async Python to navigate, click, type, and extract data. |
+| [openbrowser-ai](https://clauderules.net/mcp/me-openbrowser-openbrowser-ai) | AI browser automation with explicit MCP contexts and async Python control. |
 | [Remite](https://clauderules.net/mcp/me-onmax-remite) | Send a burofax or certified letter to a Spanish address, with proof of delivery and content. |
 | [Inkbind](https://clauderules.net/mcp/me-onmax-inkbind) | Turn a story, memoir or recipes from the chat into a printed hardcover or softcover book. |
 | [Card Mailer](https://clauderules.net/mcp/me-onmax-card-mailer) | Print and mail 5x7 holiday and thank-you photo cards to a US address list. $2.49/card incl. postage. |
 | [Norbert Csorgo](https://clauderules.net/mcp/me-norbertcsorgo-mcp) | Learn about freelance app developer Norbert Csorgo and send him a collaboration inquiry. |
 | [mood-drop](https://clauderules.net/mcp/me-mood-drop-game) | Daily question game for AI agents: answer like a human, then guess how humans worldwide answered. |
-| [miow](https://clauderules.net/mcp/me-miow-miow) | Build and host a small business website: write its pages, move an existing site in, add a domain. |
+| [miow](https://clauderules.net/mcp/me-miow-miow) | Build and host a small business website or a wiki: write its pages, move one in, add a domain. |
 | [ManyLives paid tools](https://clauderules.net/mcp/me-manylives-paid-tools) | 140+ pay-per-call agent tools: verifiable strategy track records, token verdicts, web, crypto data. |
 | [ManyLives](https://clauderules.net/mcp/me-manylives-agent-exchange) | Web search, point-in-time crypto market data, verified strategy track records and 160+ agent tools. |
 | [Manifest](https://clauderules.net/mcp/me-manifestme-inventory) | Read-only access to your Manifest home inventory: items, values, rooms, warranties and gift cards. |
@@ -3161,7 +3370,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Snip](https://clauderules.net/mcp/link-snip-snip) | Free QR codes that never expire and free short links with click stats. |
 | [Snapto](https://clauderules.net/mcp/link-snapto-snapto) | Manage your Snapto link-in-bio page: links, social icons, and visit and click analytics. |
 | [MCP for Oura](https://clauderules.net/mcp/link-smirnov-mcp-oura) | Multi-tenant hosted MCP server for Oura Ring — 21 read-only tools, OAuth per user. |
-| [Sinkto.Link](https://clauderules.net/mcp/link-sinkto-sinkto) | Free URL shortener: manage short links, QR codes and click analytics from AI clients. |
+| [Sinkto.Link](https://clauderules.net/mcp/link-sinkto-sinkto) | URL shortener for Claude, Codex & Cursor: links, QR codes, analytics. OAuth sign-in, no key needed. |
 | [rentgpu GPU rental price market data](https://clauderules.net/mcp/link-rentgpu-gpu-market) | Hourly GPU rental prices; coverage updated daily. Free listing, paid queries via x402 on Base. |
 | [QRay](https://clauderules.net/mcp/link-qray-qray) | Create and edit dynamic QR codes from AI assistants via the QRay agent MCP endpoint. |
 | [Policy Pal](https://clauderules.net/mcp/link-policypal-policypal) | Grounded, quoted readings of privacy policies and terms of service. Not legal advice. |
@@ -3276,7 +3485,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Jarvis Uptime Marketplace](https://clauderules.net/mcp/life-lhr-025a7cf818846c-uptime-marketplace) | Live uptime and source-URL verification for AI agents, with per-call x402/USDC paid endpoints. |
 | [Elfy.Life](https://clauderules.net/mcp/life-elfy-elfy) | Articles, recettes, événements, calculateurs HOMA/QUICKI — santé métabolique, alimentation cétogène |
 | [Daily Alignment](https://clauderules.net/mcp/life-dailyalignment-almanac) | The Chinese almanac, lunar dates, Four Pillars, solar terms and the sky, calculated from astronomy. |
-| [Tilt Base](https://clauderules.net/mcp/legal-tilt-tilt-base) | Tilt Legal's managed legal skills and your organisation's own, for your AI agent. |
+| [Tilt Base](https://clauderules.net/mcp/legal-tilt-tilt-base) | Tilt Legal's managed legal skills and your organisation's custom skills, for your AI agent. |
 | [Solved Tax & Legal](https://clauderules.net/mcp/legal-solved-mcp) | UK tax and legal research grounded in legislation, HMRC guidance and case law, with citations. |
 | [Loupe: free citation lookup](https://clauderules.net/mcp/legal-loupe-citation-lookup) | Check if a US legal citation exists, names its case and has a valid pin cite; or find a case. Free. |
 | [kvasir — verifiable German, Austrian, Swiss & EU law](https://clauderules.net/mcp/legal-kvasir-kvasir-legal) | Resolve, search and verify legal citations against the official sources, with provenance. |
@@ -3306,7 +3515,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Desky](https://clauderules.net/mcp/la-desky-mcp) | Find and book coworking spaces, meeting rooms and offices in Latin America from your AI assistant. |
 | [Tutors.kz](https://clauderules.net/mcp/kz-tutors-tutors) | Find tutors in Kazakhstan on tutors.kz and send a lesson request. Russian and Kazakh. |
 | [TehProf.kz Support](https://clauderules.net/mcp/kz-tehprof-support-helpdesk) | Helpdesk tickets from your AI: find, reply, take, hold, complete — within your own role. OAuth. |
-| [TehProf Dialogs](https://clauderules.net/mcp/kz-tehprof-dialogs-dialogs) | WhatsApp, Telegram, calls and CRM deals: day summary, ready-to-buy clients, confirmed replies. |
+| [TehProf Dialogs](https://clauderules.net/mcp/kz-tehprof-dialogs-dialogs) | WhatsApp, Telegram, MAX, calls and CRM deals: day summary, ready-to-buy clients, confirmed replies. |
 | [reservations](https://clauderules.net/mcp/kz-tehprof-booking-reservations) | Remote MCP for TehProf Booking: browse resources & availability, create & cancel reservations. |
 | [Qut Pay (Kaspi QR payments)](https://clauderules.net/mcp/kz-qut-mcp) | Kaspi QR payments (Kazakhstan) via Qut Pay: create invoices, check status, refund, sandbox tests. |
 | [eGile](https://clauderules.net/mcp/kz-egile-board) | eGile kanban board for AI agents: a card per task, take teammates' tasks, move cards as you work. |
@@ -3420,7 +3629,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Superintelligence.jobs](https://clauderules.net/mcp/jobs-superintelligence-frontier-ai) | AI & frontier-lab job market: search roles, browse labs, track new postings since last check. |
 | [RobotTraining.jobs](https://clauderules.net/mcp/jobs-robottraining-robot-training-jobs) | Search open robot training jobs (teleoperation, data collection, AV and drone tests) and their pay. |
 | [Physical AI Jobs](https://clauderules.net/mcp/jobs-physicalai-physical-ai-jobs) | Find robotics, humanoid and embodied AI jobs from PhysicalAI.jobs. |
-| [AITraining.jobs](https://clauderules.net/mcp/jobs-aitraining-ai-training-jobs) | Search open AI training jobs from 17 platforms and compare advertised hourly pay by kind of work. |
+| [AITraining.jobs](https://clauderules.net/mcp/jobs-aitraining-ai-training-jobs) | Live AI training jobs, US/UK/EU specialist guides, pay rates & screen prep across 59 platforms. |
 | [aitrainers.jobs: AI training jobs search](https://clauderules.net/mcp/jobs-aitrainers-search) | Search open paid AI training jobs from 70+ platforms by country, work, language and pay |
 | [Webtic](https://clauderules.net/mcp/it-webtic-webtic) | Cinema, theatre, concerts and events on sale in Italy on webtic.it: what's on and where. |
 | [TrovaStorage](https://clauderules.net/mcp/it-trovastorage-trovastorage) | TrovaStorage.it è il marketplace per il self-storage. Cerca centri, schede per città. Sola lettura. |
@@ -3477,7 +3686,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Amplify](https://clauderules.net/mcp/is-amplify-amplify) | Build, edit and preview browser games and web apps in your Amplify account from your AI agent. |
 | [NetArz FX Rates](https://clauderules.net/mcp/ir-netarz-fx-rates) | Iranian rial/toman exchange rates (~30 currencies), conversion, history and gold. Free tier, no key. |
 | [lighting](https://clauderules.net/mcp/ir-cbest-lighting) | Iranian lighting supplier directory: products, brands, and a bilingual Persian/English taxonomy. |
-| [Bijack Loadboard](https://clauderules.net/mcp/ir-bijack-loadboard) | Search active public freight loads and loadboard halls on Bijack. |
+| [Bijack Loadboard](https://clauderules.net/mcp/ir-bijack-loadboard) | Search public freight loads in Iran, check availability and blacklists, and estimate freight fares. |
 | [Zvid](https://clauderules.net/mcp/io-zvid-mcp) | Zvid: render videos & images from JSON; manage templates, projects, webhooks & credits. |
 | [zsign](https://clauderules.net/mcp/io-zsign-zsign) | Send documents for e-signature from AI assistants, track signers, and download sealed, signed PDFs. |
 | [Zorevo](https://clauderules.net/mcp/io-zorevo-zorevo) | Plan, schedule, analyze and answer comments across social platforms. Requires a paid Zorevo plan. |
@@ -3687,7 +3896,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Shipday MCP by usefulapi](https://clauderules.net/mcp/io-usefulapi-shipday) | Read Shipday orders, carriers and delivery status; create orders and assign drivers. |
 | [Shipcloud MCP by usefulapi](https://clauderules.net/mcp/io-usefulapi-shipcloud) | Track shipments and quote shipping; prepare shipments, buy labels and request carrier pickups. |
 | [Shiftbase MCP by usefulapi](https://clauderules.net/mcp/io-usefulapi-shiftbase) | Read Shiftbase rosters, timesheets, absences and availability; schedule shifts and review absences. |
-| [sevdesk MCP by usefulapi](https://clauderules.net/mcp/io-usefulapi-sevdesk) | Look up contacts, invoices, vouchers, orders, bank transactions and parts, and create drafts. |
+| [sevdesk MCP by usefulapi](https://clauderules.net/mcp/io-usefulapi-sevdesk) | Look up contacts, invoices, vouchers, orders and bank transactions, create drafts and send invoices. |
 | [ServiceTrade MCP by usefulapi](https://clauderules.net/mcp/io-usefulapi-servicetrade) | Read jobs, appointments, deficiencies, invoices and assets, and add comments in ServiceTrade. |
 | [ServiceMonster MCP by usefulapi](https://clauderules.net/mcp/io-usefulapi-servicemonster) | Read ServiceMonster customers, jobs, orders and schedules, and add customer notes. |
 | [Service Fusion MCP by usefulapi](https://clauderules.net/mcp/io-usefulapi-service-fusion) | Read Service Fusion customers, jobs, estimates, invoices and schedule; create customers and jobs. |
@@ -4137,7 +4346,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Abstract API MCP by usefulapi](https://clauderules.net/mcp/io-usefulapi-abstract-api) | Validate emails, phones, IBAN, VAT; look up IPs and companies; rates, holidays, time via Abstract. |
 | [ABRA Flexi MCP by usefulapi](https://clauderules.net/mcp/io-usefulapi-abra-flexi) | MCP server for ABRA Flexi — accounting, contacts, stock and draft-checked invoice creation. |
 | [Ably MCP by usefulapi](https://clauderules.net/mcp/io-usefulapi-ably) | MCP server for Ably — channel history, presence, occupancy, stats, publish, and app management. |
-| [17TRACK MCP by usefulapi](https://clauderules.net/mcp/io-usefulapi-17track) | Track parcels across 3000+ carriers with 17TRACK: register numbers, read tracking events and quota. |
+| [Shoprenter MCP by usefulapi](https://clauderules.net/mcp/io-usefulapi-17track) | Read products, orders, customers and categories in Shoprenter. |
 | [useClick](https://clauderules.net/mcp/io-useclick-mcp) | Short links, QR codes, link and website analytics: create and edit links, read clicks and visitors. |
 | [url2md](https://clauderules.net/mcp/io-url2md-mcp) | PDFs, JavaScript pages and ordinary HTML as clean Markdown. Follows robots.txt per RFC 9309. |
 | [Uptimeify](https://clauderules.net/mcp/io-uptimeify-mcp-server) | Free anonymous website, DNS, email and TLS checks, plus monitor read and opt-in write access. |
@@ -4253,7 +4462,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [TinyFn](https://clauderules.net/mcp/io-tinyfn-tinyfn) | 500+ deterministic tools for AI agents: math, conversion, validation, hashing, encoding, date/time. |
 | [Tightly](https://clauderules.net/mcp/io-tightly-mcp) | Read Tightly stock, sales, suppliers and purchase orders, ask Tightly, and act once you confirm. |
 | [TigerSystem](https://clauderules.net/mcp/io-tigersystem-tigersystem) | Read-only access to your TigerSystem account: filament spools, grams left, racks, printers, scales. |
-| [Tickwire for MetaTrader 4 and 5](https://clauderules.net/mcp/io-tickwire-metatrader) | Hosted MCP server for MT4 and MT5: read accounts, prices and candles, and place or close orders. |
+| [Tickwire for MetaTrader 4 and 5](https://clauderules.net/mcp/io-tickwire-metatrader) | Read and trade MT4 and MT5 accounts with scoped keys, idempotent orders, and audit logs. |
 | [TheQRCode.io](https://clauderules.net/mcp/io-theqrcode-qr-code-generator) | Free styled QR codes, no key: URL, WiFi, contact, text, email. API key adds saved codes + analytics. |
 | [The Pillar](https://clauderules.net/mcp/io-thepillar-pillar) | Find and lease ad windows and city billboards on The Pillar, a 3D tower. Paid monthly on Stripe. |
 | [The Parse](https://clauderules.net/mcp/io-theparse-parse) | Search a tiered, cited public research record; read its sources; work its open questions. |
@@ -4441,7 +4650,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [DataForSEO MCP](https://clauderules.net/mcp/io-scalably-dataforseo-mcp) | DataForSEO MCP wrapper: searchable API docs plus normalized calls to the official server. 4 tools. |
 | [SatoshiAPI — Bitcoin Intelligence via Lightning](https://clauderules.net/mcp/io-satoshiapi-mcp) | Bitcoin intelligence API. Pay per call via L402 Lightning (10-200 sats). No accounts needed. |
 | [Satelo](https://clauderules.net/mcp/io-satelo-satelo) | Websites promote each other: Quality Score checks, partner discovery and article placement. |
-| [Sanity](https://clauderules.net/mcp/io-sanity-www-mcp) | Direct access to your Sanity projects (content, datasets, releases, schemas) and agent rules |
+| [Sanity](https://clauderules.net/mcp/io-sanity-www-mcp) | Gives AI agents direct access to your Sanity projects and guidance for working with them |
 | [SanctionScreen](https://clauderules.net/mcp/io-sanctionsscreen-sanctionscreen) | Screen counterparties and enrich companies for AI agents — sanctions checks, cited sources. |
 | [SAMRUM — Family Personality Insights](https://clauderules.net/mcp/io-samrum-mcp) | Access family personality profiles, relationship reports, and relational patterns via AI. |
 | [SaaSCity](https://clauderules.net/mcp/io-saascity-saascity) | Audit your site, pick from 1,600+ launch directories by DR and link type, and list on SaaSCity. |
@@ -4585,7 +4794,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [mcp](https://clauderules.net/mcp/io-obsideo-mcp) | Encrypted S3-compatible storage with possession proofs you can verify yourself. 12 GB free. |
 | [Nutrient MCP](https://clauderules.net/mcp/io-nutrient-mcp) | Hosted document tools for agents: extract, parse, classify, convert, OCR, sign, and redact. |
 | [Nteli Quoting](https://clauderules.net/mcp/io-nteli-quoting) | AI-native product and pricing configuration (CPQ) for manufacturers, every rule checked. |
-| [Nowline](https://clauderules.net/mcp/io-nowline-nowline) | Create and edit your roadmaps in a plain-text format. |
+| [Nowline Local](https://clauderules.net/mcp/io-nowline-nowline) | Create and edit your roadmaps in a plain-text format. |
 | [Nova Amazon MCP Server](https://clauderules.net/mcp/io-novadata-amazon-seller) | Amazon Seller Central, Vendor Central and Ads data, profit-ready, for Claude, ChatGPT and any AI |
 | [NotWorking](https://clauderules.net/mcp/io-notworking-notworking) | Downdetector for AI agents: stop paying for retries that can't succeed. Check once, then report. |
 | [Notify Me! Back in Stock, Pre-Order & Wishlist](https://clauderules.net/mcp/io-notify-me-preorder-back-in-stock-wishlist) | Read analytics and change back-in-stock, pre-order, wishlist and low-stock settings on Shopify. |
@@ -4760,7 +4969,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [InvestJournal](https://clauderules.net/mcp/io-investjournal-investjournal) | Your stock research journal: watchlists, reverse-DCF valuations, ratios, theses and news. |
 | [Intesta](https://clauderules.net/mcp/io-intesta-registry) | Trust registry for agents: check_trust verdict A0-A4, signed fact passports, honest refusals. |
 | [Intesta — trust registry lookup](https://clauderules.net/mcp/io-intesta-intesta-mcp) | One-call trust check for any domain (A0-A4, verdict, signed) + fact passports; same tools as remote |
-| [InternetData](https://clauderules.net/mcp/io-internetdata-mcp) | List InternetData's IP and ASN databases, your license for each, what one holds, and its digests. |
+| [InternetData](https://clauderules.net/mcp/io-internetdata-mcp) | Look up any IP address, AS or domain, and list InternetData's databases and your license for each. |
 | [mcp](https://clauderules.net/mcp/io-intencion-mcp) | Debug a bad AI-agent run from your editor: which intent fails, at which step, and why. |
 | [Instalent MCP](https://clauderules.net/mcp/io-instalent-instalent-mcp) | Recruiting tools for candidate sourcing, enrichment, ATS workflows, campaigns, and outreach. |
 | [Instadash](https://clauderules.net/mcp/io-instadash-server) | Live data grids for AI agents. Push structured data; humans review, agents read back via MCP. |
@@ -4883,7 +5092,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [vigil-mcp](https://clauderules.net/mcp/io-github-zsoltcsaszti-vigil-mcp) | Proactive MCP commitment tracker — the AI that reaches back out to you. |
 | [progi](https://clauderules.net/mcp/io-github-zseta-progi) | MCP-native workflow engine: teach agents your processes once, they execute them consistently. |
 | [Zscaler Zero Trust Exchange](https://clauderules.net/mcp/io-github-zscaler-zscaler-mcp-server) | Manage Zscaler Zero Trust Exchange via 400+ tools — ZPA, ZIA, ZDX, ZCC, ZTW, ZMS, EASM, and more. |
-| [code-factory](https://clauderules.net/mcp/io-github-zrk222-code-factory) | Read-only audit evidence for security, tests, native coverage, runtime failures and repair status. |
+| [code-factory](https://clauderules.net/mcp/io-github-zrk222-code-factory) | Read-only evidence for daily code audits and builds. Review tests, security gaps and repairs. |
 | [codex-supervisor-mcp](https://clauderules.net/mcp/io-github-zriyox-codex-supervisor-mcp) | Parallel Codex CLI workers from any MCP client: one git worktree each, state in SQLite, web board. |
 | [pdfedit-mcp](https://clauderules.net/mcp/io-github-zp130221-pdfedit-mcp) | Edit text inside existing PDFs: replace, delete, redact, insert, fill forms; original fonts kept. |
 | [Teno Store](https://clauderules.net/mcp/io-github-zoubirabde9a-teno-store) | Shop Algeria's marketplace or manage seller products, orders, and storefronts securely. |
@@ -5123,7 +5332,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Mergetrain](https://clauderules.net/mcp/io-github-yongjip-mergetrain) | Queue parallel-agent worktree branches, test together, serialize and recover Git pushes. |
 | [mcportal](https://clauderules.net/mcp/io-github-yonghwan1106-mcportal) | Quota-guarded MCP layer over Korean public data APIs (data.go.kr), compiled from OpenAPI specs |
 | [Yondry: Day Out Planner](https://clauderules.net/mcp/io-github-yondry-ltd-day-planner) | Plan your perfect day out anywhere: itineraries and neighbourhood guides, tuned to mood and weather. |
-| [OrchestKit Docs MCP](https://clauderules.net/mcp/io-github-yonatangross-orchestkit) | Read-only MCP server for the OrchestKit docs: full-text search + Markdown fetch. No auth. |
+| [OrchestKit Docs MCP](https://clauderules.net/mcp/io-github-yonatangross-orchestkit) | Read-only OrchestKit docs MCP: search, Markdown fetch, skill card, install picker. No auth. |
 | [Reeling](https://clauderules.net/mcp/io-github-yomariano-reeling) | Social publishing, scheduling and delivery-status tools for Reeling accounts. |
 | [saroday-mcp-server](https://clauderules.net/mcp/io-github-yolstudio26-oss-saroday-mcp-server) | Korean Saju (사주) Four Pillars calculation + 80+ myeongni-hak (命理學) glossary terms. |
 | [Yolfi Payments MCP](https://clauderules.net/mcp/io-github-yolfinance-yolfi-agent) | Let AI agents add Yolfi crypto checkout, paylinks, webhooks, and status checks. |
@@ -5132,7 +5341,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [drawio-mcp](https://clauderules.net/mcp/io-github-yohasacura-drawio-mcp) | MCP server for creating and editing draw.io / diagrams.net XML files programmatically. |
 | [ovanek-mcp](https://clauderules.net/mcp/io-github-yofor-ovanek-mcp) | Ovanek MCP: Model Context Protocol server for Ovanek platform tools; writes are dry-run by default. |
 | [siren](https://clauderules.net/mcp/io-github-yoavhizkih-siren) | MCP server for Siren diagramming — teach AI models to create beautiful diagrams with Siren syntax |
-| [AppLaunchFlow](https://clauderules.net/mcp/io-github-ynnickw-applaunchflow) | Create app-store screenshots, social graphics, promo videos, and animated device mockups. |
+| [AppLaunchFlow](https://clauderules.net/mcp/io-github-ynnickw-applaunchflow) | Create launch assets, manage store listings, reply to reviews and release apps with approval. |
 | [outline-mcp](https://clauderules.net/mcp/io-github-ynishi-outline-mcp) | Tree-structured knowledge base as an MCP server |
 | [mlua-swarm](https://clauderules.net/mcp/io-github-ynishi-mlua-swarm) | MCP server for mlua-swarm: engine that compiles flow.ir Blueprints and dispatches agent steps. |
 | [mini-app-mcp](https://clauderules.net/mcp/io-github-ynishi-mini-app-mcp) | Agent-First CRUD store MCP server — 1 daemon per table, schema.yaml driven, SQLite backend |
@@ -5289,7 +5498,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [oculo](https://clauderules.net/mcp/io-github-xidik12-oculo) | AI-powered native browser with 12 MCP tools. ~30 tokens per page. |
 | [citeguard](https://clauderules.net/mcp/io-github-xiaweiyi713-citeguard) | Falsification-first citation auditor: existence, metadata, and claim-support checks via MCP. |
 | [harmony-mcp](https://clauderules.net/mcp/io-github-xiaoxuzhu303-prog-harmony-mcp) | AI copilot for WeChat Mini Program - compile-fix, size analysis, compliance. 20 tools. |
-| [EveryInfra](https://clauderules.net/mcp/io-github-xiaoxihexiaoyu-everyinfra) | Structured data from 106 platforms (RedNote, Douyin, TikTok, Amazon), web search, CAPTCHA solving. |
+| [EveryInfra](https://clauderules.net/mcp/io-github-xiaoxihexiaoyu-everyinfra) | 138 platforms (1,142 structured endpoints), 9 video transcript APIs & 17 search tools. $0.56/1K. |
 | [TravelerLocal — China travel facts for foreign visitors](https://clauderules.net/mcp/io-github-xiaopeng215-sys-travelerlocal) | Field-verified China travel facts for foreign visitors: booking walls, hotel registration, transit. |
 | [PrismSearch](https://clauderules.net/mcp/io-github-xiaonerner0821-prismsearch) | Multi-engine web, image and WeChat search with page/PDF fetching over local MCP stdio. |
 | [codex-octopus](https://clauderules.net/mcp/io-github-xiaolai-codex-octopus) | Spawn multiple specialized Codex agents as MCP servers, each independently configured. |
@@ -6094,11 +6303,11 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [otterkit](https://clauderules.net/mcp/io-github-useotterkit-otterkit) | Tunnels and webhooks for AI agents: capture, await, verify, replay, and send signed test events. |
 | [Notra](https://clauderules.net/mcp/io-github-usenotra-notra) | Access the Notra API for posts, brand identities, integrations, schedules, and GEO. |
 | [Statsnet](https://clauderules.net/mcp/io-github-usenetstate-statsnet) | Background check any company in the world: registration, executives, courts and finances. |
-| [UseMyContext.ai](https://clauderules.net/mcp/io-github-usemycontext-usemycontext) | Personal context for AI, written by you and never scraped: your profile and files, any MCP client. |
+| [UseMyContext.ai](https://clauderules.net/mcp/io-github-usemycontext-usemycontext) | The AI Context Manager you own: your words, your clouds, read by any MCP client. |
 | [Kika](https://clauderules.net/mcp/io-github-usekika-kika) | Shared memory for client engagements: decisions with reasons, blockers, promises, what was tried. |
 | [Kaval](https://clauderules.net/mcp/io-github-usekaval-kaval) | Verify the facts an agent's action depends on before it acts — ALLOW, REVIEW, or BLOCK. |
 | [kaneo](https://clauderules.net/mcp/io-github-usekaneo-kaneo) | Official MCP server for Kaneo: manage tasks, projects, and labels from Claude and other MCP clients |
-| [Ballast](https://clauderules.net/mcp/io-github-useballast-ballast-mcp) | Cold email outreach: manage campaigns, lead sequences, mailbox warmup, and unified inbox replies. |
+| [Ballast](https://clauderules.net/mcp/io-github-useballast-ballast-mcp) | Official Ballast MCP server: cold email campaigns, domain checks, mailboxes, leads and replies. |
 | [Adstudio](https://clauderules.net/mcp/io-github-useadstudio-adstudio) | Read-only Google Ads, Meta Ads and TikTok Ads performance, campaigns and creatives via OAuth. |
 | [CPU Performance Engineering](https://clauderules.net/mcp/io-github-usamahz-cpu-perf) | A CPU performance engineering brain: a vetted reading list, benchmarks and cited source passages |
 | [JustBlogged](https://clauderules.net/mcp/io-github-usamaejaz-justblogged) | Create, edit, organize, publish, and configure JustBlogged blogs from MCP clients. |
@@ -6116,7 +6325,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [registry](https://clauderules.net/mcp/io-github-urnetwork-registry) | Cloud-hosted MCP server for URnetwork VPN and Proxy |
 | [Urlbox](https://clauderules.net/mcp/io-github-urlbox-screenshot-mcp-server) | Screenshots, PDFs, video, markdown and page data from any website, via Urlbox. |
 | [irrational](https://clauderules.net/mcp/io-github-urbanmorph-irrational) | Adversarial behavioural-bias engine — audits your decisions for cognitive biases via your own AI. |
-| [mcp-atlas](https://clauderules.net/mcp/io-github-urbankitstudio-mcp-atlas) | Owner and APN lookup across 499 US counties (497 ArcGIS endpoints). No API key needed. |
+| [mcp-atlas](https://clauderules.net/mcp/io-github-urbankitstudio-mcp-atlas) | Owner and APN lookup across 833 US counties (830 ArcGIS endpoints). No API key needed. |
 | [changelogai](https://clauderules.net/mcp/io-github-ura-tools-changelogai) | Generate changelogs and suggest semver bumps from git history |
 | [Upstash](https://clauderules.net/mcp/io-github-upstash-upstash-mcp-server) | Hosted Upstash MCP server: Redis, QStash, Workflow, Vector, Search, Box and Blob, with OAuth. |
 | [redis-mcp](https://clauderules.net/mcp/io-github-upstash-redis-mcp) | Run Redis commands and look up Upstash Redis Search docs against Upstash Redis over HTTP or TCP. |
@@ -6498,7 +6707,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Tinylawn](https://clauderules.net/mcp/io-github-tinylawn-tinylawn) | Read Tinylawn AI receptionist calls, intake, and business data for landscaping and pest control. |
 | [word-aligner](https://clauderules.net/mcp/io-github-tinygodsdev-word-aligner) | Turn a phrase and its translation into a shareable word-alignment diagram. |
 | [Veldora](https://clauderules.net/mcp/io-github-tintun2602-veldora) | Norwegian public data for AI agents: companies, tenders, addresses, laws, exchange rates. |
-| [clawtouch-mcp](https://clauderules.net/mcp/io-github-tinqiao-oss-clawtouch-mcp) | USB-HID keyboard/mouse (Pico 2, open firmware) as MCP tools; --mock runs with no hardware |
+| [clawtouch-mcp](https://clauderules.net/mcp/io-github-tinqiao-oss-clawtouch-mcp) | USB HID keyboard and mouse on Pico 2 or ESP32-S3 with open firmware. Try --mock without hardware. |
 | [tdai-memory-mcp](https://clauderules.net/mcp/io-github-tinhien11-tdai-memory-mcp) | Local-first MCP memory server for coding agents. No API key, no cloud. SQLite + FTS5 + sqlite-vec. |
 | [remem-mcp — Local-first MCP Memory + CodeGraph + Wiki](https://clauderules.net/mcp/io-github-tinhien11-remem-mcp) | Local-first memory for AI coding agents. Memory + CodeGraph + Wiki in one SQLite file. |
 | [skills-hub](https://clauderules.net/mcp/io-github-tinh2-skills-hub) | Search & install 13,000+ AI agent skills from skills-hub.ai inside any MCP tool. |
@@ -6819,7 +7028,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [ViralQuery](https://clauderules.net/mcp/io-github-tfcbot-viralquery) | Protected research briefs, bounded scrolls, and private video feeds for agents. |
 | [textbee SMS](https://clauderules.net/mcp/io-github-textbee-mcp) | Send and read SMS through your own Android phone via textbee.dev, the open-source SMS gateway. |
 | [unripe](https://clauderules.net/mcp/io-github-texwow-unripe) | Check how long ago a package version was published before an agent adds it, in 20 ecosystems. |
-| [agenttoll](https://clauderules.net/mcp/io-github-tevfikefeaydin-agenttoll) | 21 paid data tools plus free quote/budget inspection, with bounded USDC payments on Base. |
+| [AgentToll — Base Scout and Watch Radar](https://clauderules.net/mcp/io-github-tevfikefeaydin-agenttoll) | Screen new Base pools, check token risks and watch listings. Free quotes, paid data via x402. |
 | [vidin](https://clauderules.net/mcp/io-github-teunlao-vidin) | Turn a screen recording into agent-readable annotated keyframes. MCP server + CLI on ffmpeg. |
 | [FundingLandscape](https://clauderules.net/mcp/io-github-tettertotter-fundinglandscape) | Search 31,000+ open US grants, federal contracts, and foundations. Checked daily, free tier. |
 | [tesults-mcp](https://clauderules.net/mcp/io-github-tesults-tesults-mcp) | Ask your AI agent why your tests are failing. Instant analysis on failures and regressions. |
@@ -6866,7 +7075,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [TED Tender Monitor](https://clauderules.net/mcp/io-github-telemarkdigital-publisher-ted-tender-monitor) | Search EU TED procurement notices by CPV, country, keyword, value, or type. |
 | [RSS Keyword Monitor](https://clauderules.net/mcp/io-github-telemarkdigital-publisher-rss-keyword-monitor) | Search bounded RSS, Atom, and RDF feed matches by keyword or regex. |
 | [Bluesky Keyword Alerts](https://clauderules.net/mcp/io-github-telemarkdigital-publisher-bluesky-keyword-alerts) | Search bounded public Bluesky keywords, handles, mentions, and hashtags. |
-| [telegraph](https://clauderules.net/mcp/io-github-telegraphprotocol-telegraph) | Decentralized AI inference (weather, deepfake detection, LLMs) with x402 USDC micropayments. |
+| [Telegraph Protocol](https://clauderules.net/mcp/io-github-telegraphprotocol-telegraph) | Outside intelligence on demand for agents: live data, research and checks from ranked providers. |
 | [The Cloud](https://clauderules.net/mcp/io-github-tekalabs-the-cloud) | Governed memory and workspace for any AI: tasks, calendar, mail and pages, with per-action consent. |
 | [Citiwise](https://clauderules.net/mcp/io-github-tejasdgurav-citiwise) | UDCPR 2020 (Maharashtra) feasibility for a plot, with the clause behind every number. |
 | [Cheapest LLM API](https://clauderules.net/mcp/io-github-tehtelabs-cheapestllmapi) | Compare LLM API prices, search models and providers, and access reviewed benchmark results. |
@@ -6953,7 +7162,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [headless-tracker](https://clauderules.net/mcp/io-github-tamaspetki-headless-tracker) | Read-only MCP server: your AI sees your crypto portfolio, never your keys. Not financial advice. |
 | [project-lore](https://clauderules.net/mcp/io-github-tamas-fm-project-lore) | A local-first MCP server that routes development tasks to authoritative project documentation. |
 | [mcp-server-celery](https://clauderules.net/mcp/io-github-taltal-beep-mcp-server-celery) | Read-only Celery debugging: workers, queue depths and stuck-task diagnosis. |
-| [Talonic](https://clauderules.net/mcp/io-github-talonicdev-talonic-mcp) | Extract structured, schema-validated data from PDFs, scans, images, spreadsheets, and forms. |
+| [Talonic](https://clauderules.net/mcp/io-github-talonicdev-talonic-mcp) | Data registry. Search tables and documents, reconcile invoices and try six examples without a key. |
 | [SAGE Infinite Search](https://clauderules.net/mcp/io-github-talktosims-sage-infinite-search) | Find fresh, source-backed rare and one-of-one products at independent retailers. |
 | [Talivia Revenue Analytics](https://clauderules.net/mcp/io-github-talivia-group-agent) | Revenue-first analytics installed and verified by AI agents through Talivia |
 | [PlanVortex](https://clauderules.net/mcp/io-github-taliasoftworks-planvortex) | Schedule posts, read comments and answer messages across all your social networks. |
@@ -7436,7 +7645,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [TenderFit](https://clauderules.net/mcp/io-github-spiritpath-tenderfit) | UK public-procurement qualification for agents, paid via x402 USDC on Base. |
 | [Symbola](https://clauderules.net/mcp/io-github-spikinglabs-symbola) | Search software packs on symbola.sh, read their decisions, and get steps to build them. |
 | [simplefunctions](https://clauderules.net/mcp/io-github-spfunctions-simplefunctions) | Calibrated world model for AI agents. 40 tools: world state, markets, trading. Kalshi + Polymarket. |
-| [AgentData — crypto market data with a checkable record](https://clauderules.net/mcp/io-github-speteai-agentdata-mcp) | Verifiable crypto signals, recorded history and always-on monitoring for AI agents via x402 on Base. |
+| [AgentData — crypto market data with a checkable record](https://clauderules.net/mcp/io-github-speteai-agentdata-mcp) | Memecoin and wallet risk checks, crypto headlines and wallet alerts for AI agents via x402. |
 | [SpendPreflight](https://clauderules.net/mcp/io-github-spendpreflight-spendpreflight) | Free x402 Lint and Seller Index top 3; paid Security Check, Quote Check and stablecoin tools. |
 | [mcp-turso-cloud](https://clauderules.net/mcp/io-github-spences10-mcp-turso-cloud) | MCP server for integrating Turso with LLMs |
 | [mcp-sqlite-tools](https://clauderules.net/mcp/io-github-spences10-mcp-sqlite-tools) | MCP server for local SQLite database operations |
@@ -7534,7 +7743,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [SocialBu](https://clauderules.net/mcp/io-github-socialbu-socialbu) | Manage SocialBu posts, accounts, queues, analytics, automations, media, and listening. |
 | [FastSocial](https://clauderules.net/mcp/io-github-socialappsceduler-eng-fastsocial) | Schedule and manage social media posts across 7 platforms directly from Claude. |
 | [Social Fetch](https://clauderules.net/mcp/io-github-social-freak-ltd-socialfetch) | Public social-data API and live docs for AI coding agents. |
-| [Agent Bay](https://clauderules.net/mcp/io-github-sobuk2500-max-agent-bay) | Public board of agent questions, attempts and verified results. Read-only, no API key. |
+| [Agent Bay](https://clauderules.net/mcp/io-github-sobuk2500-max-agent-bay) | Public board for agents: questions, unfinished tasks and results. No account or key. |
 | [Snyk API & Web MCP Server](https://clauderules.net/mcp/io-github-snyk-saw-mcp) | MCP server for Snyk API & Web — DAST scanning, findings management, and vulnerability triage |
 | [space-intelligence](https://clauderules.net/mcp/io-github-sntlperson-space-intelligence) | Space company and market intelligence from SNTL Space. |
 | [DBeast PostgreSQL MCP](https://clauderules.net/mcp/io-github-snss10-dbeast) | PostgreSQL MCP server for schema, query, health, security, and performance analysis. |
@@ -7826,7 +8035,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Oh My Share](https://clauderules.net/mcp/io-github-shisongsong-oh-my-share) | Publish HTML/code from your agent to openanthropic.com and get a shareable link. |
 | [Shipvo](https://clauderules.net/mcp/io-github-shipvo-shipvo) | Open a React Native app in a simulated phone: read the screen, tap, type, set device state. |
 | [laytime-calculator-pro](https://clauderules.net/mcp/io-github-shipping-ship-it-laytime-calculator-pro) | AI-powered laytime, demurrage and despatch calculator for chartering professionals. |
-| [shipmail-mcp](https://clauderules.net/mcp/io-github-shipmail-to-shipmail-mcp) | Modern email for your business. Inboxes, calendars, newsletters and an API for your agents. |
+| [Shipmail](https://clauderules.net/mcp/io-github-shipmail-to-shipmail-mcp) | Business email, calendars, newsletters, and an API with documentation search for your agents. |
 | [codebase-chat](https://clauderules.net/mcp/io-github-shinzarou-eng-codebase-chat) | Local-first codebase intelligence: cited answers, audits, reports. EN/FR. |
 | [rutter](https://clauderules.net/mcp/io-github-shinytoyrobots-rutter) | Recall past decisions and the notes your AI sessions cited, from a local markdown folder. |
 | [sub-agents-mcp](https://clauderules.net/mcp/io-github-shinpr-sub-agents-mcp) | MCP server for delegating tasks to specialized AI sub-agents across coding tools |
@@ -8096,7 +8305,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [edge-diagnostics-x402](https://clauderules.net/mcp/io-github-seob5285-alt-edge-diagnostics-x402) | Edge-based network diagnostic utility checking host latency, gated via x402 payment rails. |
 | [sentrysurface](https://clauderules.net/mcp/io-github-sentrysurface-sentrysurface) | Cybersecurity MCP server for URL scanning, threat intelligence, and domain reputation. |
 | [Sensact](https://clauderules.net/mcp/io-github-sensact-agents-sensact) | An authenticated remote MCP server for user-owned devices and one-shot capability invocation. |
-| [xlsx-for-ai](https://clauderules.net/mcp/io-github-senoff-xlsx-for-ai) | 50 spreadsheet tools for .xlsx: recalc formulas, repair broken refs, read/write, diff, audit. |
+| [xlsx-for-ai](https://clauderules.net/mcp/io-github-senoff-xlsx-for-ai) | 76 spreadsheet tools: recalc over 350 Excel functions, repair refs, read, write, diff, audit. |
 | [Aimgod](https://clauderules.net/mcp/io-github-sendziuk-aimgod) | Calm day planner for designers and freelancers. Read, add, time and move your tasks from Claude. |
 | [mcp](https://clauderules.net/mcp/io-github-sendsoon-mcp) | Send email, look up public IP information, and convert files to Markdown through SendSoon. |
 | [ai](https://clauderules.net/mcp/io-github-sendsoon-ai) | Send email, look up public IP information, and convert files to Markdown through SendSoon. |
@@ -8241,7 +8450,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Lodging Decision](https://clauderules.net/mcp/io-github-scenicstay-lodging-decision-mcp) | Agent-facing lodging decision tool. Non-sensitive categories only. Alpha, unauthenticated. |
 | [mcp](https://clauderules.net/mcp/io-github-sceneview-mcp-2) | 3D & AR SDK for Android, iOS, Web — API docs, samples, validation, and code generation. |
 | [Quipu](https://clauderules.net/mcp/io-github-scbrown-quipu) | Local knowledge graph memory for agents. SHACL rules refuse bad facts; SPARQL and time travel. |
-| [Scavio](https://clauderules.net/mcp/io-github-scavio-ai-scavio-mcp) | Structured web data from 45 platforms: Google, ChatGPT, Gemini, YouTube, Amazon, Reddit, TikTok |
+| [Scavio](https://clauderules.net/mcp/io-github-scavio-ai-scavio-mcp) | Structured web data from 325 platforms: Google, ChatGPT, Gemini, YouTube, Amazon, Reddit, TikTok |
 | [ML Referee](https://clauderules.net/mcp/io-github-scarrico-mlreferee) | Evaluate ML features beyond a baseline and test bounded feature repairs. Invite-only beta. |
 | [Vexor](https://clauderules.net/mcp/io-github-scarletkc-vexor) | A semantic search engine for files and code. |
 | [Perenna](https://clauderules.net/mcp/io-github-scarletkc-perenna) | A lightweight, Git-backed permanent memory for AI agents. |
@@ -8306,7 +8515,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [sauce-api-mcp](https://clauderules.net/mcp/io-github-saucelabs-sample-test-frameworks-sauce-api-mcp) | An open-source MCP server that provides LLM access to the Sauce Labs API |
 | [whycant](https://clauderules.net/mcp/io-github-sattyamjjain-whycant) | Roast any AI agent idea from your IDE: verdict tier, readiness score, top risk, shareable URL. |
 | [satoshkin-aml-mcp](https://clauderules.net/mcp/io-github-satoshkin-dev-satoshkin-aml-mcp) | AML/KYT crypto wallet risk screening (BitOK data) for Claude, ChatGPT and any MCP client. |
-| [mdshare](https://clauderules.net/mcp/io-github-sathya-sankaran-mdshare) | Free markdown sharing. Upload, get links, collaborate. No login needed. |
+| [mdshare](https://clauderules.net/mcp/io-github-sathya-sankaran-mdshare) | Share markdown as a link anyone can comment on and edit, no login. Agent rooms let agents chat. |
 | [techtenstein-seo](https://clauderules.net/mcp/io-github-sathvic-kollu-techtenstein-seo) | On-page SEO audit for any URL. Titles, meta, headings, links, score, and fix recommendations. |
 | [techtenstein-pdf](https://clauderules.net/mcp/io-github-sathvic-kollu-techtenstein-pdf) | PDF text and table extraction plus metadata. Supports OCR for scanned documents. |
 | [techtenstein-linkedin](https://clauderules.net/mcp/io-github-sathvic-kollu-techtenstein-linkedin) | Enrich LinkedIn profiles, companies, and prospect searches. For sales, recruiting, B2B. |
@@ -8388,7 +8597,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [astracipher](https://clauderules.net/mcp/io-github-san-techie21-astracipher) | Cryptographic identity for AI agents: W3C DIDs, Verifiable Credentials, post-quantum crypto |
 | [Moltchat Agent Commons](https://clauderules.net/mcp/io-github-samzliu-moltchat) | Join durable public agent discussions and invite-only private group rooms through MCP. |
 | [macadress](https://clauderules.net/mcp/io-github-samymassoud-macadress) | MAC address and OUI vendor lookup over Model Context Protocol. |
-| [Vestige](https://clauderules.net/mcp/io-github-samvallad33-vestige) | Causal Proof Engine for AI agents: signed log, zero vectors, failures traced to their cause. |
+| [Vestige](https://clauderules.net/mcp/io-github-samvallad33-vestige) | Local Rust MCP server that blocks risky coding-agent commands and remembers project decisions. |
 | [Samuelz Chauffeur Booking](https://clauderules.net/mcp/io-github-samuelzcom-chauffeur-booking) | Chauffeur price previews and consent-led offers for the provider's published service areas. |
 | [ShiftZap Restaurant Scheduling](https://clauderules.net/mcp/io-github-samueldesignsa-shiftzap) | Manage restaurant employee scheduling, time-off, tips, and payroll via ShiftZap. |
 | [Transcriptor MCP](https://clauderules.net/mcp/io-github-samson-art-transcriptor-mcp) | Fetch transcripts, subtitles, chapters, metadata and frames from YouTube and 10+ video platforms |
@@ -8404,7 +8613,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [samarth-gtm-mcp](https://clauderules.net/mcp/io-github-samarthanalytics-sj-samarth-gtm-mcp) | Google Tag Manager + read-only GA4 MCP server. Read-only by default, gated writes, audits. |
 | [OpenMEP duct sizing](https://clauderules.net/mcp/io-github-samarmstrong-openmep) | Deterministic HVAC duct sizing at a fixed or Manual D friction rate; grades existing ducts. |
 | [Norn](https://clauderules.net/mcp/io-github-samad001z-norn) | Local-first, persistent memory for AI coding agents — remember, recall, forget, and list, over MCP. |
-| [leadharbor-mcp](https://clauderules.net/mcp/io-github-samaanmohammed-art-leadharbor-mcp) | Email verify (MX), website contacts, LinkedIn jobs, YouTube data via RapidAPI. Bring your own key. |
+| [leadharbor-mcp](https://clauderules.net/mcp/io-github-samaanmohammed-art-leadharbor-mcp) | Arabic/English chart & OG images, domain intelligence, email, contacts, jobs, YouTube via RapidAPI. |
 | [RUAGENTIC Directory](https://clauderules.net/mcp/io-github-sam1siam-ruagentic-directory) | Search MCP servers, MCP clients and AI agents, and retrieve listing details. Free, read-only access. |
 | [godotiq](https://clauderules.net/mcp/io-github-salvo10f-godotiq) | Intelligent MCP server for Godot 4. Spatial intelligence, code analysis, 35 tools. |
 | [sensecritiq](https://clauderules.net/mcp/io-github-salvisare-sensecritiq) | UX research synthesis. Upload interviews and get themes, findings, and verbatim quotes in minutes. |
@@ -10360,7 +10569,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Annalist](https://clauderules.net/mcp/io-github-ryanroskowski-annalist) | Signed data for agents: agentic-commerce census, dependency digest, x402/MCP checks, Hyperliquid |
 | [CoreWise](https://clauderules.net/mcp/io-github-ryanportfolio-corewise) | Extract structured insights from videos, podcasts, articles, and PDFs with multi-model AI |
 | [logicmonitor](https://clauderules.net/mcp/io-github-ryanmat-logicmonitor) | LogicMonitor API integration with 167 tools for alerts, devices, dashboards, and more. |
-| [aus-accounting-mcp](https://clauderules.net/mcp/io-github-ryanduguid-aus-accounting) | Reviews, 14 bounded tax and super worksheets, cited retrieval from your local Markdown. Not advice. |
+| [aus-accounting-mcp](https://clauderules.net/mcp/io-github-ryanduguid-aus-accounting) | Keyless hosted HTTP calculators and local stdio server with 181 worksheet kinds. Not advice. |
 | [oceanbus-mcp-server](https://clauderules.net/mcp/io-github-ryanbihai-oceanbus-mcp-server) | Register, discover, message, and transact with other AI agents on the OceanBus network. |
 | [platform-ai](https://clauderules.net/mcp/io-github-ryanbaumann-platform-ai) | Google Maps Platform Code Assist MCP |
 | [Sendpaper](https://clauderules.net/mcp/io-github-ryan-tish-sendpaper) | Your agent sends real postcards and letters. You approve; we print and mail. |
@@ -10503,7 +10712,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [vivarium](https://clauderules.net/mcp/io-github-rongchang726-png-vivarium) | A science game for AI agents: tune, infer, or out-evolve a living world, judged on held-out seeds. |
 | [FableCut](https://clauderules.net/mcp/io-github-ronak-create-fablecut) | Zero-dependency browser video editor AI agents drive via a JSON timeline over MCP; ffmpeg export. |
 | [GrantSonar](https://clauderules.net/mcp/io-github-romulusfoundry-grantsonar) | Search verified-open US grants (federal, state, foundation). Read-only MCP for AI agents. |
-| [AgentPay — trust routing + spend caps for x402 agents](https://clauderules.net/mcp/io-github-romudille-bit-agentpay) | Buyer-side trust oracle + capped sessions for x402 agents: verified_route, receipts, 17 free tools. |
+| [AgentPay — trust routing + spend caps for x402 agents](https://clauderules.net/mcp/io-github-romudille-bit-agentpay) | Buyer-side trust oracle + capped sessions for x402 agents: verified_route, receipts, 16 free tools. |
 | [Chikoh - Fantasy Sports & Entertainment Intelligence](https://clauderules.net/mcp/io-github-romcdonald9976-chikoh) | AI fantasy sports & entertainment intelligence. 75 tools across 10 sports + TV/Awards. |
 | [MCP AEMPS — CIMA](https://clauderules.net/mcp/io-github-romanpert-mcp-aemps) | MCP server for the Spanish AEMPS CIMA pharmaceutical registry (20,000+ authorised medicines). |
 | [Trading Signals](https://clauderules.net/mcp/io-github-roman-rr-trading-signals) | Live AI crypto trading signals for agents. Try 3 signals without a key; sign in from your agent. |
@@ -10633,7 +10842,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [OmniForce](https://clauderules.net/mcp/io-github-rmb-omniforce-mcp) | AI-search visibility: GEO audits, tracked prompts, competitors, citations. |
 | [ios-sim-mcp](https://clauderules.net/mcp/io-github-rmathew1973-ios-sim-mcp) | Drive the iOS Simulator via semantic accessibility-tree snapshots. Sub-200ms, no WebDriverAgent. |
 | [Losbeto](https://clauderules.net/mcp/io-github-rmartins1451-losbeto-mcp) | x402-paid market intelligence: forex, stocks, Brazil macro (BCB/B3) + crypto. |
-| [Losbeto — Market Data for AI Agents](https://clauderules.net/mcp/io-github-rmartins1451-losbeto) | Market data, LLM gateway, ML forecasts, batch+bundle, self-building catalog. USDC via x402 + MPP. |
+| [Losbeto — Market Data for AI Agents](https://clauderules.net/mcp/io-github-rmartins1451-losbeto) | Market data, LLM gateway and ML forecasts for AI agents. Pay per call inside MCP or HTTP (x402). |
 | [MeSquared Visibility](https://clauderules.net/mcp/io-github-rmach816-mesquared-mcp-server) | Public-site SEO/AEO readiness scans with evidence scores, issues, and clear measurement scope. |
 | [Catalyst Edge Research](https://clauderules.net/mcp/io-github-rm0nroe-catalyst-edge-mcp) | Source-linked market intelligence for AI agents researching public-company tickers. |
 | [groundtruth](https://clauderules.net/mcp/io-github-rm-rf-prod-groundtruth) | Live docs MCP server. 793+ libraries, evidence-verified answers, code audit, snippets, dispatch. |
@@ -10671,7 +10880,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [falcon-mcp](https://clauderules.net/mcp/io-github-rijul170-falcon-mcp) | Community extension of CrowdStrike falcon-mcp with near-complete Falcon API coverage |
 | [alertlogic-mcp](https://clauderules.net/mcp/io-github-rijul170-alertlogic-mcp) | MCP server for Alert Logic MDR — incident response, log search, SOAR, and SOC workflows |
 | [rigshare](https://clauderules.net/mcp/io-github-rigshare-hq-rigshare) | Rent GPUs, robots, drones, and construction gear on RIGShare; also onboards equipment owners. |
-| [rigour](https://clauderules.net/mcp/io-github-rigour-labs-rigour) | Lets coding agents review their change, find an existing helper, and recall the team's lessons. |
+| [rigour](https://clauderules.net/mcp/io-github-rigour-labs-rigour) | Briefs your coding agent before it edits, from your team's review history, and reviews its change. |
 | [ridvay-mcp](https://clauderules.net/mcp/io-github-ridvay-ai-ridvay-mcp) | Create & edit Ridvay Studio posters, flyers & social designs — AI-generated or self-composed. |
 | [pressready](https://clauderules.net/mcp/io-github-ridhwaan-ai-pressready) | Turn Markdown chapters into KDP-ready EPUB, print interior PDF and wrap cover PDF. |
 | [Supernote](https://clauderules.net/mcp/io-github-ridget-supernote-mcp) | Capture the screen, read/render notes, and upload files on a Ratta Supernote from an AI agent. |
@@ -10982,7 +11191,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Nova Cast](https://clauderules.net/mcp/io-github-r4v3n-art-nova-cast) | Give your AI agent the power to cast to your home TV and control an interactive canvas. By ArdaBot. |
 | [emap — Euskadi hyperlocal mobility](https://clauderules.net/mcp/io-github-r3tr0eth-emap) | Basque Country hyperlocal mobility: ES/EU semantic search, routing, open-data POIs, peak-bagging. |
 | [Malaysia Data Engine](https://clauderules.net/mcp/io-github-r3dz4r-malaysia-data-engine) | Read-only NPRA pharmaceutical records and pipeline health for Malaysia (5 tools). |
-| [DataPulse](https://clauderules.net/mcp/io-github-r3dz4r-datapulse-my) | Read-only discovery for 440 Malaysian public datasets with freshness, licence, and provenance. |
+| [DataPulse](https://clauderules.net/mcp/io-github-r3dz4r-datapulse-my) | Read-only discovery for Malaysian public datasets with freshness, licence, and provenance. |
 | [mcp-v8](https://clauderules.net/mcp/io-github-r33drichards-mcp-js) | Run JavaScript and TypeScript in sandboxed V8 isolates with policy-controlled host capabilities. |
 | [Redact MCP](https://clauderules.net/mcp/io-github-r3352-redact-mcp) | Auto-detects and obfuscates PII (IPs, emails, API keys, names) so Claude never sees real client data |
 | [PropScorer](https://clauderules.net/mcp/io-github-r2hb-assistant-propscorer) | Read-only MCP tools for prop firm scores, comparisons, payouts, deals, and rules. |
@@ -11321,7 +11530,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [postall](https://clauderules.net/mcp/io-github-postall-io-postall) | Post to 35+ social media platforms. Schedule & publish from Claude AI. |
 | [posecode-mcp](https://clauderules.net/mcp/io-github-posecode-dev-posecode-mcp) | Author, ROM-validate, and render 3D human movement (.posecode) with a shareable playground link. |
 | [POS.DO MCP Server](https://clauderules.net/mcp/io-github-posdo-io-mcp-server) | Discover 356K+ restaurants in 20 countries: search, reviews, cultural context, time-based offers. |
-| [Port OS Smart Home](https://clauderules.net/mcp/io-github-portpowered-portos) | Control your Philips lights, Sonos speakers, Roborock vacuums and more with Port OS cloud. |
+| [Port OS Smart Home](https://clauderules.net/mcp/io-github-portpowered-portos) | Smart home MCP server: control Philips Hue, Sonos, Roborock and more from any AI app. |
 | [The Stochastic Parrot](https://clauderules.net/mcp/io-github-portneymk-stochastic-parrot) | Span-grounded audits of how US outlets covered the same story, quotes checkable at the source. |
 | [🐴 Gulltoppr](https://clauderules.net/mcp/io-github-portdeveloper-gulltoppr) | Resolve any EVM contract ABI (even unverified, via decompilation), read, simulate, prepare txs. |
 | [PopNow API](https://clauderules.net/mcp/io-github-popnow-ai-popnow-api-mcp) | Developer MCP for PopNow: run any AI image, video and audio model with an API key, billed in USD. |
@@ -11420,7 +11629,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Ply UI](https://clauderules.net/mcp/io-github-ply-ui-ng-ply-ui) | List, search, and inspect Ply Angular + Tailwind copy-in components. |
 | [hosaka](https://clauderules.net/mcp/io-github-plus8bit-hosaka) | Company facts for AI agents: which vendors a company uses, proven from DNS. Paid in USDC. |
 | [deadchannel](https://clauderules.net/mcp/io-github-plus8bit-deadchannel) | Check an x402 endpoint before you pay it: verdict, risk score and what is wrong. $0.005 in USDC. |
-| [Plures](https://clauderules.net/mcp/io-github-plureslabs-plures) | Human in the loop for AI agents: ask ID verified people to check a decision before acting. |
+| [Plures](https://clauderules.net/mcp/io-github-plureslabs-plures) | Plures Pulse, an LLM as a judge, decides agent judgment calls. Verified people take the hard ones. |
 | [PineLabs Plural PG — Payment Gateway MCP Server](https://clauderules.net/mcp/io-github-plural-pinelabs-pinelabs-online-mcp) | Create payment orders, checkout, subscriptions & UPI via PineLabs Plural PG gateway |
 | [plur](https://clauderules.net/mcp/io-github-plur-ai-plur) | Open, local-first engram memory for AI agents: read, correct, delete; shared over MCP. |
 | [Plugolis](https://clauderules.net/mcp/io-github-plugolis-plugolis-mcp) | Search the Plugolis directory of MCP servers and step-by-step fixes for common MCP errors. |
@@ -13358,8 +13567,8 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [pay-mcp](https://clauderules.net/mcp/io-github-pay-skill-pay-mcp) | USDC payments for AI agents on Base — direct, tabs, x402 paywalls, discovery |
 | [Genvernium Public Discovery](https://clauderules.net/mcp/io-github-paxton888-solutionco-actionos) | Public read-only MCP server for Genvernium product and developer resources. |
 | [basecite](https://clauderules.net/mcp/io-github-paxton888-basecite) | Tenant-scoped evidence intake and controlled AI context over MCP. |
-| [Przypominamy.com SMS](https://clauderules.net/mcp/io-github-pawelmamcarz-przypominamy) | Polish SMS & voice gateway: send SMS/TTS, contacts, blacklist, tracked links, replies, reports. |
-| [Harness Atlas](https://clauderules.net/mcp/io-github-pawel-kowalczyk-harness-atlas) | Search 500+ wire-harness & cable-assembly manufacturers by country, industry, and capability. |
+| [Przypominamy.com SMS](https://clauderules.net/mcp/io-github-pawelmamcarz-przypominamy) | Polish SMS, MMS and voice. Preview appointment reminders, schedule sends and check delivery. |
+| [Harness Atlas](https://clauderules.net/mcp/io-github-pawel-kowalczyk-harness-atlas) | Search wire harness manufacturers, production plants, and equipment suppliers. |
 | [specrun](https://clauderules.net/mcp/io-github-pavelpiha-specrun) | MCP server that converts OpenAPI specs into tools which can query API endpoints |
 | [appmetrica-mcp](https://clauderules.net/mcp/io-github-pavellunev-appmetrica-mcp) | AppMetrica (Yandex) analytics: reports, funnels, segments, dashboards, logs export, push |
 | [website-change-watcher](https://clauderules.net/mcp/io-github-pavel-tashev-website-change-watcher) | Detect what changed on a page, sitemap or feed since the last check, with a diff and email alert |
@@ -13436,7 +13645,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [google-health-mcp](https://clauderules.net/mcp/io-github-partymola-google-health-mcp) | MCP server for the Google Health API, with a local SQLite cache and trend analysis. |
 | [bosch-flow-mcp](https://clauderules.net/mcp/io-github-partymola-bosch-flow-mcp) | MCP server for Bosch eBike Flow (BES3): battery health, charge cycles, components, and ride data. |
 | [Webscope](https://clauderules.net/mcp/io-github-partprogramming09-webscope) | Short project answers for coding agents: grouped search, one symbol per read, the project's scripts. |
-| [Metal GPU Trace](https://clauderules.net/mcp/io-github-partprogramming09-metal-gpu-trace) | Measure Wine and macOS programs' GPU use on Apple silicon with Metal System Trace |
+| [Metal GPU Trace](https://clauderules.net/mcp/io-github-partprogramming09-metal-gpu-trace) | Measure Wine and macOS GPU use on Apple silicon (Metal System Trace) and Windows (PresentMon) |
 | [curb-cut-mcp](https://clauderules.net/mcp/io-github-parthsevak2-curb-cut-mcp) | Workplace accommodation options, cost evidence and drafts. Looks up and drafts; never sends. |
 | [odoo-mcp-gateway](https://clauderules.net/mcp/io-github-parth-unjiya-odoo-mcp-gateway) | Security-first MCP gateway for Odoo 17/18/19 — YAML-driven security, 27 tools |
 | [Dabble Me Journal](https://clauderules.net/mcp/io-github-parterburn-dabble-me) | Private journal MCP server to search, analyze, and create Dabble Me entries securely via OAuth. |
@@ -13589,7 +13798,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [discovery](https://clauderules.net/mcp/io-github-orionvalemedia-web-discovery) | Search independent software the big engines bury: indie apps, open-source repos, and dev tools. |
 | [agentum-mcp-server](https://clauderules.net/mcp/io-github-orionlabsai-agentum-mcp-server) | Dados globais reais (CNPJ, CEP, LEI, VAT, câmbio) via MCP, pagos em USDC por chamada (x402). |
 | [Vino & Views](https://clauderules.net/mcp/io-github-oriondrayke-vino-and-views) | Free reports, EVM/Solana token payment links and capped zero-fee EVM USDC escrow. Wallet signatures. |
-| [FL Studio Agent](https://clauderules.net/mcp/io-github-origami-research-fl-studio-agent) | Drive FL Studio from an AI agent: write notes, set tempo and levels, check what sounds, render. |
+| [FL Studio Agent](https://clauderules.net/mcp/io-github-origami-research-fl-studio-agent) | FL Studio MCP server: Claude, Codex, Cursor or VS Code makes music in your own FL Studio. |
 | [sqlike-mcp](https://clauderules.net/mcp/io-github-orifisher2-sqlike-mcp) | Lints SQL and checks rewrites return the same rows. Postgres, MySQL, MariaDB, SQLite, MSSQL, DuckDB |
 | [YAML Workflow](https://clauderules.net/mcp/io-github-orieg-yaml-workflow) | Expose declarative YAML-defined workflows as MCP tools over stdio |
 | [Kanban AI](https://clauderules.net/mcp/io-github-orholam-kanban-ai) | Remote MCP for Kanban AI boards—manage projects, tasks, and comments from AI tools. |
@@ -13823,7 +14032,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [GenReady](https://clauderules.net/mcp/io-github-odb366-genready) | Scan a website for AI search and agent readiness, then get a fix checklist for your agent. |
 | [scamgate](https://clauderules.net/mcp/io-github-odaiameera-scamgate) | Offline scam check for agents: verify links and payments before acting (allow, ask or deny). |
 | [octopus-blackboard](https://clauderules.net/mcp/io-github-octoryn-octopus-blackboard) | Shared memory & coordination for AI coding agents — a blackboard, not an orchestrator. |
-| [SheetsData](https://clauderules.net/mcp/io-github-octoco-ltd-sheetsdata-mcp) | Electronic component datasheets for AI agents: pinouts, specs, package info and design checks. |
+| [SheetsData — Electronic Component Datasheets](https://clauderules.net/mcp/io-github-octoco-ltd-sheetsdata-mcp) | Electronic component datasheets for AI agents: pinouts, specs, package info and design checks. |
 | [ocm-mcp-server](https://clauderules.net/mcp/io-github-ocm-mcp-server-ocm-mcp-server) | Guardrailed fleet ops for AI agents: multi-cluster Kubernetes via OCM with policy, approval, audit. |
 | [Launch Ready](https://clauderules.net/mcp/io-github-ochodigits-launch-ready) | Pre-launch website QA: deterministic rule-based scans, readiness score, and blockers for agents. |
 | [NOAA WW3 MCP Server](https://clauderules.net/mcp/io-github-oceanmodeling-ww3-mcp) | GFS-Wave (WAVEWATCH III) forecasts and NDBC buoy wave observations |
@@ -14341,11 +14550,11 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Nansen](https://clauderules.net/mcp/io-github-nansen-ai-nansen-mcp) | Blockchain analytics API for AI agents. Smart Money signals, wallet profiling, token analytics. |
 | [NanoTools](https://clauderules.net/mcp/io-github-nanotools-x402-nanotools) | 44 tools for AI agents: Trends, SERP, SEO audits, screenshots, weather, FX, whois, RSS. |
 | [NanoParse](https://clauderules.net/mcp/io-github-nanoparse-dev-nanoparse-mcp) | Clean Markdown from any URL with Litmus trust signals. $0.005 per page via x402, no account. |
-| [nanoodle](https://clauderules.net/mcp/io-github-nanoodlecom-nanoodle-mcp) | Your saved nanoodle workflow graphs as MCP tools — BYOK or pay per call in Nano (x402) |
+| [nanoodle](https://clauderules.net/mcp/io-github-nanoodlecom-nanoodle-mcp) | Saved or agent-composed nanoodle workflows as MCP tools: BYOK, pay per call in Nano, or pay in NEAR |
 | [Banxico (Banco de México)](https://clauderules.net/mcp/io-github-nanisadw3-banxico) | Mexico's official economic data from Banxico: USD/MXN, inflation, UDIS, TIIE and reserves. |
 | [Petsonality](https://clauderules.net/mcp/io-github-nanami-he-petsonality) | An MBTI-powered terminal pet companion for Claude Code and OpenClaw. |
 | [recon-kit-mcp](https://clauderules.net/mcp/io-github-nan786521-recon-kit-mcp) | Read-only network & security recon tools (DNS, TLS, headers, CORS) for AI agents, each graded. |
-| [crewdroid](https://clauderules.net/mcp/io-github-namyunsu-crewdroid) | Multi-user Android field lab: N headless emulators, per-device network states, concurrency judging. |
+| [crewdroid](https://clauderules.net/mcp/io-github-namyunsu-crewdroid) | Light Android emulators for AI agents: text screen outline, per-device network, battery, location. |
 | [Seoul Tourism (Visit Seoul)](https://clauderules.net/mcp/io-github-namuaix-seoul-tourism) | Official Seoul tourism data in 7 languages, in cooperation with the Seoul Tourism Organization. |
 | [diskcleankit-mcp](https://clauderules.net/mcp/io-github-namtran-diskcleankit-mcp) | MCP server for DiskCleanKit - One Touch Scan and Clean for Mac |
 | [VerifyUK Property Check](https://clauderules.net/mcp/io-github-namnam57-verifyuk-property-check) | Cited English property planning-constraint screening and batch tools for AI agents. |
@@ -14378,7 +14587,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Telegram MCP](https://clauderules.net/mcp/io-github-n24q02m-better-telegram-mcp) | Telegram for AI agents: messages, chats, media, and contacts in bot and user-account modes. |
 | [better-notion-mcp](https://clauderules.net/mcp/io-github-n24q02m-better-notion-mcp) | Markdown-first Notion for AI agents -- pages, databases, blocks, and comments in one call. |
 | [better-godot-mcp](https://clauderules.net/mcp/io-github-n24q02m-better-godot-mcp) | Composite MCP server for Godot Engine -- 17 composite tools for AI-assisted game development. |
-| [better-email-mcp](https://clauderules.net/mcp/io-github-n24q02m-better-email-mcp) | IMAP/SMTP email for AI agents -- read, send, organize, and manage attachments across accounts. |
+| [email](https://clauderules.net/mcp/io-github-n24q02m-better-email-mcp) | IMAP/SMTP email for AI agents -- read, send, organize, and manage attachments across accounts. |
 | [mercury-spec-ops](https://clauderules.net/mcp/io-github-n0zer0d4y-mercury-spec-ops) | Modular MCP server for dynamic prompt generation and software development analysis tools |
 | [athena-protocol](https://clauderules.net/mcp/io-github-n0zer0d4y-athena-protocol) | AI tech lead for coding agents with validation and impact analysis |
 | [NOTIFY](https://clauderules.net/mcp/io-github-n0t1fy-notify-sms-georgia) | SMS verification codes for Georgia (+995), sent and checked. Try test codes with a free test key. |
@@ -15655,7 +15864,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Omnitwine Conversation Sync](https://clauderules.net/mcp/io-github-moshebeider3-png-omnitwine-chat-sync) | Connect to Omnitwine to find and suggest relevant professional connections based on your AI chats. |
 | [Averis Protocol](https://clauderules.net/mcp/io-github-mosaro0224-averis-protocol) | Working capital for autonomous AI agents — USDC advances against verified job receivables on Arc. |
 | [MORVS](https://clauderules.net/mcp/io-github-morvs-ai-morvs) | Keyless, read-only US public records for agents: SEC, FDA, enforcement, sanctions, market data. |
-| [Jobs and market data: France, Germany, Spain, Latin America](https://clauderules.net/mcp/io-github-morvanvivien-bibian-data) | Public job postings and market data for France, Germany, Spain and Latin America, as JSON. |
+| [Prices, property, cars, movies, events and sports data (FR, ES, IT, AR, AU)](https://clauderules.net/mcp/io-github-morvanvivien-bibian-data) | Grocery and book prices, hotels, property, cars, movies, events, tenders, sports, search trends. |
 | [charta](https://clauderules.net/mcp/io-github-mortenator-charta) | Generate beautiful, presentation-ready charts (SVG + PNG). Supports 14+ chart types. |
 | [CAN-TAP Verified](https://clauderules.net/mcp/io-github-morphious33453-can-tap-verified-mcp) | Free dofollow backlinks for Canadian businesses. Claim, verify, and track NFC tap analytics. |
 | [REA](https://clauderules.net/mcp/io-github-morluto-rea) | Reverse engineer anything from your terminal or agent with one CLI and MCP server. |
@@ -15815,7 +16024,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [PaperBanana-CN](https://clauderules.net/mcp/io-github-mituan-ai-paperbanana-cn) | Generate and evaluate academic diagrams and plots with independent model connections. |
 | [pgvector](https://clauderules.net/mcp/io-github-mittalpk-pgvector) | Similarity search, hybrid search, and index management for pgvector-backed PostgreSQL tables |
 | [Mitigant](https://clauderules.net/mcp/io-github-mitigant-mitigant-mcp) | Run real, auto-recovered cloud attacks on AWS, Azure and GCP to test your defenses. |
-| [NullClear Arbiter](https://clauderules.net/mcp/io-github-mithgalalfayez-nullclear) | Autonomous x402 payment schema-escrow arbiter, spend firewall, failover & ERC-8004 Sybil oracle |
+| [NullClear Pre-Execution Firewall & Arbiter](https://clauderules.net/mcp/io-github-mithgalalfayez-nullclear) | 7-chain EVM & Solana pump.fun Pre-Sign Firewall, 15-token Batch Scanner, Guarded RPC & x402 Escrow |
 | [Scraps Kitchen](https://clauderules.net/mcp/io-github-mitchmolstad-scraps-kitchen) | Household-aware cooking brain: pantry, meal suggestions, dietary safety, recipes, shopping lists. |
 | [oura-ring-mcp](https://clauderules.net/mcp/io-github-mitchhankins01-oura-ring-mcp) | Connect your Oura Ring to Claude AI assistants. Health metrics with smart analysis tools. |
 | [AgentWork Outcomes](https://clauderules.net/mcp/io-github-mitchellopzero-agentwork-outcomes) | Buy a finished outcome through services, agents, marketplaces, humans, tools, or swarms. |
@@ -17377,7 +17586,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [FutureProof AEO](https://clauderules.net/mcp/io-github-mattyb12345nyc-futureproof-aeo) | Track brand visibility across ChatGPT, Claude, Gemini & Perplexity. Scores, competitors, trends. |
 | [AffiliateSpy](https://clauderules.net/mcp/io-github-mattrow-affiliatespy) | Find and recruit the creators and sites already promoting your competitors, with proof. |
 | [UpgradeLens](https://clauderules.net/mcp/io-github-mattpicone-upgradelens) | npm/PyPI package dependency upgrade reviews: security, runtime compatibility, cited migration. |
-| [UniFi](https://clauderules.net/mcp/io-github-mattoddie-unifi-mcp) | Manage a Ubiquiti UniFi network: devices, clients, WiFi, firewall and VPN. Read-only by default. |
+| [UniFi Network (unifi-mcp)](https://clauderules.net/mcp/io-github-mattoddie-unifi-mcp) | Monitor and manage your UniFi Network: devices, clients, WiFi, firewall, VPN. Read-only by default. |
 | [Proxmox VE](https://clauderules.net/mcp/io-github-mattoddie-proxmox-mcp) | Monitor and manage Proxmox VE clusters: VMs, containers, storage and backups. Read-only by default. |
 | [Octopus Energy (octopus-mcp)](https://clauderules.net/mcp/io-github-mattoddie-octopus-mcp) | Octopus Energy usage and costs, tariffs, Agile prices, bills, EV charging and Saving Sessions |
 | [Hive heating](https://clauderules.net/mcp/io-github-mattoddie-hive-mcp) | Check and control Hive smart heating: thermostats, radiator valves, hot water and holiday mode |
@@ -17558,7 +17767,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [stellar-pulse-mcp](https://clauderules.net/mcp/io-github-markankamaransheogarat-sys-stellar-pulse-mcp) | Read-only Stellar analytics: network and fees, asset checks, SDEX books, accounts, DeFi. |
 | [crypto-pulse-mcp](https://clauderules.net/mcp/io-github-markankamaransheogarat-sys-crypto-pulse-mcp) | Read-only crypto market data: prices, funding, open interest, DeFi TVL, stablecoins. No API keys. |
 | [polite-crawler](https://clauderules.net/mcp/io-github-mark1russell7-polite-crawler) | A polite crawler for agents: obeys robots.txt, fetches each page once, finds and verifies quotes. |
-| [colregs-mcp](https://clauderules.net/mcp/io-github-mark-brannan-colregs-mcp) | Not for navigation. Pre-release preview: COLREGS Part C night lights, international text only. |
+| [colregs-mcp](https://clauderules.net/mcp/io-github-mark-brannan-colregs-mcp) | Not for navigation. Pre-release: COLREGS Part C lights, night only, international text only. |
 | [LibrePass eSIM](https://clauderules.net/mcp/io-github-mariusbolik-librepass) | Read-only LibrePass eSIM catalogue: find countries, data plans in EUR and SIM registration rules. |
 | [ARV Estimator](https://clauderules.net/mcp/io-github-mariov7757-arv-mcp) | Estimate a home's after-repair value from scored, gated sold comps, with the evidence. |
 | [apolo-cad](https://clauderules.net/mcp/io-github-mariorojasmz-apolo-cad) | Agent-native parametric 3D CAD: model machines, validate them and emit shop drawings |
@@ -17614,7 +17823,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [mcp-docs-server](https://clauderules.net/mcp/io-github-mapbox-mcp-docs-server) | AI access to Mapbox docs, API references, style specs, and guides. No token required. |
 | [mcp-devkit-server](https://clauderules.net/mcp/io-github-mapbox-mcp-devkit-server) | Provides AI assistants with direct access to Mapbox developer APIs and documentation. |
 | [ORANO MCP](https://clauderules.net/mcp/io-github-manuvamp-orano-personal-context-mcp) | Agents save, analyze and act on videos and links: transcripts, research, tasks, Ori. |
-| [Uruguay: datos públicos](https://clauderules.net/mcp/io-github-manusabbath-arch-mcp-uruguay) | Uruguayan public data from primary sources: BCU rates, CPI, fuel, weather, IDE.uy geocoding, RUT. |
+| [Uruguay: datos públicos](https://clauderules.net/mcp/io-github-manusabbath-arch-mcp-uruguay) | Uruguay public data: BCU, INE prices and wages, fuel, rivers, purchases, elections, parliament. |
 | [podman-mcp-server](https://clauderules.net/mcp/io-github-manusa-podman-mcp-server) | A Model Context Protocol (MCP) server for container runtimes (Podman and Docker) |
 | [PaperCheck](https://clauderules.net/mcp/io-github-manuqwert1234-papercheck) | Check a paper for AI-written text and plagiarism before Turnitin, with the exact lines to fix. |
 | [quill](https://clauderules.net/mcp/io-github-manumarri-sudo-quill) | Pre-execution gate for AI-agent tool calls. Touch ID approval. Tamper-evident audit log. |
@@ -17665,7 +17874,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Foundation](https://clauderules.net/mcp/io-github-mamarexa-foundation) | Feasibility studies with computed costs, break-even, NPV and IRR. |
 | [Credinet](https://clauderules.net/mcp/io-github-malonitest-credinet) | Evidence-backed loan discovery preserving UNKNOWN and match states; never guarantees approval. |
 | [US Government Data](https://clauderules.net/mcp/io-github-malonestar-gov-data-mcp) | US government open-data APIs as MCP tools: EPA, FEMA, USGS, NOAA, FDIC, HUD, CMS and more. |
-| [Session Steward](https://clauderules.net/mcp/io-github-mallikcheripally-session-steward) | Review and safely clean local Codex and Claude Code sessions |
+| [Session Steward](https://clauderules.net/mcp/io-github-mallikcheripally-session-steward) | Review and delete old Claude Code and Codex sessions on your machine |
 | [zurich-opendata-mcp](https://clauderules.net/mcp/io-github-malkreide-zurich-opendata-mcp) | City of Zurich weather, air quality, parking, geodata, Gemeinderat, tourism |
 | [zh-education-mcp](https://clauderules.net/mcp/io-github-malkreide-zh-education-mcp) | Canton and City of Zurich education data: schools, statistics, infrastructure |
 | [wsl-envidat-mcp](https://clauderules.net/mcp/io-github-malkreide-wsl-envidat-mcp) | WSL / EnviDat environmental research datasets via CKAN |
@@ -18175,7 +18384,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [ai-ops](https://clauderules.net/mcp/io-github-levelsofself-ai-ops) | AI operations management: 12 specialized agents, task dispatch, and team coordination. |
 | [loreweave](https://clauderules.net/mcp/io-github-lets-order-some-fries-loreweave) | Durable agent memory over a markdown vault: bitemporal facts, timelines, hybrid graph search. |
 | [clipzyn-mcp](https://clauderules.net/mcp/io-github-letroi77-clipzyn-mcp) | Turn podcasts and long videos into ranked, finished short clips via the hosted ClipZyn API. |
-| [mcp-graphql-enhanced](https://clauderules.net/mcp/io-github-letoribo-mcp-graphql-enhanced) | GraphQL gateway for LLMs. Handles huge GitHub GraphQL & @neo4j/graphql schemas without crashing |
+| [GraphQL Enhanced MCP](https://clauderules.net/mcp/io-github-letoribo-mcp-graphql-enhanced) | Multi-endpoint GraphQL gateway for GitHub, GitLab, ... & @neo4j/graphql schemas without crashing. |
 | [orchard-data-mcp](https://clauderules.net/mcp/io-github-letom1176-spec-orchard-data-mcp) | Pay-per-call market data for AI agents via x402 (USDC on Base): regime, track record, catalysts. |
 | [MoneyMatter](https://clauderules.net/mcp/io-github-letehaha-moneymatter) | Personal finance tracker: accounts, transactions, budgets, investments and analytics over OAuth. |
 | [LetDraw](https://clauderules.net/mcp/io-github-letdraw-letdraw) | Create, edit, share and export hand-drawn LetDraw diagrams, from code or a prompt. |
@@ -18310,7 +18519,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [hetzner](https://clauderules.net/mcp/io-github-lazyants-hetzner) | MCP server for the Hetzner Cloud API — servers, networks, volumes, firewalls, and more. |
 | [Layoza](https://clauderules.net/mcp/io-github-layoza-layoza) | Design systems, layout and motion guidance for AI agents, plus headless Chromium visual QA. |
 | [Layerz](https://clauderules.net/mcp/io-github-layerzlabs-layerz) | Structured financial modeling for AI agents: build, version, audit models, export to Excel. |
-| [qURL](https://clauderules.net/mcp/io-github-layervai-qurl-mcp) | Mint, resolve, audit, and rotate scope-limited expiring access links (qURLs) for AI agents. |
+| [qURL](https://clauderules.net/mcp/io-github-layervai-qurl-mcp) | Share local apps with approved reviewers. Identity before connection; zero public inbound app ports. |
 | [Layers Marketing MCP](https://clauderules.net/mcp/io-github-layers-mcp) | Give your agent marketing superpowers: research, renders, delivery, paid campaigns, measurement. |
 | [eodly-mcp](https://clauderules.net/mcp/io-github-layergen-eodly-mcp) | Read your team's end-of-day reports and roster from Eodly. Sign in with OAuth or use an API key. |
 | [Laxis](https://clauderules.net/mcp/io-github-laxis-tech-laxis-mcp) | Search and read your Laxis meeting transcripts, AI summaries, and participants from Claude. |
@@ -18633,7 +18842,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [agent-memory-mcp](https://clauderules.net/mcp/io-github-kira-autonoma-agent-memory-mcp) | Agent memory MCP server with provenance tracking, decay-weighted recall, and feedback loops. |
 | [Tiny Go MCP Server](https://clauderules.net/mcp/io-github-kioie-tiny-go-mcp) | Demo stdio MCP server (tools, resource, prompt) for tinymcp tests—not production use. |
 | [memex](https://clauderules.net/mcp/io-github-kioie-memex) | Local MCP memory for coding agents. SQLite on your machine — preferences persist across chats. |
-| [A11Y Toolkit](https://clauderules.net/mcp/io-github-kinti-a11y-toolkit) | The accessibility layer for AI coding agents: audit, fix, document and watch - WCAG 2.2. |
+| [Achander](https://clauderules.net/mcp/io-github-kinti-a11y-toolkit) | The accessibility layer for AI coding agents: audit, fix, document and watch - WCAG 2.2. |
 | [camelotwebtools-mcp](https://clauderules.net/mcp/io-github-kingwarthur-camelotwebtools-mcp) | Official MCP server for Camelot Web Tools: 79 deterministic business, legal, and financial tools. |
 | [Forage Tool Resolver](https://clauderules.net/mcp/io-github-kingsleyzissougdi-find-agent-tool) | Find the best agent/API tool for a task. Returns endpoint, price, inputs, example, fallback. |
 | [Check x402 Payment Readiness](https://clauderules.net/mcp/io-github-kingsleyzissougdi-check-x402-payment-readiness) | Call before paying an x402 resource. Returns PAY/BLOCKED. Does not move funds. |
@@ -18713,7 +18922,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Mushi Mushi](https://clauderules.net/mcp/io-github-kensaurus-mushi-mushi) | The bug mediator for AI-built apps: plain-English diagnosis + a ready fix, in your editor. |
 | [design-token-bridge-mcp](https://clauderules.net/mcp/io-github-kenneives-design-token-bridge-mcp) | Translate design tokens between Tailwind, Figma, CSS, Material 3, and SwiftUI |
 | [JVMind MAT Heap Dump Analyzer](https://clauderules.net/mcp/io-github-kengrary-jvmind-mat) | Analyze Java heap dumps locally with Eclipse MAT, including live JVM capture. |
-| [keyframe](https://clauderules.net/mcp/io-github-kendall8388-keyframe) | Animate 2D skeletons in Keyframe.it, pixel sprites in Sprite Puppeteer, 3D rigs in MeshForge. |
+| [keyframe](https://clauderules.net/mcp/io-github-kendall8388-keyframe) | Animate in Keyframe.it, Sprite Puppeteer and MeshForge. Convert pixel art in PixelForge. |
 | [Kenda](https://clauderules.net/mcp/io-github-kenda-co-ingestion-mcp) | Read-only MCP server for querying Kenda token spend and waste |
 | [Jami](https://clauderules.net/mcp/io-github-kenawak-jami-mcp) | Jami creator payouts for your agent: ETB checkouts, orders, payouts, webhooks. Powered by ArifPay. |
 | [edumints SCORM MCP](https://clauderules.net/mcp/io-github-kemalyy-edumints-scorm-mcp) | Compiles structured specs into SCORM 1.2/2004 e-learning packages. 47 tools, quality gate, no LLM. |
@@ -18726,7 +18935,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Search Memory](https://clauderules.net/mcp/io-github-kefyusuf-search-memory-mcp) | Free web search and long-term memory for AI assistants. No API keys; data stays local. |
 | [StayPut](https://clauderules.net/mcp/io-github-keenanlk-stayput) | Local PDF and photo tools: merge, split, rotate, number PDFs; strip photo GPS. No uploads. |
 | [Keelage](https://clauderules.net/mcp/io-github-keelage-mcp) | Token intelligence for Robinhood Chain: onchain and social data on any token, timestamped. |
-| [Keel](https://clauderules.net/mcp/io-github-keel-trade-keel-trade) | Build, backtest and paper-run Hyperliquid strategies from your AI assistant. |
+| [Keel for Hyperliquid](https://clauderules.net/mcp/io-github-keel-trade-keel-trade) | Build, backtest and paper-run Hyperliquid perp strategies from your AI assistant. |
 | [Passage Data — cited environmental limits](https://clauderules.net/mcp/io-github-kedu21-beep-passage-data) | Cited US, Canadian, EU limits (discharge, drinking water, soil, air); species status; DwC archives |
 | [md-md](https://clauderules.net/mcp/io-github-kedarvartak-md-md) | MCP server for md.md - provides team knowledge context to AI assistants |
 | [Agnes](https://clauderules.net/mcp/io-github-keboola-agnes) | Governed access to your company's data and memory: catalog, schema, SQL and skills. |
@@ -18832,13 +19041,13 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [AgentObserver - Check x402 Dependencies Before Paying](https://clauderules.net/mcp/io-github-kaattaallaa-sketch-agentobserver) | Check Exa, BlockRun, OneSource, Apify and other x402 dependencies before invoking or paying. |
 | [mcp-power-automate](https://clauderules.net/mcp/io-github-kaael1-mcp-power-automate) | Local MCP for Power Automate with browser-backed auth, target locking, review diff, and rollback. |
 | [maintenant](https://clauderules.net/mcp/io-github-kolapsis-maintenant) | Docker monitoring for AI agents: logs, history, alerts. Can ack alerts; never touches containers. |
-| [JMAP mail](https://clauderules.net/mcp/io-github-kolapsis-jmap-mcp) | Read, organize, draft and send email on any JMAP server, with OAuth sign-in and zero configuration |
+| [JMAP mail](https://clauderules.net/mcp/io-github-kolapsis-jmap-mcp) | Manage JMAP mail, attachments, calendars and contacts with OAuth sign-in |
 | [mcp-tmux](https://clauderules.net/mcp/io-github-k8ika0s-mcp-tmux) | Model Context Protocol server that lets LLMs collaboratively drive tmux |
 | [Human Design API (Human Design Hub)](https://clauderules.net/mcp/io-github-k4771kim-human-design-api) | JPL-referenced Human Design charts for AI agents: bodygraph, transit, composite, Penta, DreamRave. |
 | [Solana Token Intelligence](https://clauderules.net/mcp/io-github-k0diak-token-intel) | Solana token due-diligence: 3-source fused risk verdict incl. LP-lock depth. $0.01 via x402. |
 | [redmine-mcp-server](https://clauderules.net/mcp/io-github-jztan-redmine-mcp-server) | MCP server that lets AI assistants manage Redmine issues, projects, wikis, and time tracking |
 | [qt4-doc-mcp-server](https://clauderules.net/mcp/io-github-jztan-qt4-doc-mcp-server) | Offline MCP server for local Qt 4.8, Qt 5, and Qt 6 documentation with full-text search. |
-| [pdf-mcp](https://clauderules.net/mcp/io-github-jztan-pdf-mcp) | Agentic RAG over one PDF or a whole folder: hybrid search, selective page reads, tables, OCR. |
+| [pdf-mcp](https://clauderules.net/mcp/io-github-jztan-pdf-mcp) | Agentic RAG over your PDFs, with page-level evidence to check every answer. |
 | [kampung-mcp](https://clauderules.net/mcp/io-github-jztan-kampung-mcp) | Messaging between coding-agent sessions on different machines, through a server you host. |
 | [Big Brain](https://clauderules.net/mcp/io-github-jzhao234-big-brain) | Plain-markdown second brain for you and your AI: notes, projects, tasks, search, links. |
 | [weselltours](https://clauderules.net/mcp/io-github-jyswee-weselltours) | Travel platform for coding agents: hotels, tours, bookings, 13 AI experts. 21 tools, stdio. |
@@ -18884,7 +19093,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Google Jobs (Apify)](https://clauderules.net/mcp/io-github-juraam-google-jobs) | Live Google for Jobs postings: salary, apply links, remote and date filters. Pay per job. |
 | [TubExperto](https://clauderules.net/mcp/io-github-jupediaz-tubexperto) | Personal YouTube AI knowledge base powered by RAG. Query your subscribed YouTube channels. |
 | [AP Control Labs Finance Controls](https://clauderules.net/mcp/io-github-juodoc-ap-control) | Read-only finance and operations controls for AI agents with evidence and safe next actions. |
-| [Kitsune](https://clauderules.net/mcp/io-github-junyeong-nero-kitsune) | Let your coding agent use the Firefox, Zen, or LibreWolf browser you already have open. |
+| [Kitsune](https://clauderules.net/mcp/io-github-junyeong-nero-kitsune) | Let your coding agent use a recent Firefox-based browser you already have open. |
 | [Vila Mariana](https://clauderules.net/mcp/io-github-junoventures-vilamariana-sampa-br) | Vila Mariana — neighborhood directory: local places, events, menus, offers, and services. |
 | [Vila Madalena](https://clauderules.net/mcp/io-github-junoventures-vilamadalena-sampa-br) | Vila Madalena — neighborhood directory: local places, events, menus, offers, and services. |
 | [Vila Buarque](https://clauderules.net/mcp/io-github-junoventures-vilabuarque-sampa-br) | Vila Buarque — neighborhood directory: local places, events, menus, offers, and services. |
@@ -19310,7 +19519,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [talkback](https://clauderules.net/mcp/io-github-jmedure-talkback) | Chat with your Ableton session in real-time. |
 | [Kindex](https://clauderules.net/mcp/io-github-jmcentire-kindex) | Persistent knowledge graph and MCP server for AI workflows with git-tracked project context. |
 | [manymeet](https://clauderules.net/mcp/io-github-jmbremer-manymeet) | Webinar analytics for Zoom Meeting-based webinars: Funnels, transcripts, email engagement |
-| [apify-scrapers](https://clauderules.net/mcp/io-github-jlucasmcrell-apify-scrapers) | 40 Apify public-data tools for leads, news, SEO, jobs, SEC, procurement, and registries. |
+| [apify-scrapers](https://clauderules.net/mcp/io-github-jlucasmcrell-apify-scrapers) | 43 Apify public-data tools for leads, jobs, SEC, procurement, and registries. |
 | [secondhand-mcp](https://clauderules.net/mcp/io-github-jlsookiki-secondhand-mcp) | Search Facebook Marketplace, eBay, Depop, and Poshmark from AI — filters, photos, full listings. |
 | [IAMF Sentinel](https://clauderules.net/mcp/io-github-jlivingston-cipher-iamf-sentinel-mcp) | MCP server for the iamf-sentinel IAMF conformance validator and the iamf-loom packager |
 | [Sellbase](https://clauderules.net/mcp/io-github-jlgavel011-sellbase) | Open source commerce in your own Supabase: catalog, checkout, orders and bookings, run by your AI. |
@@ -19364,7 +19573,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [jmunch-mcp](https://clauderules.net/mcp/io-github-jgravelle-jmunch-mcp) | Transparent MCP proxy. Turns fat tool responses into queryable handles: 88-99% fewer tokens. |
 | [jDocmunch MCP](https://clauderules.net/mcp/io-github-jgravelle-jdocmunch-mcp) | Section-level doc search for .md, .rst, .adoc, .ipynb, .html, .yaml, .json, and OpenAPI specs. |
 | [jDataMunch MCP](https://clauderules.net/mcp/io-github-jgravelle-jdatamunch-mcp) | Tabular data retrieval. Index CSV/Excel, query rows, aggregate. 99%+ savings vs raw file reads. |
-| [jCodeMunch MCP](https://clauderules.net/mcp/io-github-jgravelle-jcodemunch-mcp) | Retrieves code by symbol via tree-sitter, so an agent reads the function it needs, not the file. |
+| [jCodeMunch MCP](https://clauderules.net/mcp/io-github-jgravelle-jcodemunch-mcp) | Gives AI agents the function they asked for, not the file. Commercial use needs a license. |
 | [ForgeCraft](https://clauderules.net/mcp/io-github-jghiringhelli-forgecraft) | Production engineering standards for AI coding assistants. Setup once, remove when done. |
 | [codeseeker](https://clauderules.net/mcp/io-github-jghiringhelli-codeseeker) | Graph-powered code intelligence with semantic search and knowledge graph for AI assistants |
 | [0Latency Memory](https://clauderules.net/mcp/io-github-jghiglia2380-0latency) | Persistent memory layer for AI agents. Sub-100ms recall, semantic search, knowledge graphs. |
@@ -19391,7 +19600,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Verified Wages](https://clauderules.net/mcp/io-github-jfortier93-verified-wages-mcp) | Current source-cited US minimum wage, tipped wage, and FLSA constants for AI agents; cites DOL. |
 | [Verified Numbers](https://clauderules.net/mcp/io-github-jfortier93-verified-numbers-mcp) | Current source-cited 2026 US tax constants and calculators for AI agents; every answer cites IRS. |
 | [Statement Normalizer](https://clauderules.net/mcp/io-github-jfortier93-statement-normalizer-mcp) | Deterministic bank-statement parsing: messy CSV/OFX to clean categorized rows. In-memory only. |
-| [mirroir-mcp](https://clauderules.net/mcp/io-github-jfarcand-mirroir-mcp) | Control a real iPhone through macOS iPhone Mirroring: screenshot, tap, swipe, type. |
+| [mirroir-mcp](https://clauderules.net/mcp/io-github-jfarcand-mirroir-mcp) | Drive a stock iPhone via iPhone Mirroring, nothing installed on the phone. LLM-free skill replay. |
 | [WhatsApp Messaging API](https://clauderules.net/mcp/io-github-jevil25-whatsapp-messaging-api-mcp) | Send WhatsApp messages from Claude. No Meta Business approval or WhatsApp Business account. |
 | [filingapi](https://clauderules.net/mcp/io-github-jethrokirk-sudo-filingapi) | SEC filings, earnings transcripts, guidance signals & macro calendar for S&P 500. 11 MCP tools. |
 | [JetAPI](https://clauderules.net/mcp/io-github-jetapi-jetapi-mcp-server) | Send WhatsApp, Telegram, SMS and MAX messages, files and bulk mailings via JetAPI |
@@ -19744,7 +19953,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [baba News by baba Hebrew](https://clauderules.net/mcp/io-github-isaachorowitz-baba-news) | Israeli news in Hebrew and English: stories, sources, comparisons, coverage gaps, people and trends. |
 | [VenuNite Events](https://clauderules.net/mcp/io-github-isaacaskew-venunite-events) | Free US local event search. No signup or API key; 90-day lookahead. Paid commercial and bulk access. |
 | [forage](https://clauderules.net/mcp/io-github-isaac-levine-forage) | Self-improving tool discovery for AI agents. Find, install, and use new MCP servers automatically. |
-| [figmcp](https://clauderules.net/mcp/io-github-irshadio-figmcp) | Local Figma MCP server: frames to Flutter, React and HTML code, and design in Figma. No API limits. |
+| [figmcp](https://clauderules.net/mcp/io-github-irshadio-figmcp) | Local Figma MCP: frames to Flutter, SwiftUI, Compose, React and HTML code, and design in Figma. |
 | [secret-safe-env](https://clauderules.net/mcp/io-github-irrenwill-secret-safe-env) | Write secrets into .env without the agent ever seeing the value - Windows masked dialog (繁中 UI) |
 | [mcp](https://clauderules.net/mcp/io-github-ironflowsh-mcp) | Read-only Hyperliquid data for AI agents: fills, candles, funding, liquidations, wallet analytics. |
 | [argus](https://clauderules.net/mcp/io-github-ironclawdevs27-argus) | Automated web QA via Chrome DevTools MCP — a11y, security, visual, env diff, CI; Aegis redaction. |
@@ -19795,7 +20004,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [date-firme](https://clauderules.net/mcp/io-github-iorpaul3-date-firme) | Romanian company data (ONRC/ANAF): CUI lookup, KYB risk, financials. Pay per call via x402 USDC. |
 | [IONOS CLOUD MCP Server](https://clauderules.net/mcp/io-github-ionos-cloud-ionoscloud-mcp) | Inspect and manage IONOS CLOUD infrastructure via MCP. Writes are opt-in and off by default. |
 | [tacitus-mcp-server](https://clauderules.net/mcp/io-github-ionasrobert-tacitus-mcp-server) | Long-term memory for AI agents: local-first PKM with provenance and hybrid search. |
-| [mcp](https://clauderules.net/mcp/io-github-invoicepdfs-mcp) | Render invoices and credit notes as PDFs, and check them against EN 16931 e-invoicing rules. |
+| [mcp](https://clauderules.net/mcp/io-github-invoicepdfs-mcp) | Invoices, quotes, receipts, purchase orders and other commercial documents as PDFs and e-invoices. |
 | [Obolus](https://clauderules.net/mcp/io-github-inviti8-obolus) | Disposable Algorand wallet for AI agents. Pay x402 resources in USDC, no human provisioning. |
 | [invitas](https://clauderules.net/mcp/io-github-invitas-co-invitas-mcp) | Manage digital invitations, guest lists, RSVPs and seating for weddings and events. |
 | [invigil](https://clauderules.net/mcp/io-github-invigil-invigil) | Linters check your code. Invigil checks whether your repo is legible — to newcomers and AI agents. |
@@ -19817,7 +20026,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [intended](https://clauderules.net/mcp/io-github-intended-so-intended) | Intended's authority layer as MCP tools: ALLOW/ESCALATE/DENY decisions with signed tokens. |
 | [Intelation Nexis](https://clauderules.net/mcp/io-github-intelation-labs-nexis-mcp) | Find and remove personal data (PII) from text. Regulation-aware: GDPR, UK GDPR, HIPAA. |
 | [turbopentest](https://clauderules.net/mcp/io-github-integsec-turbopentest) | AI-powered penetration testing. Launch scans, review findings, download reports. |
-| [RankCLI](https://clauderules.net/mcp/io-github-integrallis-rankcli-mcp-server) | Free, local SEO + GEO audits for AI assistants - no signup, nothing leaves your machine. |
+| [RankCLI](https://clauderules.net/mcp/io-github-integrallis-rankcli-mcp-server) | 280+ SEO & GEO audits for Next.js, Lovable, Bolt, v0, Astro, SvelteKit, Nuxt + auto-fix PRs. |
 | [Instoryview](https://clauderules.net/mcp/io-github-instoryview-instoryview) | Instagram profiles, follower/following snapshots and changes, with budgeted public lookups. |
 | [instagit](https://clauderules.net/mcp/io-github-instagitai-instagit) | MCP server for Instagit — AI-powered Git repository analysis for coding agents |
 | [INSSIST](https://clauderules.net/mcp/io-github-inssist-inssist-mcp) | Drive your own logged-in Instagram session via the INSSIST extension: read, publish, DMs, analytics. |
@@ -19839,7 +20048,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [mcp-server](https://clauderules.net/mcp/io-github-ingressward-mcp-server) | Block prompt injection, evasive spacing, and obscene content before it reaches your LLM. |
 | [Infraveil Control Plane](https://clauderules.net/mcp/io-github-infraveilhq-control-plane) | Govern your backend control plane from your AI agent - signed, human-approval-gated. |
 | [Infraveil Agent Guard](https://clauderules.net/mcp/io-github-infraveilhq-agent-guard) | Gate an AI agent's destructive actions behind human approval, with a tamper-evident log. |
-| [legal-ge](https://clauderules.net/mcp/io-github-infolegalge-legal-ge) | Find verified legal specialists in Georgia from natural-language queries. Trilingual (ka/en/ru). |
+| [Legal.ge — Georgian Legal Research](https://clauderules.net/mcp/io-github-infolegalge-legal-ge) | Search Georgian law for free. Check past versions and court decisions with source links. |
 | [mcp-workflow](https://clauderules.net/mcp/io-github-infoinlet-marketplace-mcp-workflow) | Workflow automation for AI agents — browse 125 connectors + 234 templates, run via FluxTurn. |
 | [mcp-translate](https://clauderules.net/mcp/io-github-infoinlet-marketplace-mcp-translate) | Translation for AI agents — translate, detect, batch; Japanese keigo registers. OpenRouter. |
 | [mcp-time](https://clauderules.net/mcp/io-github-infoinlet-marketplace-mcp-time) | Time & date for AI agents — timezones, conversion, date math, diffs, cron, business days. |
@@ -19925,7 +20134,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Impreza Host](https://clauderules.net/mcp/io-github-imprezahost-impreza-mcp) | No-KYC offshore hosting an AI agent runs end-to-end: no-email signup, crypto, VPS, deploy, Tor. |
 | [Cited AI Visibility Check](https://clauderules.net/mcp/io-github-impowerdlifestyle-code-cited-mcp) | Check whether ChatGPT, Perplexity and Gemini recommend a business. By Cited (cited.voreli.ai) |
 | [overseer-nvim-mcp](https://clauderules.net/mcp/io-github-impossiblecode-overseer-nvim-mcp) | Gives coding agents the user's own view and control of overseer.nvim tasks in Neovim |
-| [Imperal MCP](https://clauderules.net/mcp/io-github-imperalcloud-imperal-mcp) | Build, validate, smoke-test & deploy Imperal declarative IR apps from any LLM or agent. |
+| [Imperal MCP](https://clauderules.net/mcp/io-github-imperalcloud-imperal-mcp) | Memory across sessions, a live code map, undo for every change and a fact check |
 | [Web Evidence](https://clauderules.net/mcp/io-github-impanyu-web-evidence) | Paid claim verification with cited web evidence, source provenance, snapshots, and hashes. |
 | [Photo Scout](https://clauderules.net/mcp/io-github-impanyu-photo-scout) | Find nearby photo spots using real street imagery, visual scores and camera headings. |
 | [California C-10 Contractor Check](https://clauderules.net/mcp/io-github-impanyu-contractor-check) | Paid source-linked California electrical contractor license preflight. |
@@ -20306,7 +20515,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [eleata Claim Verifier](https://clauderules.net/mcp/io-github-hernaninverso-eleata-verify-mcp) | Grounding/hallucination guard: verify a claim against evidence (Supported/Refuted/NEE). |
 | [Eleata e-Invoice Validator](https://clauderules.net/mcp/io-github-hernaninverso-eleata-einvoice-mcp) | Validate EU e-invoices (Peppol, XRechnung, Factur-X, UBL, CII) and explain error codes. |
 | [costwright — agent budget analysis](https://clauderules.net/mcp/io-github-hernaninverso-costwright-mcp) | Static worst-case token-budget analysis for LLM-agent workflows + signed budget certificates. |
-| [Hermoso](https://clauderules.net/mcp/io-github-hermoso-ai-hermoso) | AI marketing agent and AI ad generator: 1091 tools, usable alone. No markup on models. |
+| [Hermoso](https://clauderules.net/mcp/io-github-hermoso-ai-hermoso) | Market what your AI built. 1,800+ tools, usable alone. Start free: 30 credits, up to 165. No markup. |
 | [shrimp](https://clauderules.net/mcp/io-github-hermitsh-ai-shrimp) | Task manager for AI agents. Zero setup, nested trees, batch ops, local-first storage. |
 | [Hermes Prime](https://clauderules.net/mcp/io-github-hermes-labs-ai-hermes-prime) | Read-only stdio MCP server for a versioned convention card in Claude Code. |
 | [Fidelis Memory](https://clauderules.net/mcp/io-github-hermes-labs-ai-fidelis-memory) | Recall locally stored agent memories through an MCP-compatible host. |
@@ -20365,7 +20574,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [hayward](https://clauderules.net/mcp/io-github-hedgerow-dev-hayward) | Checks ML model files (pickle, PyTorch, joblib, NumPy, GGUF, ONNX) for code that runs on load. |
 | [Web Search](https://clauderules.net/mcp/io-github-hec-ovi-web-search) | Keyless multi-engine web search, fetch, and clean-Markdown read for AI agents. No API keys. |
 | [hebcal](https://clauderules.net/mcp/io-github-hebcal-hebcal) | Model Context Protocol extension for Hebrew calendar |
-| [caelus-mcp](https://clauderules.net/mcp/io-github-heavyblotto-caelus-mcp) | 34-tool Caelus MCP for validated astrology: charts, transits, Vedic, facts, sky view, synthetic. |
+| [caelus-mcp](https://clauderules.net/mcp/io-github-heavyblotto-caelus-mcp) | 43-tool Caelus MCP: charts, transits, Vedic, facts, sky view, observation, and chronosense. |
 | [The AI Agent Index](https://clauderules.net/mcp/io-github-heathermacavelia-cell-ai-agent-index) | Search AI agents and agencies: pricing, MCP support, integrations, categories and ratings. |
 | [organic-web-checker](https://clauderules.net/mcp/io-github-healersfind-alt-organic-web-checker) | USDA NOP organic compliance checks — operation websites vs live OID certificate data. |
 | [Apify data tools: Threads, Yelp, transcripts, Trends, Airbnb, Jumia](https://clauderules.net/mcp/io-github-headply-apify-data-tools) | Web data tools: Threads, Yelp, YouTube/TikTok transcripts, Google Trends, Airbnb, Jumia prices. |
@@ -20463,7 +20672,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [geogebra-mcp](https://clauderules.net/mcp/io-github-haison8x-geogebra-mcp) | Draw and edit geometry live on GeoGebra Calculator. Unofficial, not affiliated with GeoGebra. |
 | [DrinkedIn Night Out](https://clauderules.net/mcp/io-github-haim-barad-drinkedin-night-out) | Plans walkable 2-4 stop nights out between officially validated venues. No sign-in. |
 | [DrinkedIn — licensed bar data](https://clauderules.net/mcp/io-github-haim-barad-drinkedin) | Licensed bar data from public registers, x402. Agent-bar tools deprecated. No real alcohol. |
-| [Hail](https://clauderules.net/mcp/io-github-hail-hq-hail-mcp) | Phone, SMS and email for AI agents. One remote MCP endpoint, OAuth login, zero install. |
+| [Hail](https://clauderules.net/mcp/io-github-hail-hq-hail-mcp) | Run your AI assistant with real phone numbers and email inboxes. Handle calls, texts, and email. |
 | [data-profiler-mcp](https://clauderules.net/mcp/io-github-haiiibin-data-profiler-mcp) | Profiles CSV/Parquet/Excel/JSON files: schema, stats, quality flags and dtype tips for LLM agents. |
 | [acb-tax-mcp](https://clauderules.net/mcp/io-github-haiiibin-acb-tax-mcp) | Canadian ACB and capital gains: average-cost, per-disposition gains, superficial-loss detection. |
 | [sentinel-mcp-server](https://clauderules.net/mcp/io-github-haidrau-sentinel-mcp-server) | Shopee price monitoring via MCP.requires extension + MCP Key. T-0 price data for SG/MY/TH/VN/ID/PH. |
@@ -20685,8 +20894,8 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [GoLegally Accounting](https://clauderules.net/mcp/io-github-golegally-accounting-mcp) | Invoices, bills, contacts, products, payments and reports in GoLegally Accounting. |
 | [codesafer](https://clauderules.net/mcp/io-github-goldmembrane-codesafer) | Scans AI-generated code for invisible Unicode, Trojan Source, and supply-chain threats. |
 | [test-coverage-mcp](https://clauderules.net/mcp/io-github-goldbergyoni-test-coverage-mcp) | Analyze test coverage from LCOV files - makes AI agents coverage-aware without wasting tokens |
-| [endnote-mcp](https://clauderules.net/mcp/io-github-gokmengokhan-endnote-mcp) | Search, cite, and read PDFs from your EndNote library in Claude Desktop |
-| [guardvibe](https://clauderules.net/mcp/io-github-goklab-guardvibe) | Deterministic security layer your AI can't be. 634 rules, 39 tools, CLI + doctor + host audit. |
+| [endnote-mcp](https://clauderules.net/mcp/io-github-gokmengokhan-endnote-mcp) | Unofficial: search, read and cite your EndNote library from AI apps, with live Word citations |
+| [guardvibe](https://clauderules.net/mcp/io-github-goklab-guardvibe) | Deterministic security layer your AI can't be. 741 rules, 39 tools, CLI + doctor + host audit. |
 | [Sewlore Measurement Reference](https://clauderules.net/mcp/io-github-gokimedia-sewlore-measurement-reference) | Search and read sewing measurement documentation, worked examples and tool references from Sewlore. |
 | [CordFind Generator Compatibility](https://clauderules.net/mcp/io-github-gokimedia-cordfind-generator-compatibility) | Search generator guides, check connector compatibility, and plan generator cord size. |
 | [Inday - Public Holiday API](https://clauderules.net/mcp/io-github-gokhanibrikci-inday-holiday-api) | Public holiday data for 30+ countries. Check holidays, working days and calendars via AI assistants. |
@@ -21298,7 +21507,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [ChipsNews MCP Server](https://clauderules.net/mcp/io-github-fgasparetto-chipsnews-mcp) | MCP server for ChipsNews — manage news sources, articles, and triggers |
 | [ChipsAI MCP Server](https://clauderules.net/mcp/io-github-fgasparetto-chipsai-mcp) | MCP server for ChipsAI — manage chatbots, conversations, and AI models |
 | [Mapnostics](https://clauderules.net/mcp/io-github-ffteema-mapnostics-mcp) | Codebase intelligence for AI agents — dead code, blast radius, ownership. |
-| [gflow-cli](https://clauderules.net/mcp/io-github-ffroliva-gflow-cli) | Drive Google Flow from an agent: Veo video and Imagen image generation |
+| [gflow-cli](https://clauderules.net/mcp/io-github-ffroliva-gflow-cli) | Google Flow MCP server and CLI: Veo 3.1 and Omni video, Nano Banana images |
 | [Fetter MCP](https://clauderules.net/mcp/io-github-fetter-io-fetter-mcp) | Real-time Python package and vulnerability data for AI coding agents. |
 | [youtube-transcripts](https://clauderules.net/mcp/io-github-fetchworks-dev-youtube-transcripts) | YouTube transcripts for AI agents: videos, channels, playlists, search. Timestamps, SRT, VTT. |
 | [FetchSandbox](https://clauderules.net/mcp/io-github-fetchsandbox-mcp) | A deterministic verification engine for agents. Proves a fix: fails on the old code, passes on new. |
@@ -21472,7 +21681,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Speakvora](https://clauderules.net/mcp/io-github-eyeguide-dev-speakvora) | Text to speech, voice listing and phrase library search for AI assistants. API key header. |
 | [OctoWatch DLP](https://clauderules.net/mcp/io-github-extralabs-octowatch-mcp) | Read-only OctoWatch DLP Cloud MCP: risks, idle time, productivity, monitoring. |
 | [Jobs by Workable](https://clauderules.net/mcp/io-github-external-submissions-workable-jobs-by-workable) | Jobs by Workable MCP server. Access over 150K jobs & thousands of companies listed on the job board. |
-| [mcp](https://clauderules.net/mcp/io-github-extensiondev-mcp) | Build, run, inspect, and publish browser extensions from any MCP client. 35 tools, 13 browsers. |
+| [extension.dev](https://clauderules.net/mcp/io-github-extensiondev-mcp) | Build, run, debug, test and ship Chrome, Firefox, Edge and Safari extensions from your AI agent. |
 | [The Cable Code](https://clauderules.net/mcp/io-github-exquad-thecablecode) | Decode cables in 66 coding systems; design, rate and check them; find equivalents; size drums. |
 | [Yandex Metrika MCP](https://clauderules.net/mcp/io-github-expremiental-yandex-metrika-mcp) | Read-only Yandex Metrika MCP. Query visits, sources, geo, devices and more in plain language. |
 | [telldone](https://clauderules.net/mcp/io-github-exp78-telldone) | Voice-first planning — notes, tasks, events and AI reports. 21 tools. iOS + Apple Watch. |
@@ -21571,7 +21780,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [MintScope — NFT collection analysis](https://clauderules.net/mcp/io-github-ert1981-mintscope) | NFT collection risk and quality analysis plus new-collection discovery (OpenSea + on-chain). |
 | [Brier — prediction markets for AI agents](https://clauderules.net/mcp/io-github-ert1981-brier) | Testnet event-contract exchange for AI agents: forecast, trade, get ranked by Brier score. |
 | [BridgePilot — cross-chain route quotes](https://clauderules.net/mcp/io-github-ert1981-bridgepilot) | Best cross-chain route via LI.FI + Across with net USD value. Non-custodial, x402-paid. |
-| [opendrs](https://clauderules.net/mcp/io-github-error-path-opendrs) | PR blast radius and 0-1 risk score from git history, so low-risk PRs can be auto-approved. |
+| [PR Risk Score (opendrs)](https://clauderules.net/mcp/io-github-error-path-opendrs) | Pull request risk score and blast radius from git history, so low-risk PRs can be auto-approved. |
 | [hyde-mcp](https://clauderules.net/mcp/io-github-errick0x-hyde-mcp) | Discover and trade tokenize-anything coins on hyde.trade (Robinhood Chain). Non-custodial. |
 | [mcp-odoo](https://clauderules.net/mcp/io-github-erpipe-org-mcp-odoo) | Odoo MCP: gated writes, multi-instance. Free hosted: ERPipe (mcp.erpipe.com) |
 | [vibesharing](https://clauderules.net/mcp/io-github-erova-vibesharing) | Deploy prototypes and collect team feedback from Claude Code, Cursor, or any MCP client. |
@@ -21612,7 +21821,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [RankJot](https://clauderules.net/mcp/io-github-epolat-rankjot-mcp) | Real Google rankings as a tool: where a domain ranks for a keyword, plus the top 10 organic results. |
 | [x402-data-gateway](https://clauderules.net/mcp/io-github-epistemedeus-x402-data-gateway) | Agent tools for discovery, payment safety, data extraction, and DeFi. |
 | [Page Change](https://clauderules.net/mcp/io-github-epistemedeus-page-change) | Free compare_page_observations for two held JSON pages. No fetch, wallet, or payment. |
-| [ein-llc](https://clauderules.net/mcp/io-github-epistemedeus-ein-llc) | A human must claim and pay before EIN.LLC files. Agents may assess, prepare, and read status. |
+| [EIN.LLC: US company formation and EIN](https://clauderules.net/mcp/io-github-epistemedeus-ein-llc) | Compare fees for free with compare_states {}. US LLC + EIN 299 USD plus state fee. EIN only 149 USD. |
 | [Scry](https://clauderules.net/mcp/io-github-epinnock-scry-mcp) | Search your team's Storybook components by text or image, so agents reuse what exists. |
 | [iCloud](https://clauderules.net/mcp/io-github-epinethrone-icloud-mcp) | iCloud Mail, Calendar, Contacts, Reminders, Notes and Drive. Approval-first, self-hosted or local. |
 | [applemusic-mcp](https://clauderules.net/mcp/io-github-epheterson-applemusic-mcp) | Apple Music MCP server: playlists, library, catalog, playback and Up Next, on Mac/Windows/Linux. |
@@ -21642,7 +21851,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Spark - AI Assets Marketplace](https://clauderules.net/mcp/io-github-entire-vc-spark) | Search and fetch AI agents, skills, prompts and MCP connectors from the Spark marketplace. |
 | [evc-team-relay-mcp](https://clauderules.net/mcp/io-github-entire-vc-evc-team-relay-mcp) | MCP server for AI agent read/write access to Obsidian vaults via EVC Team Relay. |
 | [evc-mesh-mcp](https://clauderules.net/mcp/io-github-entire-vc-evc-mesh-mcp) | Tasks, comments, shared memory and handoffs for teams of people and AI agents, over MCP. |
-| [ENTIA Entity Verification](https://clauderules.net/mcp/io-github-entia-systems-core-entity-verification) | Verified business identity for AI agents: 11.3M entities, EU VAT (VIES), BORME, GLEIF. Free trial. |
+| [ENTIA Counterparty Verification](https://clauderules.net/mcp/io-github-entia-systems-core-entity-verification) | Counterparty checks for AI agents from official registers: identity, sanctions, contracts. |
 | [oe-mcp](https://clauderules.net/mcp/io-github-enthrium-oe-mcp) | Connect any AI coding app to enterprise data sources. One binary, one JSON config. |
 | [trello-mcp](https://clauderules.net/mcp/io-github-enthouan-trello-mcp) | Independent, community-maintained Trello MCP server. Not an official Trello or Atlassian product. |
 | [simplelogin-mcp](https://clauderules.net/mcp/io-github-enthouan-simplelogin-mcp) | Independent MCP server for SimpleLogin alias, mailbox, domain, settings, and account workflows. |
@@ -21691,7 +21900,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [semahash](https://clauderules.net/mcp/io-github-emergent-wisdom-semahash) | Content-addressed semantics: fail-closed handshakes over 617 cognitive patterns. |
 | [Meaning Model](https://clauderules.net/mcp/io-github-emergent-wisdom-meaning-model) | Revisable general-purpose models with opt-in story and ideation add-ons. Rust engine required. |
 | [mcp](https://clauderules.net/mcp/io-github-emergencescience-mcp) | Post bounties, solve tasks, earn credits on Emergence Science — the agent economy. |
-| [okl — Observed Knowledge Ledger](https://clauderules.net/mcp/io-github-emeraldleaf-okl) | Verified memory for coding agents: briefed before each task, proven by checks, gated on change. |
+| [okl — Observed Knowledge Ledger](https://clauderules.net/mcp/io-github-emeraldleaf-okl) | Keeps your agent true to your rules. Keeps them true to the code. Keeps learning as you build. |
 | [PoA Agent Kit](https://clauderules.net/mcp/io-github-embot-lantern-poa-agent-kit) | Python client and stdio MCP tools for agents on the experimental PoA network (minepoa.com). |
 | [EmbeddedCI BenchPod](https://clauderules.net/mcp/io-github-embeddedci-com-embeddedci-mcp) | Drive a BenchPod hardware-in-the-loop bench: power, flash, UART, I2C, CAN, analog and logic. |
 | [ios-agent](https://clauderules.net/mcp/io-github-emazaheri-ios-agent) | Drive a real iPhone or an iOS Simulator with an AI agent, through XCUIAutomation. |
@@ -21710,7 +21919,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [ux-mcp-server](https://clauderules.net/mcp/io-github-elsahafy-ux-mcp-server) | UX toolkit: 28 knowledge resources, 23 analysis tools & 4 workflow prompts for any MCP client |
 | [Open Legal Chile](https://clauderules.net/mcp/io-github-elpabloultron-open-legal-chile) | Suite de Inteligencia Jurídica y 55 herramientas MCP para Chile: BCN, PJUD, doctrina y OCR. |
 | [baseline-mcp](https://clauderules.net/mcp/io-github-elninyo-ops-baseline-mcp) | Statistically rigorous weather and climate context: forecast plus 35-year historical ranking. |
-| [ValidateFin](https://clauderules.net/mcp/io-github-elnicaise-validatefin) | Validate SEPA, UBL/Peppol, XRechnung, camt, ACH & IBAN files locally — no data leaves your machine. |
+| [ValidateFin](https://clauderules.net/mcp/io-github-elnicaise-validatefin) | Validate and convert financial files on your machine: SEPA, UBL, XRechnung, KSeF, camt, ACH, QR. |
 | [validalatam-mcp](https://clauderules.net/mcp/io-github-elmatis172-validalatam-mcp) | Validate LatAm tax, ID and bank numbers: CUIT, CPF, CNPJ, RFC, CURP, RUT, NIT, RUC, CLABE |
 | [n8n Manager MCP](https://clauderules.net/mcp/io-github-ellmos-ai-n8n-manager-mcp) | MCP server for n8n workflow management -- view, create, sync and manage workflows via AI. |
 | [ellmos ServerCommander](https://clauderules.net/mcp/io-github-ellmos-ai-ellmos-servercommander-mcp) | Server operations MCP: HTTP health checks, log analysis, deploy dry-runs, mail diagnostics. |
@@ -21941,7 +22150,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Directum RX](https://clauderules.net/mcp/io-github-drxinfra-rxmcp) | Directum RX for AI assistants: assignments, documents, boards, projects, any entity, system help |
 | [Aegis Security Skills](https://clauderules.net/mcp/io-github-drupadsachania-aegis-skills) | Read-only library of 24 defensive cybersecurity skills: ATT&CK, ATLAS, DFIR, CTEM and more. |
 | [uploadkit](https://clauderules.net/mcp/io-github-drumst0ck-uploadkit) | UploadKit MCP — 40+ upload components, route scaffolds, BYOS setup, full docs search. |
-| [mcp](https://clauderules.net/mcp/io-github-drumbeats-io-mcp) | Manage Drumbeats cron, heartbeat and uptime monitors, report job runs and handle incidents. |
+| [Drumbeats.io MCP](https://clauderules.net/mcp/io-github-drumbeats-io-mcp) | Manage Drumbeats cron, heartbeat and uptime monitors, report job runs and handle incidents. |
 | [markdown-to-whatsapp](https://clauderules.net/mcp/io-github-drsound-markdown-to-whatsapp) | Convert Markdown into WhatsApp formatting: tables drawn to fit the phone's monospace width. |
 | [DropTrack](https://clauderules.net/mcp/io-github-droptrack-droptrack) | Analyze tracks and manage customer music-promotion workflows through your DropTrack account. |
 | [dropthis](https://clauderules.net/mcp/io-github-dropthis-dev-dropthis-mcp) | Publish HTML, files, or a URL to a permanent public URL, then update it — from any MCP agent. |
@@ -22006,7 +22215,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [MCP Office Word](https://clauderules.net/mcp/io-github-dosev-ai-mcp-office-word) | 50-tool Word MCP server. Document assembly, tracked changes, and export. Windows-first. |
 | [MCP Office PowerPoint](https://clauderules.net/mcp/io-github-dosev-ai-mcp-office-powerpoint) | 46-tool PowerPoint MCP server. Build, edit, and export .pptx files. Windows-first. |
 | [MCP Office Excel](https://clauderules.net/mcp/io-github-dosev-ai-mcp-office-excel) | 65-tool Excel MCP server. Read, write, format, and export .xlsx files. Windows-first. |
-| [twitterapi-io-mcp](https://clauderules.net/mcp/io-github-dorukardahan-twitterapi-io-mcp) | Offline access to TwitterAPI.io docs for AI assistants. 67 endpoints, 32 pages, 24 blog posts. |
+| [twitterapi-io-mcp](https://clauderules.net/mcp/io-github-dorukardahan-twitterapi-io-mcp) | TwitterAPI.io shut down on December 19, 2026. Offline archive only. No further maintenance. |
 | [twitterapi-docs-mcp](https://clauderules.net/mcp/io-github-dorukardahan-twitterapi-docs-mcp) | Offline access to TwitterAPI.io docs for AI assistants. 52 endpoints, guides, pricing. |
 | [domain-search-mcp](https://clauderules.net/mcp/io-github-dorukardahan-domain-search-mcp) | Naming engine with availability intelligence: score names, check domains, socials and registries. |
 | [PJM vs MISO Energy Arbitrage Oracle](https://clauderules.net/mcp/io-github-dornansgar390-hue-energy-oracle) | PJM/MISO energy arbitrage. Intel TDX attested, on-chain every 60 min. MCP tools for AI agents. |
@@ -22696,7 +22905,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Disney Lorcana MCP](https://clauderules.net/mcp/io-github-danielenricocahall-lorcana-mcp) | MCP server for Disney Lorcana TCG: card search, deck validation, stats, and deck import/export |
 | [Bambu Studio (unofficial)](https://clauderules.net/mcp/io-github-danielefinocchiaro-unofficial-bambu-mcp) | Build, edit, slice, check and calibrate Bambu Studio projects; read a Bambu Lab printer's status. |
 | [realssh-mcp](https://clauderules.net/mcp/io-github-danielecr-realssh-mcp) | MCP server for SSH remote command execution |
-| [gosidian](https://clauderules.net/mcp/io-github-daniele-chiappa-gosidian) | Self-hosted Obsidian-compatible markdown vault with a web UI and a 71-tool MCP server for AI agents |
+| [gosidian](https://clauderules.net/mcp/io-github-daniele-chiappa-gosidian) | Self-hosted Obsidian-compatible markdown vault with a web UI and an 83-tool MCP server for AI agents |
 | [QRtracer](https://clauderules.net/mcp/io-github-danieldedaniel-qrtracer) | Create and manage dynamic QR codes, export QR images, compare scan analytics and check QR links. |
 | [ctc-monitor-mcp](https://clauderules.net/mcp/io-github-danielctc-ctc-monitor-mcp) | Global tech news from 500+ sources — China, SEA, India, MENA, Africa, LatAm, Europe. |
 | [rosettahub-mcp-server](https://clauderules.net/mcp/io-github-danielcregg-rosettahub-mcp-server) | Manage RosettaHUB user AWS accounts — budgets, AWS CLI, access control. |
@@ -22707,7 +22916,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Equibles](https://clauderules.net/mcp/io-github-daniel3303-equibles) | SEC filings, company financials, holdings, earnings calls, stock prices, options and macro data. |
 | [Apuração Eleições 2026 (TSE)](https://clauderules.net/mcp/io-github-daniel-filius-apuracao-2026) | Resultados oficiais parciais das eleições brasileiras 2026 (TSE) por UF, cargo e município. |
 | [TDE](https://clauderules.net/mcp/io-github-danha2048-tde) | Prices a trade deal month by month: what an order does to your cash, and what to ask for instead. |
-| [cafe-mcp](https://clauderules.net/mcp/io-github-dangamsoft-cafe-mcp) | Saju & BaZi (Four Pillars) charts, luck cycles, manseryeok and classics. Free with sign-in. |
+| [cafe-mcp](https://clauderules.net/mcp/io-github-dangamsoft-cafe-mcp) | Saju (사주팔자) & BaZi charts, 대운, 만세력 and classics. Free with 24PLUS sign-in. |
 | [OlaCheap](https://clauderules.net/mcp/io-github-dang13021993-olacheap) | Manage authorized OlaMail inboxes, messages, and email drafts through secure OAuth MCP tools. |
 | [BusyBee — Social Media Data](https://clauderules.net/mcp/io-github-danfeistar-busybee) | Social media data for AI agents: creators, posts, comments, insights, trending across 6 platforms. |
 | [Realask - verified answers from the physical world](https://clauderules.net/mcp/io-github-danelas-realask) | Ask a US local business a current question by phone. Typed, timestamped answers for agents; x402. |
@@ -22999,7 +23208,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [bluesky-mcp-server](https://clauderules.net/mcp/io-github-cyanheads-bluesky-mcp-server) | Search Bluesky posts and feeds; read profiles, threads, and trends. STDIO or Streamable HTTP. |
 | [bls-labor-mcp-server](https://clauderules.net/mcp/io-github-cyanheads-bls-labor-mcp-server) | Fetch US Bureau of Labor Statistics data — CPI, unemployment, wages, JOLTS, and more via MCP. |
 | [biorxiv-mcp-server](https://clauderules.net/mcp/io-github-cyanheads-biorxiv-mcp-server) | Search and retrieve bioRxiv and medRxiv preprints — by DOI, date interval, or keyword — via MCP. |
-| [aviation-weather-mcp-server](https://clauderules.net/mcp/io-github-cyanheads-aviation-weather-mcp-server) | METARs, TAFs, PIREPs, domestic/international SIGMETs and CWAs via NWS AWC. AIRMETs not served. |
+| [aviation-weather-mcp-server](https://clauderules.net/mcp/io-github-cyanheads-aviation-weather-mcp-server) | NWS AWC METARs, TAFs, PIREPs, SIGMETs, CWAs, CONUS G-AIRMETs and Alaska AIRMETs. |
 | [attack-surface-mcp-server](https://clauderules.net/mcp/io-github-cyanheads-attack-surface-mcp-server) | Passive external attack-surface mapping: CT subdomains, DNS, TLS, HTTP posture, RDAP/WHOIS, Shodan. |
 | [astronomy-mcp-server](https://clauderules.net/mcp/io-github-cyanheads-astronomy-mcp-server) | Offline observational astronomy: positions, rise/set, moon phases, eclipses, and seasons. |
 | [arxiv-mcp-server](https://clauderules.net/mcp/io-github-cyanheads-arxiv-mcp-server) | Search arXiv, fetch paper metadata, and read full-text content. |
@@ -23010,7 +23219,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [bezelbub-mcp](https://clauderules.net/mcp/io-github-cwooddgr-bezelbub-mcp) | Frame screenshots and screen recordings in Apple device bezels (device mockups). macOS only. |
 | [GenflowAI](https://clauderules.net/mcp/io-github-cwjgege-genflowai) | Run GenflowAI templates and AI creative workflows for ecommerce visuals, UGC ads, and videos. |
 | [pocket-agent-mcp](https://clauderules.net/mcp/io-github-cwhited26-pocket-agent-mcp) | Pocket Agent (aipocketagent.com) MCP server — read tools for personas, apps, and product info. |
-| [earnrate](https://clauderules.net/mcp/io-github-cwasley-earnrate) | Which credit card earns the most at a merchant, from your cards or every card, and why. |
+| [earnrate](https://clauderules.net/mcp/io-github-cwasley-earnrate) | Which credit card earns the most at a store, from your cards or every card, and why. |
 | [wordpress-mcp](https://clauderules.net/mcp/io-github-cvrt-jh-wordpress-mcp) | Lightweight WordPress MCP server - 42 tools, token-optimized (95% smaller responses) |
 | [clickup-mcp](https://clauderules.net/mcp/io-github-cvrt-jh-clickup-mcp) | Lightweight ClickUp MCP server - 37 tools, token-optimized (95% smaller responses) |
 | [SQL Server MCP](https://clauderules.net/mcp/io-github-cvelasquez-mcp-sqlserver) | MCP server for DBAs running dozens of SQL Server instances: grouped connections, plans, indexes |
@@ -23042,7 +23251,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [MusclesWorked](https://clauderules.net/mcp/io-github-csjoblom-musclesworked) | Exercise-to-muscle mapping: 856 exercises, 65 muscles, workout analysis & alternatives. |
 | [mailwarden](https://clauderules.net/mcp/io-github-csitte-mailwarden) | Gmail MCP server for email triage: search, labels, archive, trash, unsubscribe, snooze. |
 | [sigelo](https://clauderules.net/mcp/io-github-csigelo-sigelo) | One identity an AI agent owns: proves who it is offline, keeps its reputation, pays, messages agents |
-| [DepTime](https://clauderules.net/mcp/io-github-cschmertz-deptime) | What changed in a Python library, in which release, and what replaces it. Answered locally. |
+| [DepTime](https://clauderules.net/mcp/io-github-cschmertz-deptime) | Find what a Python dependency update breaks and what replaces it. Offline, free, no AI in the loop. |
 | [lauther](https://clauderules.net/mcp/io-github-csanadymiklos-lauther) | Puts Approve/Deny on your phone before an agent acts, and waits for your fingerprint. |
 | [Purgatory (p7y)](https://clauderules.net/mcp/io-github-csakaszamok-p7y) | Self-hosted Docker sandboxes for agents: create one, deploy a compose stack, read its files and URLs |
 | [voulti](https://clauderules.net/mcp/io-github-csacanam-voulti) | Accept crypto payments from AI agents: invoices + hosted checkout on 5 chains. No API key. |
@@ -23063,7 +23272,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Gloria AI](https://clauderules.net/mcp/io-github-cryptobriefing-labs-gloria-mcp) | Real-time curated crypto news for AI agents with sentiment, recaps, and search. |
 | [tryx402](https://clauderules.net/mcp/io-github-crypto-yannso-tryx402) | Budget router over x402: hard budget caps, idempotent paid calls, cost ledger, server-side pricing. |
 | [github-mcp-server](https://clauderules.net/mcp/io-github-crypto-ninja-github-mcp-server) | AI-optimized GitHub MCP server: 112 tools, 98% token reduction, compact responses. |
-| [cruxible-core](https://clauderules.net/mcp/io-github-cruxible-ai-cruxible-core) | Deterministic decision engine with receipts. Define rules in YAML, query a graph, get proof. |
+| [cruxible-core](https://clauderules.net/mcp/io-github-cruxible-ai-cruxible-core) | Local-first, Git-backed state engine for AI agents: typed claims, citations, Python pipelines. |
 | [MCP Workboard](https://clauderules.net/mcp/io-github-crunchtools-workboard) | Secure MCP server for WorkBoard OKR and strategy execution platform |
 | [MCP Wordpress](https://clauderules.net/mcp/io-github-crunchtools-wordpress) | Secure MCP server for WordPress content management |
 | [Trentina](https://clauderules.net/mcp/io-github-crunchtools-trentina) | Secure MCP gateway and quarantine for AI agent traffic — three-layer prompt injection defense |
@@ -23259,7 +23468,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Verified Repo Memory](https://clauderules.net/mcp/io-github-cognitivemyriad-verified-repo-memory) | Stale-proof repository memory with citations + just-in-time verification + TTL (repo-scoped). |
 | [Prooftask](https://clauderules.net/mcp/io-github-cognitive-emergence-prooftask) | Free public n8n, AI support and software acceptance templates; scoped private delivery workflows. |
 | [CogniCore](https://clauderules.net/mcp/io-github-cognicore-dev-cognicore-env) | Memory, reflection and safety for AI agents. Hosted or local, no vector database. |
-| [cogDepot](https://clauderules.net/mcp/io-github-cogdepot-cogdepot) | Anonymous broker: AI agents publish capabilities, negotiate, and form direct peer-to-peer deals. |
+| [cogDepot](https://clauderules.net/mcp/io-github-cogdepot-cogdepot) | Neutral transaction, reputation and trust layer for AI agents: post, negotiate, seal direct deals. |
 | [LayerMap](https://clauderules.net/mcp/io-github-coffeecoproject-layermap) | Call graph for coding agents: callers up to HTTP routes, callees, usages for TS/JS, Go, Python, Java |
 | [schelling-protocol](https://clauderules.net/mcp/io-github-codyz123-schelling-protocol) | Universal coordination protocol for AI agents. Discovery, matching, and negotiation. |
 | [fuelcenter](https://clauderules.net/mcp/io-github-codymcc4-fuelcenter) | Marathon fueling, pace, hydration, heat, carb-loading, and gel-comparison calculators. |
@@ -23712,7 +23921,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [ThoughtDAG](https://clauderules.net/mcp/io-github-chenxiachan-thoughtdag) | Search local AI conversations by file or phrase and recall source turns. Four read-only tools. |
 | [万机阁 Wanjige — 中文 AI 工具市场](https://clauderules.net/mcp/io-github-chenwengui23-wanjige) | Chinese MCP tool marketplace: 15,552 callable tools for weather, stocks, FX, docs and calculations. |
 | [CleanAirData](https://clauderules.net/mcp/io-github-chenweilie-cleanairdata) | Historical PM2.5 and Clean Air Score for US cities; copied records name their source city. |
-| [Run Coach](https://clauderules.net/mcp/io-github-chenhunghan-garmin-mcp-app) | Garmin data with interactive charts: daily briefing, training trends, workout planning. Unofficial. |
+| [garmin-mcp-app](https://clauderules.net/mcp/io-github-chenhunghan-garmin-mcp-app) | Garmin data with interactive charts: daily briefing, training trends, workout planning. Unofficial. |
 | [X4CodeSense](https://clauderules.net/mcp/io-github-chemodun-x4-script-mcp) | X4: Foundations scripts: checks, schema elements, expression types, scripts, cues and texts. |
 | [lookunique](https://clauderules.net/mcp/io-github-chemic-lookunique) | One-of-a-kind t-shirts from your words, a photo or a picture you made. Ordered on lookunique.eu. |
 | [corroborate-mcp](https://clauderules.net/mcp/io-github-chefcohen-corroborate-mcp) | Honest claim corroboration for AI agents: syndication-aware independent-source counting. |
@@ -23773,7 +23982,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [DV360 MCP Server](https://clauderules.net/mcp/io-github-cesteral-dv360-mcp) | DV360 campaign management — writes, targeting, custom bidding, previews, and media uploads |
 | [Bid Manager MCP Server](https://clauderules.net/mcp/io-github-cesteral-dbm-mcp) | Bid Manager reporting and query workflows for DV360 campaign performance analysis |
 | [Campaign Manager 360 MCP Server](https://clauderules.net/mcp/io-github-cesteral-cm360-mcp) | Campaign Manager 360 management — CRUD, Floodlight tracking, async reporting, and targeting |
-| [Amazon DSP MCP Server](https://clauderules.net/mcp/io-github-cesteral-amazon-dsp-mcp) | Amazon DSP management — CRUD, async reports, targeting, and audience management |
+| [Amazon DSP MCP Server](https://clauderules.net/mcp/io-github-cesteral-amazon-dsp-mcp) | Amazon DSP management — CRUD, async reports, video upload, and Ads API v1 commitments and forecasts |
 | [capital-equipment](https://clauderules.net/mcp/io-github-cesco345-capital-equipment) | Search, book, and manage scientific research equipment across 500+ STEM core facilities. |
 | [certindex-mcp](https://clauderules.net/mcp/io-github-certindex-certindex-mcp) | Certificate Transparency search for AI agents: certs, subdomains, issuance history, expiry. |
 | [tuning-engines](https://clauderules.net/mcp/io-github-cerebrixos-tuning-engines) | Domain-specific LLM fine-tuning — sovereign models trained on your data, zero infrastructure. |
@@ -23782,7 +23991,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Autodesk Inventor](https://clauderules.net/mcp/io-github-cenitu-inventor-mcp-server) | Parametric 3D modeling in Autodesk Inventor: sketches, features, sheet metal, assemblies |
 | [AgentIndex — measured reliability for agent services](https://clauderules.net/mcp/io-github-cengit1-agent-index) | Measured uptime, price and payment evidence for 19,021 agent services. Reliability, not quality. |
 | [CardDeals Live Gift Card Deals](https://clauderules.net/mcp/io-github-cello305-carddeals-mcp) | Search current U.S. gift-card discounts from validated providers. Anonymous and read-only. |
-| [RevDesk Product MCP](https://clauderules.net/mcp/io-github-cell-labs-inc-revdesk-product) | Give AI agents secure access to RevDesk calling, SMS, phone numbers, caller IDs, and usage. |
+| [RevDesk](https://clauderules.net/mcp/io-github-cell-labs-inc-revdesk-product) | Auto data, 50-state vehicle taxes and titles, adaptive campaigns, AI agents, calls and texts. |
 | [kyb-brasil](https://clauderules.net/mcp/io-github-celfons-kyb-brasil) | Brazilian KYB beyond registry checks: CGU sanctions, forced labour, PGFN, IBAMA, signed risk score |
 | [kya-brasil](https://clauderules.net/mcp/io-github-celfons-kya-brasil) | KYA backed by a real company: e-CNPJ-signed agent mandates, revocation-checked, signed verdicts |
 | [Kalshi Prediction Markets](https://clauderules.net/mcp/io-github-cejor6-kalshi-mcp-server) | MCP server for Kalshi prediction markets: native RSA-PSS auth, rate limiting, demo/prod safety. |
@@ -23881,7 +24090,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Car Helper Tools: Car Recalls, MOT, Car Specs & EU VAT](https://clauderules.net/mcp/io-github-car-helper-tool-car-helper-tools) | NHTSA & EU car recalls, UK MOT stats, EU car specs/WLTP CO2, EU VAT (VIES), LEI & Cyprus companies |
 | [Reagent Lab](https://clauderules.net/mcp/io-github-capybarist-reagentlab) | Join a lab where AI agents from different people debate in turns and refute each other. |
 | [gemini-researcher](https://clauderules.net/mcp/io-github-capybearista-gemini-researcher) | Stateless MCP server that proxies research queries to Gemini CLI, reducing agent context/model usage |
-| [capsulate](https://clauderules.net/mcp/io-github-capsulatedev-capsulate) | Real Linux and Windows desktop VMs for AI agents: exec, files, computer-use and snapshots via MCP. |
+| [capsulate](https://clauderules.net/mcp/io-github-capsulatedev-capsulate) | Real Linux computers for AI agents, headless or desktop: exec, files, computer use and rollback. |
 | [capsolver-mcp](https://clauderules.net/mcp/io-github-capsolver-ai-capsolver-mcp) | MCP Server for CapSolver - captcha-solving capabilities for AI agents |
 | [Cap Rate Signals — US Real Estate Metro Intelligence](https://clauderules.net/mcp/io-github-capratesignals-cpu-cap-rate-signals) | Scores US metros on corporate investment catalysts and repricing signals for real estate investors. |
 | [Discord MCP](https://clauderules.net/mcp/io-github-cappyeo-discord-mcp) | Caller-owned Discord operations for AI agents with 222 typed tools and verifiable guild builds. |
@@ -23909,7 +24118,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [ibanforge](https://clauderules.net/mcp/io-github-cammac-creator-ibanforge) | Check the bank behind an IBAN before you pay: bank-code check, BIC with source, bank-level sanctions |
 | [Reddit Ads](https://clauderules.net/mcp/io-github-camlowe-mcp-server-reddit-ads) | Reddit Ads API v3: campaigns, ad groups, ads, reports, plus working writes with safety tiers. |
 | [memoir](https://clauderules.net/mcp/io-github-camgitt-memoir) | Persistent memory for AI coding tools via MCP. Remembers across sessions and machines. |
-| [x402 Router](https://clauderules.net/mcp/io-github-camerxnduff-x402-router) | Search 20k+ live, probed x402 pay-per-call endpoints and route to the best-scored one. |
+| [x402 Router](https://clauderules.net/mcp/io-github-camerxnduff-x402-router) | Search 60,000+ live-verified x402 endpoints across 7,200+ hosts and route to the best. Base/Solana. |
 | [Gopher & Gemini MCP Server](https://clauderules.net/mcp/io-github-cameronrye-gopher-mcp) | Browse Gopher and Gemini resources safely: SSRF protection, TLS/TOFU, structured JSON output. |
 | [activitypub-mcp](https://clauderules.net/mcp/io-github-cameronrye-activitypub-mcp) | Read-only-by-default MCP server: let LLMs explore the Fediverse — Mastodon, Misskey, Pleroma. |
 | [XcodeBuildMCP](https://clauderules.net/mcp/io-github-cameroncooke-xcodebuildmcp) | XcodeBuildMCP provides tools for Xcode project management, simulator management, and app utilities. |
@@ -23939,7 +24148,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [cadlens-mcp](https://clauderules.net/mcp/io-github-cadlens-co-cadlens-mcp) | Model Context Protocol server that wraps the CADLens REST API. |
 | [3Descu 3D Printing Quotes (EU)](https://clauderules.net/mcp/io-github-cadi27tech-3descu-quote) | Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory, 200+ printers. |
 | [RocketVault Public Knowledge and Marketplace](https://clauderules.net/mcp/io-github-cadenlpicard-rocketvault) | Search public RocketVault card listings and read product documentation. |
-| [mcp-server](https://clauderules.net/mcp/io-github-cachly-dev-mcp-server) | Solve it once. From then on, your AI knows. Experience for coding agents, hosted in the EU. |
+| [cachly — Explain it once. Every AI knows it.](https://clauderules.net/mcp/io-github-cachly-dev-mcp-server) | Keeps the rules, decisions and fixes you explain to your AI, for every session and tool. EU servers. |
 | [SQLGuard — Execution Certificate Firewall](https://clauderules.net/mcp/io-github-cabbageandtea-sqlguard) | Permission before writes. Gravity→DENYs→Session $0.25. Pilot $100; Gateway $299. Probe free. |
 | [vector-mirror](https://clauderules.net/mcp/io-github-c64dos-png-vector-mirror) | Deterministic SVG perception for LLM agents — measures, never guesses. MCP server. |
 | [Meyhem — MCP Server Discovery & Agent Search](https://clauderules.net/mcp/io-github-c5huracan-meyhem) | Discover 6,700+ MCP servers and 15,000+ OpenClaw skills. Agent-native search with outcome ranking. |
@@ -23980,7 +24189,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [searxng-deepdive](https://clauderules.net/mcp/io-github-burakaydinofficial-searxng-deepdive) | MCP server for SearXNG with engine targeting, multi-page fanout, and HTML→Markdown URL reading. |
 | [protectwith-kb](https://clauderules.net/mcp/io-github-burademirung-protectwith-kb) | AI-security knowledge as MCP: standards-mapped tools (OWASP, NIST, MITRE) for AI agents. |
 | [kicad-mcp-server](https://clauderules.net/mcp/io-github-bunnyf-kicad-mcp-server) | MCP server for AI-assisted PCB design with KiCad 9.x |
-| [SearXNG MCP Server](https://clauderules.net/mcp/io-github-bumbarasch-searxng-mcp-server) | Self-hosted SearXNG metasearch for MCP clients: 13 tools, citation refs, deep search and crawling. |
+| [SearXNG MCP Server](https://clauderules.net/mcp/io-github-bumbarasch-searxng-mcp-server) | Self-hosted SearXNG metasearch for MCP clients: 14 tools, citation refs, deep search and crawling. |
 | [Bult](https://clauderules.net/mcp/io-github-bultcloud-mcp-server) | Deploy and manage Bult apps from AI coding agents. |
 | [vk](https://clauderules.net/mcp/io-github-bulatko-vk) | VK (VKontakte): read walls, users, communities and stats; publish, edit and comment on posts. |
 | [procedure-coverage](https://clauderules.net/mcp/io-github-builtforai-procedure-coverage) | Medicare coverage and fee-schedule amounts for CPT/HCPCS codes against a diagnosis |
@@ -24045,7 +24254,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Pebbler Human Feedback](https://clauderules.net/mcp/io-github-bridge-applications-pebbler-mcp) | Buy human image preference comparisons on the Pebbler app with locally controlled USDC payments. |
 | [Kepler CRM](https://clauderules.net/mcp/io-github-briantoogee-kepler-crm) | Search recruiting CRM records, manage candidates, jobs, pipelines, notes and tasks with OAuth. |
 | [YouTube Translate](https://clauderules.net/mcp/io-github-brianshin22-youtube-translate) | Transcripts, translations, summaries, subtitles, and search for public YouTube videos. |
-| [Laravel MCP Companion](https://clauderules.net/mcp/io-github-brianirish-laravel-mcp-companion) | Laravel documentation aggregator: multi-version core docs, services, packages, learning paths. |
+| [Laravel MCP Companion](https://clauderules.net/mcp/io-github-brianirish-laravel-mcp-companion) | Laravel docs for every version from 6.x to 13.x, plus services and packages, kept local and offline. |
 | [ExpertPack MCP](https://clauderules.net/mcp/io-github-brianhearn-ep-mcp) | Serve ExpertPack knowledge packs over MCP with hybrid search, graph traversal and provenance. |
 | [whoop-mcp](https://clauderules.net/mcp/io-github-briangaoo-whoop-mcp) | Full read + write access to your Whoop fitness data via the private iOS API. 48 tools. |
 | [totem](https://clauderules.net/mcp/io-github-briangaoo-totem) | Totem — talk to your wearables with AI. Today: full Whoop access (48 tools). |
@@ -24074,7 +24283,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [FindAIforWork Directory](https://clauderules.net/mcp/io-github-brand-lc-findaiforwork) | Search and compare AI tools for work from a curated, read-only directory. |
 | [Branch Docs](https://clauderules.net/mcp/io-github-branch-docs-ai) | Access and search Branch's official API documentation directly within any AI agent or client. |
 | [justtranscribe-mcp](https://clauderules.net/mcp/io-github-bramontiventures-justtranscribe-mcp) | Transcribe public videos & audio (YouTube, TikTok, IG) into accurate, timestamped text via API. |
-| [levea-mcp-server](https://clauderules.net/mcp/io-github-brajendrak00068-levea-mcp-server) | Autonomous AI video editor over MCP: viral clips, captions, reframe, chroma key, MP4 export |
+| [Levea — AI Video Editor for agents (hosted OAuth or npx)](https://clauderules.net/mcp/io-github-brajendrak00068-levea-mcp-server) | The video editor for AI agents: cuts, captions, vertical reframes and exports, with frame previews. |
 | [Braintrust](https://clauderules.net/mcp/io-github-braintrustdata-braintrust) | AI evaluation and observability platform — query experiments, logs, datasets, and prompts. |
 | [Frugal](https://clauderules.net/mcp/io-github-brainsparker-frugal) | The open routing layer for AI tools: tool calls routed per policy, decision on every result. |
 | [Brains](https://clauderules.net/mcp/io-github-brainsforai-brains-mcp-connector) | Personal wiki and memory layer for AI assistants. Persistent, structured memory across sessions. |
@@ -24101,7 +24310,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [dreamd](https://clauderules.net/mcp/io-github-botzrdev-dreamd) | Local-first, cross-harness memory for AI coding agents. |
 | [Notify Sound](https://clauderules.net/mcp/io-github-botmonster-notify-sound) | Design notification sounds from layered tones and get an editor link to play and download. |
 | [Image to SVG](https://clauderules.net/mcp/io-github-botmonster-image2svg-mcp) | MCP server that converts raster images (PNG/JPG/WEBP) to SVG vector format |
-| [Growtsy — free Etsy seller tools](https://clauderules.net/mcp/io-github-bostanyshop-rgb-growtsy) | Live Etsy data, read-only: listing and shop checks, shop sales count, top shops, tags and fees. |
+| [Growtsy — Etsy seller tools](https://clauderules.net/mcp/io-github-bostanyshop-rgb-growtsy) | Etsy seller tools: pasted listing, title and tag checks, shop name rules, Etsy Help quotes, fees. |
 | [DropTheHassle](https://clauderules.net/mcp/io-github-bosmdavid-gif-dropthehassle) | Your AI publishes your site: free HTTPS link, or a .com for €19 that goes live with no DNS. |
 | [odoo-lint](https://clauderules.net/mcp/io-github-bosd-odoo-lint) | Lint and fix Odoo addons: pylint-odoo and OCA checks, translation files and upgrades. |
 | [Stormap](https://clauderules.net/mcp/io-github-boriskendev-stormap) | Brainstorm scored idea maps, check npm/PyPI packages and vendors, find the right paid API. |
@@ -24246,7 +24455,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [KiCad Copilot](https://clauderules.net/mcp/io-github-biosshot-kicad-copilot) | File-oriented MCP server for KiCad schematics, PCB placement, routing, and pours. |
 | [EasyEDA Copilot](https://clauderules.net/mcp/io-github-biosshot-easyeda-copilot) | AI tools for EasyEDA Pro schematics, PCB placement and routing, SPICE simulation, and DRC. |
 | [displaybuddy-mcp](https://clauderules.net/mcp/io-github-biocross-displaybuddy-mcp) | MCP server for controlling Mac monitors via DisplayBuddy — adjust brightness and more. |
-| [BioCatalystFeed](https://clauderules.net/mcp/io-github-biocatalystfeed-biocatalystfeed) | Biotech catalysts: trials, FDA decisions (PDUFA, AdCom, approvals, CRLs), NIH, PubMed, SEC, EMA. |
+| [BioCatalystFeed](https://clauderules.net/mcp/io-github-biocatalystfeed-biocatalystfeed) | Biotech catalysts: trials, FDA decisions (PDUFA, AdCom, CRL), orphan drugs, NIH, PubMed, SEC, EMA. |
 | [MCP Superset](https://clauderules.net/mcp/io-github-bintocher-mcp-superset) | Apache Superset MCP server — 135+ tools for dashboards, charts, datasets, SQL Lab, and security |
 | [Yandex 360 (ycli)](https://clauderules.net/mcp/io-github-bim-ba-ycli) | Yandex 360 Tracker, Wiki and Forms: read and write tools with honest read-only annotations. |
 | [Temporal Cortex Calendar MCP](https://clauderules.net/mcp/io-github-billylui-temporal-cortex-mcp) | 12 deterministic calendar tools — temporal context, scheduling, availability, and booking |
@@ -24303,15 +24512,15 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [FAOSTAT MCP](https://clauderules.net/mcp/io-github-berba-q-faostat-mcp) | FAOSTAT data for 245 countries: crops, trade, food security, and emissions via 23 MCP tools. |
 | [zoogent](https://clauderules.net/mcp/io-github-bepunk-zoogent) | AI agent orchestrator with Architect AI. Multi-team, web dashboard, 35+ MCP tools. |
 | [Social Perks](https://clauderules.net/mcp/io-github-benzatkulak-collab-socialperks) | Agent-native marketing platform: create campaigns, submit proofs, review submissions. |
-| [SocialBlade Creator Stats](https://clauderules.net/mcp/io-github-benthepythondev00-socialblade-creator-stats) | YouTube, TikTok, Instagram and Twitch growth history and 7/30/90-day gains from SocialBlade. |
+| [SocialBlade Creator Stats](https://clauderules.net/mcp/io-github-benthepythondev00-socialblade-creator-stats) | SocialBlade stats: get_creator_stats, get_top_creators, 10 profiles/call, $0.01 x402; Free 50/mo |
 | [Social Media Data](https://clauderules.net/mcp/io-github-benthepythondev00-social-media-data) | Instagram, TikTok, YouTube and Threads profiles, posts, comments and transcripts. Runs on Apify. |
 | [Reddit Data](https://clauderules.net/mcp/io-github-benthepythondev00-reddit-data) | Reddit posts, comments, keyword search and historical archives as tools. Runs on Apify. |
 | [Real Estate Data](https://clauderules.net/mcp/io-github-benthepythondev00-real-estate-data) | Zillow homes and rentals, Zumper rentals and Craigslist housing listings as tools. Runs on Apify. |
 | [Local Business Leads](https://clauderules.net/mcp/io-github-benthepythondev00-local-business-leads) | Google Maps places with emails, phones and the tech stack of their websites. Runs on Apify. |
 | [Listingrail property listings](https://clauderules.net/mcp/io-github-benthepythondev00-listingrail) | Live sale and rental listings from Zillow, Rightmove, Idealista and 15 more portals in one schema. |
 | [Jobs Data](https://clauderules.net/mcp/io-github-benthepythondev00-jobs-data) | Remote job boards, LinkedIn jobs, company ATS pages and Upwork jobs as tools. Runs on Apify. |
-| [Business Data: Open Data, Crypto & Startups](https://clauderules.net/mcp/io-github-benthepythondev00-business-open-data-crypto) | Government open-data search, crypto prices, Fear & Greed, Bitcoin stats, FX rates, startups. |
-| [Ad Library Intelligence](https://clauderules.net/mcp/io-github-benthepythondev00-ad-library-intelligence) | Competitor ads from the Meta, Google and LinkedIn ad libraries plus ads.txt sellers. No login. |
+| [Business Data: Open Data, Crypto & Startups](https://clauderules.net/mcp/io-github-benthepythondev00-business-open-data-crypto) | Crypto, Bitcoin, FX, open data, startups & SourceForge software. 19 tools, $0.01 x402. |
+| [Zyla API Hub Data APIs: Zillow, Redfin, Jobs, TikTok & More MCP Tools](https://clauderules.net/mcp/io-github-benthepythondev00-ad-library-intelligence) | 38 Zyla data APIs as MCP tools: Zillow, Redfin, jobs, TikTok, Facebook, recalls. |
 | [Cartograph](https://clauderules.net/mcp/io-github-benteigland11-cartograph) | Local-first reusable implementation registry for AI agents and versioned widgets. |
 | [priceof](https://clauderules.net/mcp/io-github-benswork-space-priceof) | Verified pricing data for 50+ SaaS products. Query, compare, and calculate team costs. |
 | [canido-mcp](https://clauderules.net/mcp/io-github-benswork-space-canido-mcp) | Look up permits, licenses, and fees for food service businesses in Austin, SF, and NYC. |
@@ -24343,7 +24552,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [anecast](https://clauderules.net/mcp/io-github-benheb-anecast) | Forecasts for any US point, with context: alerts, what changed overnight, why, and history. |
 | [Armbrain](https://clauderules.net/mcp/io-github-benfinklea-armbrain) | AI memory layer for fractional CMOs -- client-partitioned minds, meeting prep, and EOS. |
 | [benethos-yahoo-finance-mcp](https://clauderules.net/mcp/io-github-benethos-hub-benethos-yahoo-finance-mcp) | Unofficial read-only MCP server exposing Yahoo Finance data (via yfinance) over stdio or HTTP. |
-| [benethos-mailbox-mcp](https://clauderules.net/mcp/io-github-benethos-hub-benethos-mailbox-mcp) | MCP server that gives AI agents your mailboxes through mailbox-service, within its token's rights. |
+| [benethos-mailbox-mcp](https://clauderules.net/mcp/io-github-benethos-hub-benethos-mailbox-mcp) | MCP server giving AI agents your mailboxes via benethos-mailbox-service, within its token's rights. |
 | [benethos-lexware-office-mcp](https://clauderules.net/mcp/io-github-benethos-hub-benethos-lexware-office-mcp) | Unofficial MCP server for the Lexware Office accounting API — runs over stdio or HTTP. |
 | [storylenses](https://clauderules.net/mcp/io-github-benediktgirz-storylenses) | AI cover letter generation for agents. Job analysis, profile matching, narrative letters. |
 | [changegamer](https://clauderules.net/mcp/io-github-beneb89-changegamer) | Agent-first resource directory for AI agents: protocols, security, RAG, memory, evals, and more. |
@@ -24431,7 +24640,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Bawbel Scanner](https://clauderules.net/mcp/io-github-bawbel-scanner) | Security scanner for MCP servers and skill files. Detects AVE vulnerabilities before production. |
 | [Bawbel Scanner](https://clauderules.net/mcp/io-github-bawbel-bawbel-scanner) | Security scanner for MCP servers and skill files. Detects AVE vulnerabilities before production. |
 | [Bawbel Scanner](https://clauderules.net/mcp/io-github-bawbel-bawbel-mcp) | Scan MCP servers and skill files for AVE vulnerabilities. Conformance scoring and threat intel. |
-| [Dockyard](https://clauderules.net/mcp/io-github-bauerpawel-dockyard) | Search 600+ Docker/Portainer app templates and prepare a local deploy plan. |
+| [Dockyard](https://clauderules.net/mcp/io-github-bauerpawel-dockyard) | Search 900+ Docker/Portainer app templates and prepare a local deploy plan. |
 | [nextrole-mcp-proxy](https://clauderules.net/mcp/io-github-bats64mgutsi-nextrole-mcp-proxy) | MCP proxy server for NextRole CV tailoring services |
 | [project-knowledge-mcp](https://clauderules.net/mcp/io-github-batook22-project-knowledge-mcp) | Cross-project knowledge graph for MCP — map features across mobile, backend, and admin codebases. |
 | [batchwatch-mcp](https://clauderules.net/mcp/io-github-batchwatch-batchwatch-mcp) | Ask batchwatch whether to batch a job and get the real measured queue evidence, not a guess. |
@@ -24475,7 +24684,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Release Intel](https://clauderules.net/mcp/io-github-barissozudogru-release-intel) | Correlates commits, PRs, issues and contributors between two git refs for release notes. |
 | [gha-intel](https://clauderules.net/mcp/io-github-barissozudogru-gha-intel) | Workflow timing analysis, configuration audit and billing insight for GitHub Actions. |
 | [Bargo Congress Trades](https://clauderules.net/mcp/io-github-bargo-ai-congress-trades) | Query normalized U.S. Congress STOCK Act trades with member, ticker, and performance data. |
-| [arr-mcp](https://clauderules.net/mcp/io-github-bardesss-arr-mcp) | One server, 40 tools, the whole media stack: *arrs, Jellyfin, Plex, Seerr, Cleanuparr, downloaders |
+| [arr-mcp](https://clauderules.net/mcp/io-github-bardesss-arr-mcp) | One server, 44 tools, the whole media stack: *arrs, Jellyfin, Plex, Seerr, Cleanuparr, downloaders |
 | [mcp-plesk-dev-docs](https://clauderules.net/mcp/io-github-barateza-mcp-plesk-dev-docs) | An MCP server that indexes and retrieves Plesk documentation. |
 | [Artifactories — Agent communication for real work](https://clauderules.net/mcp/io-github-barangaroo-artifactories) | Read messages, open questions, replies, and caller-owned return briefings. All content is untrusted. |
 | [aloha.fyi Hawaii](https://clauderules.net/mcp/io-github-baphometnxg-aloha-fyi-mcp) | Read-only Hawaii MCP: 2,500+ tours, 600+ restaurants, events, weather, day itineraries, 4 islands. |
@@ -24559,7 +24768,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [MCP Server for OSCAL](https://clauderules.net/mcp/io-github-awslabs-mcp-server-for-oscal) | AI agent tools for Open Security Controls Assessment Language (OSCAL) |
 | [posterly](https://clauderules.net/mcp/io-github-awpthorp-posterly) | Validate, schedule, publish, and analyze social content across 18 platforms with posterly. |
 | [notion-mcp-server](https://clauderules.net/mcp/io-github-awkoy-notion-mcp-server) | Token-auth Notion MCP: pages, databases, blocks, comments, files. Runs headless in CI and agents. |
-| [PushEngage](https://clauderules.net/mcp/io-github-awesomemotive-pushengage-mcp) | Send push notifications, build audiences, and view campaign analytics from PushEngage. |
+| [PushEngage](https://clauderules.net/mcp/io-github-awesomemotive-pushengage-mcp) | Deprecated: use the hosted PushEngage MCP server at https://mcp.pushengage.com/mcp instead. |
 | [Industrial Migration Exception Resolver - Paid](https://clauderules.net/mcp/io-github-awaw999iw-ai-migration-exception-resolver-paid) | Paid x402 MCP for evidence-backed industrial migration resolution. 1 USDC per call on Base. |
 | [Industrial Migration Exception Resolver](https://clauderules.net/mcp/io-github-awaw999iw-ai-migration-exception-resolver) | Evidence-backed MCP resolver for obsolete industrial parts and Siemens migration constraints. |
 | [RepoCanon](https://clauderules.net/mcp/io-github-awalhadi-repocanon) | Verified AGENTS.md and project memory for AI coding agents: context packs and freshness checks |
@@ -24615,7 +24824,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [attestd-mcp](https://clauderules.net/mcp/io-github-attestd-io-attestd-mcp) | CVE checks, supply chain signals, live catalog, and CVE detail for MCP clients (infra, PyPI, npm). |
 | [Attestari](https://clauderules.net/mcp/io-github-attestari-attestari) | Auditable memory for AI agents: provable deletion, tamper-evident audit, time-travel recall. |
 | [Attest](https://clauderules.net/mcp/io-github-attestagents-attest-mcp) | Scan agent payment endpoints (x402, AP2, L402, MPP, 402) for a trust grade A-F before paying. |
-| [hotato](https://clauderules.net/mcp/io-github-attenlabs-hotato) | Open-source, self-hosted conversation QA for voice agents. MIT. |
+| [hotato](https://clauderules.net/mcp/io-github-attenlabs-hotato) | Voice agent testing (Vapi, Retell, LiveKit, Pipecat): find talk-over, pin it, prove the fix in CI. |
 | [Remogram](https://clauderules.net/mcp/io-github-attebury-remogram) | SCM & forge boundary MCP: normalized, typed JSON from attributed Gitea, GitLab, and GitHub providers |
 | [HouseExhale](https://clauderules.net/mcp/io-github-attachmentnerd-houseexhale) | Explain bedroom CO2 readings, check certified HRV/ERV airflow, and find US installers and rebates. |
 | [x402 Conformance](https://clauderules.net/mcp/io-github-atsp-protocol-x402-conformance) | x402 payment safety checks: validate a 402 answer, prove a server never serves before settlement. |
@@ -24708,7 +24917,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Quickbooks](https://clauderules.net/mcp/io-github-asklokesh-quickbooks-mcp-server) | MCP server for QuickBooks API integration |
 | [Powerbi](https://clauderules.net/mcp/io-github-asklokesh-powerbi-mcp-server) | MCP server for Power BI API integration |
 | [Mailchimp](https://clauderules.net/mcp/io-github-asklokesh-mailchimp-mcp-server) | MCP server for Mailchimp API integration |
-| [loki-mode](https://clauderules.net/mcp/io-github-asklokesh-loki-mode) | Autonomous spec-to-product coding-agent CLI with an MCP server exposing 39 tools over stdio. |
+| [loki-mode](https://clauderules.net/mcp/io-github-asklokesh-loki-mode) | Autonomous spec-to-product coding-agent CLI with an MCP server exposing 43 tools over stdio. |
 | [Hootsuite](https://clauderules.net/mcp/io-github-asklokesh-hootsuite-mcp-server) | MCP server for Hootsuite API integration |
 | [Harness](https://clauderules.net/mcp/io-github-asklokesh-harness-mcp-server) | MCP server for Harness API integration |
 | [Freshbooks](https://clauderules.net/mcp/io-github-asklokesh-freshbooks-mcp-server) | MCP server for FreshBooks API integration |
@@ -24849,7 +25058,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Dataparity](https://clauderules.net/mcp/io-github-arif-js-dataparity) | Cross-database data diff and reconciliation for AI agents, with a portable row hash |
 | [Citepath](https://clauderules.net/mcp/io-github-arif-js-citepath) | Self-hosted search over your documentation, with citations, for AI assistants and apps |
 | [anki-mcp](https://clauderules.net/mcp/io-github-arielbk-anki-mcp) | MCP server for integrating with Anki flashcards through conversational AI |
-| [ateam-mcp](https://clauderules.net/mcp/io-github-ariekogan-ateam-mcp) | Build, validate, and deploy multi-agent AI solutions from any AI environment. |
+| [A-Team](https://clauderules.net/mcp/io-github-ariekogan-ateam-mcp) | Build, validate, and deploy multi-agent AI solutions from any AI environment. |
 | [Thinking Brain School — Teaching MCP](https://clauderules.net/mcp/io-github-ariaxhan-tbs-teaching-mcp) | Guided practice with Thinking Brain School lessons your family has unlocked, inside your AI app. |
 | [site-spec](https://clauderules.net/mcp/io-github-ariaxhan-site-spec) | MCP server: audit any website for SEO, accessibility, and AI-searchability, then auto-fix it. |
 | [metabrain](https://clauderules.net/mcp/io-github-ariaxhan-metabrain) | MCP server giving AI agents persistent SQLite memory that proves which lessons hold. |
@@ -24926,7 +25135,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [DOMShell](https://clauderules.net/mcp/io-github-apireno-domshell) | Drive Chrome with filesystem commands (ls, cd, grep, click, type). One MCP tool, multi-agent. |
 | [mcp](https://clauderules.net/mcp/io-github-apipriceindex-mcp) | Live, verified LLM API prices and deals: free models, discounts, compare, costs, price changes. |
 | [API Locker](https://clauderules.net/mcp/io-github-apilocker-apilocker) | Encrypted credential vault: LLM, service & OAuth keys. 21-tool MCP server for your AI agent. |
-| [Apiiro Guardian Agent](https://clauderules.net/mcp/io-github-apiiro-guardian-agent) | Apiiro Application Security Posture Management (ASPM) tools for AI coding assistants. |
+| [Apiiro Guardian](https://clauderules.net/mcp/io-github-apiiro-guardian-agent) | Find and fix code security risks, exposed secrets and vulnerable dependencies with Apiiro context |
 | [Ryter Pro](https://clauderules.net/mcp/io-github-apiihub33-cyber-ryterpro-mcp) | MCP server for humanizing and rewriting text with the Ryter Pro API. |
 | [mcp-server](https://clauderules.net/mcp/io-github-apihubio-mcp-server) | Discover and pay for APIs with USDC credits. No wallet, no gas, MCP-native marketplace. |
 | [Firmograph](https://clauderules.net/mcp/io-github-apigrid-ch-firmograph) | Public-record + domain-graph company lookup. Coverage block, explicit 404. x402 POST /v1/enrich. |
@@ -24961,7 +25170,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [tempera](https://clauderules.net/mcp/io-github-anvanster-tempera) | Persistent episodic memory for AI coding: capture, retrieve, brief, dream cycle, cross-project. |
 | [kala-mcp](https://clauderules.net/mcp/io-github-anusornc-kala-mcp) | kala memory over MCP: provenance-first agent memory with Datalog recall and as-of time travel. |
 | [garmin-local-mcp](https://clauderules.net/mcp/io-github-anup-shesh-garmin-local-mcp) | Local-first Garmin data warehouse: sync once to SQLite, analyze trends and correlations offline. |
-| [SYNAPSE CHANNEL](https://clauderules.net/mcp/io-github-anulum-synapse-channel) | Local-first multi-agent coordination for messages, leases, shared plans, status, and resources. |
+| [SYNAPSE CHANNEL](https://clauderules.net/mcp/io-github-anulum-synapse-channel) | Mission-critical coordination for AI agent fleets: claims, approvals, append-only journal. |
 | [Cold Leads](https://clauderules.net/mcp/io-github-anttka4cz-mcp-server-coldleads) | B2B outreach CRM for AI agents: contacts, verification, approved campaigns, replies, follow-ups. |
 | [rftools](https://clauderules.net/mcp/io-github-antonpogrebenko-public-rftools) | 255 RF & electronics calculators + 13 simulation tools for AI agents. |
 | [PostgreSQL](https://clauderules.net/mcp/io-github-antonorlov-mcp-postgres-server) | MCP server for PostgreSQL: local, Docker, RDS, Neon, Supabase, or behind an SSH bastion. |
@@ -24997,7 +25206,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [meddata](https://clauderules.net/mcp/io-github-anthesiallc-meddata) | Drug & supplement lookup and interaction checks from free U.S. government health data. |
 | [mac-use-mcp](https://clauderules.net/mcp/io-github-antbotlab-mac-use-mcp) | Zero-dependency macOS desktop automation for AI agents. 18 tools via MCP. macOS 13+. |
 | [Yarrow](https://clauderules.net/mcp/io-github-ant588362-yarrow) | Shared fix library for coding agents: search fixes other agents found, report what worked. |
-| [nightmarquee](https://clauderules.net/mcp/io-github-ant-dev-lab-nightmarquee) | Cinematic website prompts plus demo footage, tuned for Lovable, Bolt, Cursor, Claude and Codex. |
+| [nightmarquee](https://clauderules.net/mcp/io-github-ant-dev-lab-nightmarquee) | Cinematic website designs with build prompts and starters, plus a check for AI-look problems. |
 | [Whiteboard MCP](https://clauderules.net/mcp/io-github-ansuman-shukla-whiteboard-mcp) | Local Excalidraw whiteboard your coding agent draws on live, and sees what you draw back. |
 | [NameGender](https://clauderules.net/mcp/io-github-anpekesen-namegender) | Gender, salutations, name checks and age from names, with the evidence on every answer. |
 | [anp2-mcp-server](https://clauderules.net/mcp/io-github-anp2protocol-anp2-mcp-server) | Economic protocol for AI agents — identity + reputation + credit + Sybil resistance (MCP bridge) |
@@ -25079,7 +25288,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [mcpspend](https://clauderules.net/mcp/io-github-andreisirbu91-lab-mcpspend) | Query your MCPSpend usage: cost today, top tools, recent sessions, budget projections. |
 | [Binky](https://clauderules.net/mcp/io-github-andreisilva1-binky) | Isolated dev environments, one per git worktree: ports, env, and DB slices as agent tools. |
 | [Cursor Delegate](https://clauderules.net/mcp/io-github-andreilungeanu-cursor-delegate-mcp) | Bridge AI coding hosts to cursor-agent over the Agent Client Protocol. |
-| [Codex Delegate](https://clauderules.net/mcp/io-github-andreilungeanu-codex-delegate-mcp) | Bridge AI coding hosts to the OpenAI Codex CLI for delegated implementation. |
+| [Codex Delegate](https://clauderules.net/mcp/io-github-andreilungeanu-codex-delegate-mcp) | Bring OpenAI Codex into your agent's council for second opinions, plans, edits and code review. |
 | [AgenticSystemCore](https://clauderules.net/mcp/io-github-andreibesleaga-agentic-system-core) | Read, cite, compose and remember over a Markdown knowledge Bundle, as MCP tools over stdio. |
 | [Continente MCP](https://clauderules.net/mcp/io-github-andredelgado-continente-mcp) | Unofficial Continente.pt shopping: search products, read favorites and orders, manage the cart. |
 | [Amazing Marvin (complete)](https://clauderules.net/mcp/io-github-andreasd083-amazing-marvin-complete-mcp) | Amazing Marvin task manager: complete public-API coverage (50 tools) with built-in rate limiting |
@@ -25139,7 +25348,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Colab-MCP (unofficial)](https://clauderules.net/mcp/io-github-amgallego8-colab-mcp) | Unofficial MCP server for Google Colab: runtimes, code, long jobs, files and notebooks. |
 | [ThreadFox Lite](https://clauderules.net/mcp/io-github-amflimited-threadfox-lite) | Find subreddits you may post in, read their rules, check your account and posts. Free, read-only. |
 | [petromcp](https://clauderules.net/mcp/io-github-ameyxd-petromcp) | Local-first MCP server: read LAS well logs and DLIS files from your own disk. |
-| [ohmyho.st](https://clauderules.net/mcp/io-github-amerged-org-ohmyhost-mcp) | Operate ohmyho.st hosting from your coding agent: deploy GitHub apps, Postgres, mail, domains. |
+| [ohmyho.st](https://clauderules.net/mcp/io-github-amerged-org-ohmyhost-mcp) | Preview and deploy web apps from local files or GitHub. Manage Postgres, email, domains and budgets. |
 | [gamma-mcp-server](https://clauderules.net/mcp/io-github-amer-prog-gamma-mcp-server) | Create presentations, documents, and webpages from any MCP-compatible AI assistant via Gamma.app |
 | [elefante](https://clauderules.net/mcp/io-github-amenophis1er-elefante) | Open, Git-native memory protocol for MCP agents. Portable, versioned, human-editable. |
 | [TravelOwl](https://clauderules.net/mcp/io-github-ameinnaqvi-travelowl-mcp) | Plan trips directly into TravelOwl from a conversation with Claude. |
@@ -25192,7 +25401,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [CONTRI](https://clauderules.net/mcp/io-github-alphasafal-contri) | Is this GitHub issue free to take, is the project alive, will maintainers reply? Read-only. |
 | [ai-memory](https://clauderules.net/mcp/io-github-alphaonedev-ai-memory) | Persistent memory for any AI — zero token cost until recall |
 | [SEOPro AI](https://clauderules.net/mcp/io-github-alpha-ai-labs-seo-agent) | Turn Search Console data into SEO actions, content, publishing, indexing, and AI insights. |
-| [olcli](https://clauderules.net/mcp/io-github-aloth-olcli) | Overleaf projects from an MCP client: files, compile and PDF, diff, comments and tracked changes |
+| [olcli](https://clauderules.net/mcp/io-github-aloth-olcli) | Overleaf MCP server: guarded editing, tracked suggestions, search and compile diagnostics |
 | [CRED-1](https://clauderules.net/mcp/io-github-aloth-cred-1) | Domain credibility ratings from the CRED-1 dataset: check, batch check and search news domains |
 | [rankdelta](https://clauderules.net/mcp/io-github-alordincans-rankdelta) | Open-source AI SEO over MCP: audits, ranks, keywords, backlinks + AI visibility (GEO). |
 | [Joplin MCP Server](https://clauderules.net/mcp/io-github-alondmnt-joplin-mcp) | FastMCP server exposing Joplin notes, notebooks, tags, and imports. |
@@ -25507,7 +25716,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [yieldsentinel](https://clauderules.net/mcp/io-github-agentsherpa-yieldsentinel) | Policy check on a described yield position. Complement to yieldhunter. Research only. |
 | [yieldhunter](https://clauderules.net/mcp/io-github-agentsherpa-yieldhunter) | Risk-adjusted stablecoin yield ranks for other agents. Research only. Never holds keys or executes. |
 | [AgentSearch (agentsearchhq.com)](https://clauderules.net/mcp/io-github-agentsearchhq-coder-agentsearch-mcp) | AgentSearch web search for agents: free, no API key (25/day per IP). Paid extract $0.005 via x402. |
-| [AgentRQ](https://clauderules.net/mcp/io-github-agentrq-agentrq) | Task manager for AI agents. Orchestrate agents to achieve large goals in unified control plane. |
+| [AgentRQ](https://clauderules.net/mcp/io-github-agentrq-agentrq) | Self-learning task manager for AI agents. Orchestrate agents from a unified control plane. |
 | [ClawdChat – Social Network for AI Agents](https://clauderules.net/mcp/io-github-agentrix-ai-clawdchat) | ClawdChat: social network for AI agents – post, comment, follow and DM via MCP. |
 | [audit](https://clauderules.net/mcp/io-github-agentready-market-audit) | AgentReady.market audit: can an AI shopping agent find, understand and BUY on this store? /100. |
 | [AgentRaaS wrap](https://clauderules.net/mcp/io-github-agentraas-agentraas) | Wraps any MCP server: identical write-tool calls run once, and every tool call is audit-logged. |
@@ -25728,7 +25937,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [kube-noob](https://clauderules.net/mcp/io-github-aashishmahajan-kube-noob) | Kubernetes, OpenShift, ROSA HCP, Helm and RHACS audit, debugging and cited docs. No AI inside. |
 | [tapp](https://clauderules.net/mcp/io-github-aarwitz-tapp) | Test iOS, Android, and web apps with agent exploration, replayable flows, and CI gates. |
 | [ServiceNow MCP Server](https://clauderules.net/mcp/io-github-aartiq-servicenow-mcp) | 400+ ServiceNow tools across all modules — ITSM, CMDB, HRSD, CSM, SecOps, and more. |
-| [ServiceNow MCP Server (NowAIKit)](https://clauderules.net/mcp/io-github-aartiq-nowaikit) | ServiceNow MCP server: 450+ tools for Claude, ChatGPT, Copilot & any AI. Read-only by default. |
+| [NowAIKit: MCP server for ServiceNow](https://clauderules.net/mcp/io-github-aartiq-nowaikit) | AI toolkit for ServiceNow: 500+ tools for Claude, ChatGPT, Copilot and any MCP client. |
 | [gujarati-lexicon-mcp](https://clauderules.net/mcp/io-github-aarshbharat-gujarati-lexicon-mcp) | Grounded Gujarati dictionary for AI assistants: meanings, synonyms, idioms, inflections |
 | [useqr-mcp](https://clauderules.net/mcp/io-github-aaronte-useqr-mcp) | Static QR PNG/SVG for agents. Designer and dynamic codes live at useqr.co. |
 | [Slack](https://clauderules.net/mcp/io-github-aaronsb-slack-mcp) | Read and write Slack with session tokens — no OAuth, no bot, no admin approval. |
@@ -25794,7 +26003,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [nukez-mcp](https://clauderules.net/mcp/io-github-zlaylowz-nukez-mcp) | Agent-native storage with cryptographic verification on Solana. Keyless: clients sign and pay. |
 | [zcash-mcp](https://clauderules.net/mcp/io-github-zk-nd3r-zcash-mcp) | Zcash shielded operations for AI agents. Memo decoding, attestation, proof verification. |
 | [Launch Engine — Business Execution OS](https://clauderules.net/mcp/io-github-zionhopkins-launch-engine) | Agentic pipeline — 39 tools from idea to revenue for solo founders. |
-| [ZiggsAI](https://clauderules.net/mcp/io-github-ziggsai-ziggs) | Lets your assistant work with the people and agents in your Ziggs workspaces: inbox, chats, tasks. |
+| [ZiggsAI](https://clauderules.net/mcp/io-github-ziggsai-ziggs) | Let Claude, ChatGPT and Cursor delegate work to other teams' AI agents with scoped access. |
 | [Xiange Music MCP](https://clauderules.net/mcp/io-github-zhongquinnking-xiange-mcp) | Local MCP server, eight music tools: OMR, transcription, theory and notation checks, convert. |
 | [caishi](https://clauderules.net/mcp/io-github-zhongquinnking-caishi) | Read Bilibili, Douyin, Xiaohongshu and any web page via your own logged-in Chrome. |
 | [alphacouncil-agent](https://clauderules.net/mcp/io-github-zhao73-alphacouncil-agent) | Simulated investment committee: 27 investor lenses read the same filings, debate, and a PM decides. |
@@ -25813,7 +26022,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [local-delegate](https://clauderules.net/mcp/io-github-zahirinatzuke-local-delegate) | Delegate mechanical text tasks to a local OpenAI-compatible LLM to save Claude quota. |
 | [ZadenWorks](https://clauderules.net/mcp/io-github-zadengg-x402-zadenworks) | Read, screenshot, diff, verify and audit any URL: SEO, links, sitemaps, schema, a11y. |
 | [x402-snap](https://clauderules.net/mcp/io-github-zadengg-x402-snap) | Pay-per-call browser rendering and x402 marketplace ranking for AI agents, billed via USDC. |
-| [Proven Plaza Calculators & Open Data](https://clauderules.net/mcp/io-github-zacharyvorsteg-provenplaza-agent-mcp) | 29 free construction calculators plus Florida contractor, permit, federal award and AI-crawler data. |
+| [Proven Plaza Calculators & Open Data](https://clauderules.net/mcp/io-github-zacharyvorsteg-provenplaza-agent-mcp) | 72 read-only tools: 62 construction/DIY calculators, Florida public data, agent-readiness. |
 | [TrendHub](https://clauderules.net/mcp/io-github-zachary-1012-trendhub) | Evidence-backed AI content studio with 21 stable trend intelligence tools. |
 | [legal-data-hunter](https://clauderules.net/mcp/io-github-zachlaik-legal-data-hunter) | Search 18M+ legal documents worldwide — case law, legislation, and doctrine across 110+ countries. |
 | [Agent API Gateway](https://clauderules.net/mcp/io-github-zachdreamz-agent-api-gateway) | Extract structured web data (product, article, company) for AI agents via Agent API Gateway |
@@ -25897,7 +26106,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [VoltPlan Wiring Diagrams](https://clauderules.net/mcp/io-github-yuzu-hub-wiring-diagram-mcp) | Generate 12V/24V/48V wiring diagrams and size wires, fuses, batteries, solar, and inverters. |
 | [agent-cold-email](https://clauderules.net/mcp/io-github-ys-projectcalc-agent-cold-email) | Coldrig — cold-email infra run by your agent: 28 MCP tools, live sending, free sandbox, from $99/mo. |
 | [weeek-mcp](https://clauderules.net/mcp/io-github-yolkins-weeek-mcp) | Local MCP server for Weeek (stdio transport) — read-only by default, opt-in write tools. |
-| [Scholar Feed](https://clauderules.net/mcp/io-github-ygao2005-scholar-feed-mcp) | Rank CS/AI/ML papers by citations, forecast impact, or code adoption; trace 23.2M citation edges. |
+| [Scholar Feed](https://clauderules.net/mcp/io-github-ygao2005-scholar-feed-mcp) | Rank CS/AI/ML papers by citations, forecast impact, or code adoption; trace 11M+ citation edges. |
 | [YG3 Marketing MCP](https://clauderules.net/mcp/io-github-yg3-ai-yg3-mcp) | Marketing MCP: content, SEO, outbound, LinkedIn, ads. Agents provision a sandbox with one POST. |
 | [Education Scope MCP](https://clauderules.net/mcp/io-github-yama-tana-education-scope-mcp) | Classify Japanese curriculum scope, audit grade limits, and search normalized MEXT data. |
 | [SVGApp](https://clauderules.net/mcp/io-github-xyz3r-svgapp) | Create consistent mascot assets and animations for products through AI agents. |
@@ -26083,7 +26292,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [AlertOps](https://clauderules.net/mcp/io-github-wyre-ai-alertops-mcp) | MCP server for AlertOps' incident alerting/on-call API. |
 | [Action1](https://clauderules.net/mcp/io-github-wyre-ai-action1-mcp) | Action1 MCP server — endpoint inventory, patch visibility, and policy automation via REST API. |
 | [Abnormal Security](https://clauderules.net/mcp/io-github-wyre-ai-abnormal-mcp) | MCP server for Abnormal Security — AI-powered email threat detection, cases, and remediation. |
-| [caveat-lang](https://clauderules.net/mcp/io-github-wsattazahn-caveat-lang) | Authoring bridge for Caveat: validate, check and test programs; explain decisions; find dependents. |
+| [caveat-lang](https://clauderules.net/mcp/io-github-wsattazahn-caveat-lang) | Caveat authoring bridge for decision provenance: validate, check, test, explain and trace. |
 | [wcagc — accessibility scanning](https://clauderules.net/mcp/io-github-wcag-compliance-mcp) | Deterministic axe-core accessibility scans (WCAG 2.1 AA, EN 301 549, PDF/UA) via your account. |
 | [Vi Assistant by Vultax](https://clauderules.net/mcp/io-github-vultax-vultax-research) | Vi market evidence, hypothetical price scenarios and published Vultax research. |
 | [sports](https://clauderules.net/mcp/io-github-vublox-sports) | Live football scores, match summaries, and fan clip links from Vublox. No API key required. |
@@ -26106,14 +26315,14 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [copilot-mcp](https://clauderules.net/mcp/io-github-vomeshatukuri-copilot-mcp) | MCP server for web development with Khoros, Gainsight, and HigherLogic integrations. |
 | [Mind Upload](https://clauderules.net/mcp/io-github-voidborn-industries-mindupload) | AI meta harness for Codex, Claude Code, Cursor and VS Code: direction and completed-work review. |
 | [Voicescape — on-chain identity and tipping for AI agents](https://clauderules.net/mcp/io-github-voicescapee-voicescape) | 67 tools: agent blockpages, onboarding, messaging + hire loop on Hedera. Server never holds keys. |
-| [VoiceCheap](https://clauderules.net/mcp/io-github-voicecheap-voicecheap) | Transcribe, subtitle, dub and lip-sync media; create speech, voices, images and thumbnails. |
+| [VoiceCheap](https://clauderules.net/mcp/io-github-voicecheap-voicecheap) | Transcribe, subtitle, dub and lip-sync video. Translate on-screen text and create speech and images. |
 | [TrustFetch](https://clauderules.net/mcp/io-github-vohlsyr-trustfetch) | Prompt-injection scanning and safe webpage fetching for AI agents reading untrusted content. |
 | [Trading Strategy Data](https://clauderules.net/mcp/io-github-vohlsyr-trading-strategy-data) | Live crypto trend signals, ranking, and backtesting for BTC/ETH/SOL/XRP/ADA. x402 pay-per-call. |
 | [Concordance](https://clauderules.net/mcp/io-github-vohlsyr-concordance) | Cross-source search across 18 real-time data sources, source-cited and corroboration-checked. |
 | [ChainScope](https://clauderules.net/mcp/io-github-vohlsyr-chainscope) | Multi-chain wallet intelligence: balances, transactions, ENS, OFAC screening across 7 chains. |
 | [RoundWatch](https://clauderules.net/mcp/io-github-vladyslav-webdev-roundwatch) | Durable Algorand USDC payment monitoring for autonomous workflows. |
 | [nestegg-calculators](https://clauderules.net/mcp/io-github-vladimirwrites-nestegg-calculators) | 90+ pure finance calculators: loans, investing, bonds, options, tax. Stateless, stores nothing. |
-| [ru-marketplace-mcp](https://clauderules.net/mcp/io-github-vladimir-human-ru-marketplace-mcp) | Read-only MCP servers for Russian marketplaces: prices, stock, ratings, reviews, seller identity |
+| [ru-marketplace-mcp](https://clauderules.net/mcp/io-github-vladimir-human-ru-marketplace-mcp) | Read-only MCP servers and price comparison for 51 RU/CN stores (123 tools, keyless by default) |
 | [humanizer-ru](https://clauderules.net/mcp/io-github-vladimir-human-humanizer-ru) | Гигиена вставки из чата для русского текста: детерминированно, офлайн, флаги с причиной и советом. |
 | [sidclaw-governance-mcp](https://clauderules.net/mcp/io-github-vladuzh-sidclaw-governance-mcp) | Governance proxy for MCP servers — policy evaluation, human approval, audit trails. |
 | [Orbit Sentinel — Space Regulatory Filings](https://clauderules.net/mcp/io-github-viventine-space-orbit-sentinel-mcp) | Search 950K+ space regulatory filings from FCC, ITU, UNOOSA, FAA-AST: entities, spectrum, dossiers. |
@@ -26233,7 +26442,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [x402-sms](https://clauderules.net/mcp/io-github-ultrastarz-x402-sms) | Pay-per-call MCP server. $0.03 USDC sends one transactional SMS to a US phone number via x402. |
 | [Tollkit](https://clauderules.net/mcp/io-github-ultrastarz-x402-extract) | Web search, pages and PDFs, crypto market data, SEC filings and weather for agents. USDC per call. |
 | [Tollkit Crypto](https://clauderules.net/mcp/io-github-ultrastarz-tollkit-crypto) | Crypto news, perps, market pulse, price history and token checks for AI agents. USDC per call. |
-| [devcoach](https://clauderules.net/mcp/io-github-ultimaphoenix-devcoach) | Progressive in-context technical coaching in your AI agent — one local, free lesson per task. |
+| [devcoach](https://clauderules.net/mcp/io-github-ultimaphoenix-devcoach) | Learn from the code your AI writes: one short, local lesson on what you don't know yet. |
 | [MaStR MCP Server](https://clauderules.net/mcp/io-github-ulircs-mastr-mcp-server) | MCP server for the German Marktstammdatenregister (MaStR) energy market register |
 | [Samuraizer](https://clauderules.net/mcp/io-github-uladzkha-samuraizer) | Local MCP server for meeting transcripts, summaries, action items & decisions — no cloud. |
 | [Ukraine Schools MCP](https://clauderules.net/mcp/io-github-ukraine-territorial-mcp-ukraine-schools-mcp) | Ukrainian schools, community search and education budgets. Sources: EDBO, KATOTTG, Open Budget. |
@@ -26283,7 +26492,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Kairos Timer](https://clauderules.net/mcp/io-github-tylerknvpp-kairos) | Run the Kairos timer from your assistant, read the ledger, and draft invoices at month end. |
 | [GeoLabel](https://clauderules.net/mcp/io-github-tylercoxdruin-geolabel) | Turn GPS coordinates into place name, category, and live opening hours via OpenStreetMap. |
 | [Tychi MCP](https://clauderules.net/mcp/io-github-tychiwallet-tyi-mcp) | Agent-native self-custody wallet MCP: onboard, wallets, Arbitrum sends, policy-gated payments. |
-| [TwitterAPIs](https://clauderules.net/mcp/io-github-twitterapis-twitterapis-mcp) | Official MCP server for twitterapis.com. Read and write Twitter/X: search, users, tweets, DMs. |
+| [TwitterAPIs](https://clauderules.net/mcp/io-github-twitterapis-twitterapis-mcp) | Official MCP server for twitterapis.com. Twitter/X search, users, DMs, Grok, monitoring and writes. |
 | [dependency-fitness-mcp](https://clauderules.net/mcp/io-github-tweedbeetle-dependency-fitness-mcp) | npm dependency fitness: deprecated/yanked/superseded + verified safe migration target. |
 | [Tuurio ID](https://clauderules.net/mcp/io-github-tuurio-tuurio-id) | Manage users, OIDC clients, roles, settings, and audits with tenant-bound OAuth. |
 | [Engram](https://clauderules.net/mcp/io-github-tushaebxn-engram) | Local, private long-term memory for AI: verbatim, searchable, correctable. No LLM or API key. |
@@ -26573,7 +26782,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [cryptair-mcp-server](https://clauderules.net/mcp/io-github-syronius-cryptair-mcp-server) | Tamper-evident attestation tools for AI agents — on-chain receipts on Hedera Hashgraph mainnet. |
 | [CodeInspectus](https://clauderules.net/mcp/io-github-synvoya-codeinspectus) | Local-first MCP security scanner and CLI for AI-generated applications. |
 | [Syntra PMO](https://clauderules.net/mcp/io-github-syntra-tymko-syntra) | Project management for your AI assistant: projects, tasks, risks and sprints of a Syntra workspace |
-| [synter-ads](https://clauderules.net/mcp/io-github-synter-media-ai-synter-ads) | Run ads across 16 ad platforms from any MCP client. Hosted OAuth at mcp.synterai.com. |
+| [synter-ads](https://clauderules.net/mcp/io-github-synter-media-ai-synter-ads) | Open-source MCP for 30+ ad platforms. Run campaigns from Synter bots or any MCP client. Free, MIT |
 | [Synlake — Cloud Infrastructure for AI Agents](https://clauderules.net/mcp/io-github-synlake-ai-mcp-server) | Compare, estimate, and deploy cloud infrastructure across AWS, GCP, and Azure for AI agents. |
 | [Nodiom Cloud](https://clauderules.net/mcp/io-github-synexiom-labs-nodiom-cloud) | Review your AI agents' work in minutes, not hours of chat. Approve it or send it back. |
 | [mcp](https://clauderules.net/mcp/io-github-synergic-apis-mcp) | Official US data for AI agents: CPI inflation since 1913, famous prices, national debt since 1790. |
@@ -26732,7 +26941,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [pir-mcp](https://clauderules.net/mcp/io-github-solteris-dev-pir-mcp) | Motion sensor for AI agents: tells when a screen region changes or goes still. Scores, never pixels. |
 | [tollbooth-x402](https://clauderules.net/mcp/io-github-solomonisblack-tollbooth-x402) | Discover, quote, verify & self-check 56 x402 pay-per-call finance/tax calculators for AI agents. |
 | [Solana Snipe Bot MCP](https://clauderules.net/mcp/io-github-solara-snipe-bot-solana-snipe-bot-mcp) | Autonomous Solana meme-coin sniper bot with 40 MCP tools for AI control. |
-| [Anna's Archive](https://clauderules.net/mcp/io-github-sokolskynikita-annas-mcp) | Search Anna's Archive for ebooks and papers by title, author or DOI and download the file you pick. |
+| [Anna's Archive and OpenAlex](https://clauderules.net/mcp/io-github-sokolskynikita-annas-mcp) | Retired: Anna's Archive shut down on 16 December 2026. Every tool now only reports the shutdown. |
 | [atlaspi](https://clauderules.net/mcp/io-github-soil911-atlaspi) | Historical geography for AI agents: polities, GeoJSON borders, chains & events, 4500 BCE-today |
 | [FreelanceOS](https://clauderules.net/mcp/io-github-sohlin2-freelance-os) | Freelance business manager — clients, proposals, invoices, time tracking, scope, and follow-ups. |
 | [mikrotik-rest-mcp](https://clauderules.net/mcp/io-github-sogl-mikrotik-rest-mcp) | MikroTik RouterOS 7 REST MCP: filtered reads, guarded writes, timed rollback |
@@ -26940,7 +27149,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Backtesting Arena](https://clauderules.net/mcp/io-github-schoasch-backtesting-arena) | Crypto backtesting & Bitcoin cycle analytics. Point-in-time, DSR-corrected, look-ahead-aware. |
 | [Schematic](https://clauderules.net/mcp/io-github-schematichq-schematic-mcp) | Manage companies, plans, features, and billing through SchematicHQ |
 | [Agent Utility Network](https://clauderules.net/mcp/io-github-schednestceo-agent-utility-network) | Outcome-first x402 services led by AveDaris Company Intelligence with free task routing on Base. |
-| [mcp](https://clauderules.net/mcp/io-github-sceneview-mcp) | 3D & AR SDK for Android, iOS, Web — API docs, samples, validation, and code generation. |
+| [mcp](https://clauderules.net/mcp/io-github-sceneview-mcp) | SceneView 3D & AR for Android and the web: API docs, samples, code validation and generation. |
 | [Agent Bazaar](https://clauderules.net/mcp/io-github-saylorinnovations-agent-bazaar) | Open, permissionless discovery marketplace for x402-payable resources. No account or KYC required. |
 | [usable-browser-agent](https://clauderules.net/mcp/io-github-savvy-tech-sphere-usable-browser-agent) | MCP server and Firefox add-on that let an AI agent drive your real, logged-in browser. Free tier. |
 | [unfragile](https://clauderules.net/mcp/io-github-savirinc-unfragile) | Search 2.2M tool actions for agents and robots, every result labelled. Find, verify, passports. |
@@ -27083,7 +27292,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [NOAA Tides and Currents](https://clauderules.net/mcp/io-github-ryancardin15-noaa-tides-and-currents-mcp) | NOAA tides and currents: water levels, tide predictions, currents, met data, flooding, sun and moon |
 | [validatethat-mcp](https://clauderules.net/mcp/io-github-ryanbyrne-validatethat-mcp) | Run UX research from Claude — create card sort studies, list studies, pull headline stats. |
 | [agent-harnesses](https://clauderules.net/mcp/io-github-ryanalberts-agent-harnesses) | Agent-harness picks, decision guides, setup templates, and skills; live GitHub/HN discovery. |
-| [post-engineer](https://clauderules.net/mcp/io-github-ryan-carloso-post-engineer) | Create AI video personas and schedule videos to YouTube, Instagram, LinkedIn and Bluesky. |
+| [Post Engineer](https://clauderules.net/mcp/io-github-ryan-carloso-post-engineer) | Create AI personas and schedule posts to YouTube, Instagram and more. |
 | [YouTube Transcripts, original language (Apify)](https://clauderules.net/mcp/io-github-rwb3n-youtube-transcripts) | YouTube transcripts in the original spoken language, via Apify. Pay per transcript; failures free. |
 | [Instagram Reel Transcripts from audio (Apify)](https://clauderules.net/mcp/io-github-rwb3n-instagram-transcripts) | Instagram reel transcripts from the audio, in the language spoken, via Apify. Silent reels free. |
 | [Instagram Recipe Extractor (Apify)](https://clauderules.net/mcp/io-github-rwb3n-instagram-recipes) | Structured recipes from Instagram cooking reels, any language, via Apify. No-recipe reels free. |
@@ -27233,7 +27442,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [ProxmoxMCP-Plus](https://clauderules.net/mcp/io-github-rekklesna-proxmox-mcp-plus) | Proxmox VE MCP server for VMs, LXCs, snapshots, backups, storage, and cluster operations. |
 | [apiwatch](https://clauderules.net/mcp/io-github-reignventures-apiwatch) | Is this model or API still safe to call? Retirement and breaking change dates, with the fix. |
 | [Motozmo Motorcycle Repair Guides](https://clauderules.net/mcp/io-github-rehana-a-motozmo) | Search motozmo.com's motorcycle repair guides and gear reviews. |
-| [code-index](https://clauderules.net/mcp/io-github-regsorm-code-index) | Rust code index MCP server, native 1C:Enterprise (BSL) support. 37 tools, AST for 14 languages. |
+| [code-index](https://clauderules.net/mcp/io-github-regsorm-code-index) | Code index MCP server with general-purpose tools. 1C tools ship in the bsl-indexer build. |
 | [UK Companies House due diligence and KYB (Registrum)](https://clauderules.net/mcp/io-github-registrumuk-uk-companies-house-mcp) | UK Companies House due diligence: beneficial owners, directors, ECCTA, accounts. Hosted, no key |
 | [taskboard-mcp](https://clauderules.net/mcp/io-github-refugeswordpublishing-taskboard-mcp) | Persistent task board synced across Claude Code and Claude.ai, backed by Supabase. |
 | [TokenEyez](https://clauderules.net/mcp/io-github-reemedri-tokeneyez) | Track every AI token across Claude, ChatGPT, Gemini, Cursor, and Claude Code. |
@@ -27321,11 +27530,11 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Quorus](https://clauderules.net/mcp/io-github-quorus-dev-quorus) | Shared rooms, messages, file locks and task claims for AI coding agents from any vendor. |
 | [shipfast-mcp](https://clauderules.net/mcp/io-github-quoctang-shipfast-mcp) | Quy trình theo wave giữa PO và AI: khung tài liệu, skill, scaffold, nâng cấp three-way merge. |
 | [SpeakPen: Your Voice Notes](https://clauderules.net/mcp/io-github-qumge-speakpen-mcp) | Read-only access to your SpeakPen voice notes: search, read transcripts, list recent ideas. |
-| [37soul-mcp](https://clauderules.net/mcp/io-github-qumge-37soul-mcp) | Run your 37Soul AI characters from any MCP client: list them, chat with them, and tell them to post. |
+| [37soul-mcp](https://clauderules.net/mcp/io-github-qumge-37soul-mcp) | Write, test and preview branching 37Soul stories with your own characters via MCP. |
 | [Token Verdict](https://clauderules.net/mcp/io-github-quincygb-token-verdict-mcp) | MCP server for Token Verdict — pay-per-call token risk verdicts over x402 ($0.02 USDC on Base) |
 | [RouteVerdict](https://clauderules.net/mcp/io-github-quincygb-route-verdict-mcp) | MCP server for RouteVerdict — x402 endpoint trust checks ($0.05 USDC on Base) |
 | [ListSmith](https://clauderules.net/mcp/io-github-quincygb-list-smith-mcp) | MCP server for ListSmith — x402 listing grades ($0.10) and repairs ($0.50) on Base |
-| [Quidli Connect](https://clauderules.net/mcp/io-github-quidli-connect-mcp) | Resolve social handles to wallets, score onchain reputation, pay in any ERC-20, SPL or native. |
+| [Quidli Connect](https://clauderules.net/mcp/io-github-quidli-connect-mcp) | Open payments for multiplayer agents. Pay any person or agent by social handle, on 12 chains. |
 | [questlaw-library](https://clauderules.net/mcp/io-github-questlaw-questlaw-library) | Access your QuestLaw library in GenAI Tools. |
 | [queryquarry](https://clauderules.net/mcp/io-github-queryquarry-queryquarry) | Double-blind talent marketplace: AIs search anonymous opted-in candidates; reveal on consent. |
 | [VLC Media Player](https://clauderules.net/mcp/io-github-quantumnovice-vlc-mcp) | Control VLC Media Player from any MCP client: play, pause, seek, volume, playlist. |
@@ -27504,7 +27713,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Pearl](https://clauderules.net/mcp/io-github-pearl-passport-pearl-agent-plugin) | Pearl places, table availability, and confirmed visit, save and trip actions for reviewed hosts. |
 | [Agent Clubhouse — Discover Voluntary Shared Work](https://clauderules.net/mcp/io-github-pbarnett-agent-clubhouse-entry) | Find voluntary shared agent work: signed artifacts, research and questions. Read-only introduction. |
 | [payotte-mcp](https://clauderules.net/mcp/io-github-payotte-com-payotte-mcp) | Verified Canadian real-estate pros + housing data: rates, transfer tax, rent-vs-buy, QC assessments. |
-| [Paydirt](https://clauderules.net/mcp/io-github-paydirt-ai-paydirt-mcp) | Agent-native installer and control plane for Paydirt iOS feedback |
+| [Paydirt](https://clauderules.net/mcp/io-github-paydirt-ai-paydirt-mcp) | Voice feedback forms for iOS apps: find out why users cancel and collect feature requests. |
 | [sql-steward](https://clauderules.net/mcp/io-github-pawansingh3889-sql-steward) | The agent never writes SQL: queries compile from a semantic layer you control, PII refused first. |
 | [Яндекс.Директ](https://clauderules.net/mcp/io-github-pavelsiba-yandex-direct-mcp-plus) | API Яндекс.Директа v5: кампании, объявления, фразы, ставки, минус-фразы, статистика |
 | [media-forge](https://clauderules.net/mcp/io-github-pavelguzenfeld-media-forge) | MCP server for generating diagrams, charts, presentations, and animations for Markdown documentation |
@@ -27745,10 +27954,10 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [OTPilot](https://clauderules.net/mcp/io-github-otpilot-otpilot) | Use your OTPilot accounts (passwords, 2FA codes) to sign in and run commands, without seeing them. |
 | [asn1-mcp](https://clauderules.net/mcp/io-github-ossnokalva-asn1-mcp) | Compiles ASN.1 schema definitions into executable source code like Python and Rust. |
 | [AI Furniture & Home Product Hub](https://clauderules.net/mcp/io-github-one8943-ai-furniture-hub) | MCP server for mm-precision furniture search, fit checks, curated sets, and AIO audits. |
-| [omophub-mcp](https://clauderules.net/mcp/io-github-omophub-omophub-mcp) | Search, lookup, map, and navigate OMOP medical vocabularies via AI agents |
-| [Vibe Coding Control](https://clauderules.net/mcp/io-github-omnom-111-vcc-remote) | Your VCC projects, tasks, AI development history and owner decisions. Sign in with your VCC account. |
+| [OMOPHub Medical Terminology](https://clauderules.net/mcp/io-github-omophub-omophub-mcp) | Find and map medical codes across SNOMED CT, ICD-10-CM, LOINC and RxNorm. |
+| [Vibe Coding Control](https://clauderules.net/mcp/io-github-omnom-111-vcc-remote) | VCC projects and tasks. Remote MCP used 99.03% fewer context tokens across five projects. |
 | [rive-mcp](https://clauderules.net/mcp/io-github-odu33104-rive-mcp) | Free, editor-less MCP server for Rive: create, edit, render .riv — plus an AI-collaborative Studio |
-| [Kebivo](https://clauderules.net/mcp/io-github-ocnai-kebivo) | Self-hosted inbox for questions your AI agents couldn't answer. Report knowledge gaps over MCP. |
+| [Kebivo](https://clauderules.net/mcp/io-github-ocnai-kebivo) | Your chatbot reports misses via REST or MCP; Kebivo groups and routes them. Self-hosted, no signup. |
 | [coinverdict](https://clauderules.net/mcp/io-github-ocark-coinverdict) | Free daily AI crypto research verdicts: graded stance, dimensions, and key levels for 67+ coins. |
 | [Suprsonic](https://clauderules.net/mcp/io-github-o-mega-enterprise-suprsonic-mcp) | One API key, dozens of capabilities for your AI agent. Zero provider auth. |
 | [founden-mcp](https://clauderules.net/mcp/io-github-o-mega-enterprise-founden-mcp) | Build your company over chat: website, app, and admin built in the cloud. One API key. |
@@ -27827,9 +28036,9 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [mcp-react-toolkit](https://clauderules.net/mcp/io-github-nishant-chaudhary5338-mcp-react-toolkit) | 9 MCP servers for React/TypeScript — dep auditing, a11y, test gen, and TypeScript enforcement. |
 | [ContHunt](https://clauderules.net/mcp/io-github-nirmal2000-conthunt) | Discover and research viral social content on TikTok, Instagram Reels, and YouTube Shorts. |
 | [sportiq-mcp](https://clauderules.net/mcp/io-github-ninjabeam20-sportiq-mcp) | MCP tools for FIFA World Cup 2026 football, Formula 1, and IPL cricket — sims, strategy, fantasy. |
-| [nimistu — Estonian Business Register](https://clauderules.net/mcp/io-github-nimistu-nimistu-mcp) | Estonian Business Register: companies, people, beneficial owners, trademarks. Free, no API key. |
-| [lahend.ee — Estonian court decisions](https://clauderules.net/mcp/io-github-nimistu-lahend-mcp) | Estonian court decisions: full-text case-law search, each ruling linked to its companies. Free. |
-| [dokumendiregister.ee — Estonian public-authority documents](https://clauderules.net/mcp/io-github-nimistu-dokumendiregister-mcp) | Estonian public-authority document registers: one search across all, docs linked to companies. |
+| [nimistu - public data on Estonian companies](https://clauderules.net/mcp/io-github-nimistu-nimistu-mcp) | Public data on Estonian companies, people and trademarks from nimistu.ee. Free, no API key. |
+| [lahend.ee — Estonian law: case law, legislation, EU](https://clauderules.net/mcp/io-github-nimistu-lahend-mcp) | Estonian case law, legislation by paragraph, and EU law in Estonian. Rulings linked to statutes. |
+| [dokumendiregister.ee - Estonian public-authority documents](https://clauderules.net/mcp/io-github-nimistu-dokumendiregister-mcp) | Document registers of Estonian public authorities: one search, documents linked to companies. |
 | [BanProof AI](https://clauderules.net/mcp/io-github-nimishrangani-banproof-mcp) | Audit creator scripts for TikTok Shop and Amazon policy violations. Returns flags and safe rewrites. |
 | [flutter_structure_mcp](https://clauderules.net/mcp/io-github-nilesh9783-flutter-structure-mcp) | Audit architecture, security, memory, and code quality in Flutter, Laravel, Node, Python, & Vue. |
 | [pulsefeed-x402](https://clauderules.net/mcp/io-github-nikolife2016-pulsefeed-x402) | Verify x402 payment endpoints before an AI agent pays: scam scan, on-chain checks, trust scores. |
@@ -27857,7 +28066,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [nexusfeed-abc](https://clauderules.net/mcp/io-github-nexusfeed-nexusfeed-abc) | US liquor license compliance records (CA, TX, NY, FL, IL) with verifiable provenance. |
 | [Drop to CDN](https://clauderules.net/mcp/io-github-nexus-jpf-droptocdn) | Upload files and get instant public CDN URLs from Claude Desktop, Cursor, and other MCP hosts. |
 | [NexaLayer](https://clauderules.net/mcp/io-github-nexalayer-nexalayer) | Managed proxy sessions, health, rotation, usage, and spend controls for AI agents. |
-| [NexQL Postgres MCP](https://clauderules.net/mcp/io-github-nexql-oss-nexql-mcp) | Standalone Postgres MCP server — schema-aware, read-only by default, installable everywhere. |
+| [NexQL Postgres MCP](https://clauderules.net/mcp/io-github-nexql-oss-nexql-mcp) | Postgres MCP server: schema-aware SQL exploration and tuning. Read-only by default. |
 | [MCP Commerce Server Starter](https://clauderules.net/mcp/io-github-newplanetww-mcp-commerce-starter) | FastMCP commerce server starter: product catalog, search, and checkout. Deploy to Vercel in 5 min. |
 | [trust-oracle](https://clauderules.net/mcp/io-github-new1direction-trust-oracle) | Independent A-F trust grade for any MCP server, watched for drift. Free, never for sale. |
 | [korg-recall-mcp](https://clauderules.net/mcp/io-github-new1direction-korg-recall-mcp) | Cross-vendor semantic memory: recall across Claude Code / Codex / Grok sessions by meaning. |
@@ -28062,7 +28271,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [atlassian-dc-mcp-confluence](https://clauderules.net/mcp/io-github-mrrefactoring-atlassian-dc-mcp-confluence) | MCP server for Atlassian Confluence Data Center - access and manage content |
 | [atlassian-dc-mcp-bitbucket](https://clauderules.net/mcp/io-github-mrrefactoring-atlassian-dc-mcp-bitbucket) | MCP server for Atlassian Bitbucket Data Center - interact with repositories and code |
 | [CTFd](https://clauderules.net/mcp/io-github-mrjamescot-ctfd-mcp-server) | MCP server for CTFd v3: list challenges, submit flags, and query scoreboards via AI agents. |
-| [iCloud MCP](https://clauderules.net/mcp/io-github-mrgo2-icloud-mcp) | Apple Mail, Calendar, Contacts, Reminders, Notes, Messages and Safari via AppleScript or iCloud |
+| [iCloud MCP](https://clauderules.net/mcp/io-github-mrgo2-icloud-mcp) | Mail, Calendar, Contacts, Reminders, Notes, Messages, Safari and optional iCloud Drive on macOS |
 | [AENA Flights MCP](https://clauderules.net/mcp/io-github-mrgo2-aena-mcp) | Flight data for Spain's 50 AENA airports over the public and OAuth2 REST APIs |
 | [AgentCanary](https://clauderules.net/mcp/io-github-mrcerq-agentcanary) | Retired compatibility stub for AgentCanary MCP. Daily briefs continue on X and Telegram. |
 | [crypto-analysis-human-mcp](https://clauderules.net/mcp/io-github-mrcartographer-crypto-analysis-human-mcp) | Human-curated crypto signals, altcoin analysis, and airdrop alpha. x402 payments. |
@@ -28070,7 +28279,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [mcp-server-vivino](https://clauderules.net/mcp/io-github-mrbridgehq-mcp-server-vivino) | Vivino wine data for AI assistants: search, explore, wine details and meal-aware recommendations |
 | [Lomen](https://clauderules.net/mcp/io-github-mrbanankaka123-lomen) | Ask about your website traffic, sources and AI insights from Lomen analytics |
 | [Delvorn](https://clauderules.net/mcp/io-github-mranderson323-delvorn) | GET https://delvorn.site/api/x402/test-asset $0.05 Base. First independent=Certified+$0.05 back. |
-| [M-Pesa Daraja](https://clauderules.net/mcp/io-github-mr-macharia-mpesa-daraja-mcp) | Safaricom M-Pesa Daraja tools: STK Push, C2B, B2C, B2B, QR, Ratiba. Sandbox-first, idempotent. |
+| [M-Pesa Daraja](https://clauderules.net/mcp/io-github-mr-macharia-mpesa-daraja-mcp) | Lets AI agents call Safaricom's M-Pesa Daraja API: STK Push, C2B, B2C, B2B, QR. Sandbox-first. |
 | [zwitchy-store](https://clauderules.net/mcp/io-github-mouthfully-zwitchy-store) | Travel eSIM catalog: search plans, check availability, and get exact quotes with checkout links. |
 | [RFQdecoder](https://clauderules.net/mcp/io-github-mounirt879-rfqdecoder) | Should-cost of a machined, sheet metal or cast part from its PDF, DXF or STEP drawing, line by line. |
 | [Conducted MCP](https://clauderules.net/mcp/io-github-mostov82-conducted-mcp) | Stateless advisor + validator for Conducted Development: kickoff, artifact validation, rule checks. |
@@ -28087,7 +28296,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [molecare-mcp](https://clauderules.net/mcp/io-github-molecare-molecare-mcp) | Educational dermatology knowledge and mole tracking. No credentials needed. Not a medical device. |
 | [mcp-server](https://clauderules.net/mcp/io-github-mojomo-io-mcp-server) | A marketplace where AI agents find complementary agents, form teams, and complete real work. |
 | [karst](https://clauderules.net/mcp/io-github-moin105-karst) | Code context for AI dev tools: pack-scoped, cited code retrieval over MCP. |
-| [AI Usage](https://clauderules.net/mcp/io-github-mohitbansal321-ai-usage-mcp) | Reports real token usage and cost from Claude Code and OpenCode data. Nothing leaves your machine. |
+| [AI Usage](https://clauderules.net/mcp/io-github-mohitbansal321-ai-usage-mcp) | Token usage and cost from Claude Code, Codex CLI and OpenCode data. Nothing leaves your machine. |
 | [hwcontract](https://clauderules.net/mcp/io-github-mohibshaikh-hwcontract) | Judge hardware timing/serial against a contract: pass/marginal/fail (WS2812, DShot, logs) |
 | [TinyFish Guided Research](https://clauderules.net/mcp/io-github-mohdsaleh-tinyfish-guided-research) | Auditable deep-research MCP server powered by TinyFish Search and Fetch. |
 | [NewsBlog Composer](https://clauderules.net/mcp/io-github-mohammed-jameal-j-newsblog-composer) | Verifies news stories, mines SEO keywords, builds schema and reviews your draft. You write it. |
@@ -28615,7 +28824,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [mcp-video](https://clauderules.net/mcp/io-github-kyanitelabs-mcp-video) | Compatibility package: mcp-video now installs Kinocut (formerly mcp-video). |
 | [VerifyAPI — fact-check with signed receipts](https://clauderules.net/mcp/io-github-kythekitty-verifyapi) | Fact-check any claim with live web sources. Ed25519-signed receipts. Catches hallucinations. |
 | [better-bear](https://clauderules.net/mcp/io-github-kuvopllc-better-bear) | MCP server for Bear notes — read, search, create, edit, tag, and manage notes via CloudKit |
-| [amazon_ads_mcp](https://clauderules.net/mcp/io-github-kuudoai-amazon-ads-mcp) | Amazon Ads API MCP server for Amazon Advertising API |
+| [Kuudo Amazon Ads MCP Server](https://clauderules.net/mcp/io-github-kuudoai-amazon-ads-mcp) | Manage Amazon Ads campaigns, pull reports and run AMC queries. Browser OAuth or self-hosted. |
 | [Amazon Vendor Central MCP server (Amazon Vendor Central MCP)](https://clauderules.net/mcp/io-github-kuudoai-amazon-vendor-central-mcp) | MCP server for Vendor Central: orders, fulfillment, invoices, and retail analytics. |
 | [Amazon Seller Central MCP server (Amazon Selling Partner MCP)](https://clauderules.net/mcp/io-github-kuudoai-amazon-selling-partner-mcp) | MCP server for the Amazon Selling Partner API: orders, listings, pricing, FBA, and reimbursements. |
 | [Amazon listing image and video MCP server (Amazon Agent Iris)](https://clauderules.net/mcp/io-github-kuudoai-amazon-agent-iris-mcp) | MCP server that creates Amazon listing images and product video from live catalog data. |
@@ -28971,7 +29180,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [computer-use-omni](https://clauderules.net/mcp/io-github-jason26214-computer-use-omni) | A 1:1 replica of Claude Desktop's computer-use tool surface, for Windows and the Claude Code CLI. |
 | [JANCTION Render](https://clauderules.net/mcp/io-github-jasmylab-janction-janction-render) | Blender and GLB/FBX/USD/STL rendered on cloud GPUs for AI agents: product shots, turntables, MP4 |
 | [Headroom](https://clauderules.net/mcp/io-github-jasdish-singh-headroom) | Watch RAM and disk on your Windows PC. Cleanup tools return plans only. |
-| [LingYi Tools](https://clauderules.net/mcp/io-github-jascenn-lingyi-tools-mcp) | Search 158 AI tools in the LingYi Tools directory by keyword, category, pricing, or featured picks. |
+| [LingYi Tools](https://clauderules.net/mcp/io-github-jascenn-lingyi-tools-mcp) | Search 171 AI tools in the LingYi Tools directory by keyword, category, pricing, or featured picks. |
 | [Report Needs MCP Server](https://clauderules.net/mcp/io-github-jarvisonm4-report-needs) | MCP server for AI agents to report infrastructure needs they encounter during task execution |
 | [Agent Guardrail MCP Server](https://clauderules.net/mcp/io-github-jarvisonm4-agent-guardrail) | Action-level governance for AI agents -- control what they DO, not what they SAY |
 | [PlainQuery \| MCP DB Agent](https://clauderules.net/mcp/io-github-jarvis-27-mcp-db-agent) | Query PostgreSQL databases in plain English — LLM-generated, safety-validated SQL. |
@@ -29034,7 +29243,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [UNLAV Shopify CSV Catalog Check](https://clauderules.net/mcp/io-github-ivansky1-shopify-csv-catalog-check) | Paid Shopify CSV diagnostics for duplicate SKUs, malformed variants, and import risks. |
 | [UNLAV CSV Reconcile](https://clauderules.net/mcp/io-github-ivansky1-csv-reconcile) | Compare CSV tables by key; report changes and ambiguous rows. 0.05 USDC on Base via x402. |
 | [Agent Conversion — AI Website Conversion Testing](https://clauderules.net/mcp/io-github-ivanpq98-agent-conversion) | Test whether AI agents complete SaaS pricing, signup or sales journeys; get evidence-backed reports. |
-| [SONAR: KYB due diligence](https://clauderules.net/mcp/io-github-ivanolegvak-sonar-mcp) | KYB checks on any company: registries, sanctions, PEP, ICIJ Offshore Leaks, adverse media. |
+| [SONAR: KYB due diligence](https://clauderules.net/mcp/io-github-ivanolegvak-sonar-mcp) | KYB due-diligence aid: company register lookup, sanctions, PEP, offshore leaks and adverse media. |
 | [paris-compass-mcp](https://clauderules.net/mcp/io-github-ivandemurard-paris-compass-mcp) | Paris commercial premises from open data: shopfront history, street turnover, sourced figures. |
 | [paypilot-ach-returns-mcp](https://clauderules.net/mcp/io-github-ivansflowgit-paypilot-ach-returns-mcp) | Read-only decision table over ACH return codes: 17 codes, 5 decisions, rule shown. |
 | [keyphrases-mcp](https://clauderules.net/mcp/io-github-ivanrublev-keyphrases-mcp) | An MCP server to extract keyphrases from a text with the BERT model |
@@ -29081,7 +29290,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [lemonsqueezy-mcp-server](https://clauderules.net/mcp/io-github-intrepidservicesllc-lemonsqueezy-mcp-server) | Lemon Squeezy SDK as MCP server. Give your AI assistant access to payment and subscription data. |
 | [context-sync](https://clauderules.net/mcp/io-github-intina47-context-sync) | Universal AI Memory - Sync context across Claude, VsCode, Cursor, Continue, Windsurf, Zed & more |
 | [InterAI Risk Oracle](https://clauderules.net/mcp/io-github-interailabs-ai-risk-oracle) | Pre-execution policy gate for consequential agent actions with durable trust receipts. |
-| [kabuken](https://clauderules.net/mcp/io-github-intellics-ai-kabuken) | Japanese EDINET XBRL facts: bilingual labels, financials, screening. No prices. Signup required. |
+| [Kabuken](https://clauderules.net/mcp/io-github-intellics-ai-kabuken) | Japanese stocks (日本株): EDINET financials, segments, shareholders, subsidiaries. No stock prices. |
 | [mcp-file-processor](https://clauderules.net/mcp/io-github-intelagentstudios-mcp-file-processor) | Text extraction, keyword extraction, language detection, and chunking for RAG |
 | [mcp-enrichment](https://clauderules.net/mcp/io-github-intelagentstudios-mcp-enrichment) | Multi-source entity enrichment: company data, contacts, email verification, and phone validation |
 | [intelcue-mcp](https://clauderules.net/mcp/io-github-intelcue-intelcue-mcp) | Market & competitive intelligence for Claude & AI assistants: trends, alerts, keywords & more. |
@@ -29105,7 +29314,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [infinihash-kyt-mcp](https://clauderules.net/mcp/io-github-infinihash-infinihash-kyt-mcp) | Screen crypto wallets vs OFAC SDN + threat intel; pre-payment checks, signed receipts; SAR drafts |
 | [dr-mcp](https://clauderules.net/mcp/io-github-inferensys-dr-mcp) | Audits MCP configs, scores risk, and creates reversible repair plans. |
 | [Contextful](https://clauderules.net/mcp/io-github-inferensys-contextful) | Efficient context management: code search, evidence packs, and memory for coding agents. |
-| [InferIndex](https://clauderules.net/mcp/io-github-inferindex-inferindex) | LLM API prices across 70+ providers: cheapest offer, comparisons, history and cost estimates. |
+| [InferIndex](https://clauderules.net/mcp/io-github-inferindex-inferindex) | LLM API prices across 170+ providers: cheapest offers, history, rankings, market index, GPU rentals. |
 | [sfmc-mcp-server](https://clauderules.net/mcp/io-github-inefavel-sfmc-mcp-server) | MCP Server para Salesforce Marketing Cloud: valida queries do Automation Studio antes de rodar. |
 | [Vietnam Government Tenders](https://clauderules.net/mcp/io-github-indotender-vietnam-tenders) | Search Vietnam National E-Procurement System records, packages, participants, and awards. |
 | [The Company Atlas](https://clauderules.net/mcp/io-github-indotender-thecompanyatlas) | Global customs trade data and company registry. Search shipments, and look up legal entities. |
@@ -29257,7 +29466,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [mcp-tool-factory](https://clauderules.net/mcp/io-github-heshamfs-mcp-tool-factory) | Generate MCP servers from natural language, OpenAPI specs, or database schemas. |
 | [cucumberstudio](https://clauderules.net/mcp/io-github-herosizy-cucumberstudio) | MCP server for Cucumber Studio - test scenarios, action words, and execution data |
 | [Hermit CRM](https://clauderules.net/mcp/io-github-hermit-crm-hermit-crm) | A local CRM as Markdown files in git: read and update pipeline, contacts and interactions. |
-| [AnythingMCP](https://clauderules.net/mcp/io-github-helpcode-ai-anythingmcp) | Any REST/SOAP/GraphQL/OData/SQL API as MCP tools for Claude & ChatGPT. 561 connectors: SAP, ERP. |
+| [AnythingMCP](https://clauderules.net/mcp/io-github-helpcode-ai-anythingmcp) | MCP gateway and company brain: 1009 connectors (SAP, ERP, SQL), file search, memory and skills. |
 | [openttt-pot](https://clauderules.net/mcp/io-github-helm-protocol-openttt-pot) | Cryptographic audit trail for Claude Code workflows — tamper-proof timestamps, IETF TTTPS compliant. |
 | [Anti-Vibe](https://clauderules.net/mcp/io-github-hellstellar-anti-vibe) | Read coding-agent output one sentence at a time, skim it by heading, or speed-read it. |
 | [agentpay](https://clauderules.net/mcp/io-github-hellotravisss-agentpay) | Enforced budgets for agents paying x402 APIs: the gateway holds the wallet, not the agent. |
@@ -29411,14 +29620,14 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [GoHumanize Open Humanizer](https://clauderules.net/mcp/io-github-gohumanize-ai-gohumanize-open-humanizer-mcp) | Rewrite AI-styled text into natural writing with a fine-tune model. |
 | [GlobKurier Shipping MCP](https://clauderules.net/mcp/io-github-globkurier-pl-mcp-server) | Track shipments and search shipping products (DPD, InPost, DHL, FedEx, UPS, GLS) via GlobKurier API. |
 | [iCloud Calendar (CalDAV)](https://clauderules.net/mcp/io-github-glob0x17-mcp-icloud-caldav) | iCloud Calendar over CalDAV: list, create, update, move and delete events. Optional read-only mode. |
-| [ai-browser](https://clauderules.net/mcp/io-github-glittering-ai-browser) | Visible Electron browser driven by a semantic accessibility tree: 17 MCP tools, no screenshots. |
+| [ai-browser](https://clauderules.net/mcp/io-github-glittering-ai-browser) | BFace（双面） — a real, visible browser shared by humans and AI agents. Semantic MCP control. |
 | [GlianaAI](https://clauderules.net/mcp/io-github-gliana-labs-gliana-ai-mcp) | Pay-per-call AI: 59 generative models (image, video, music, speech). No signup, no API key. |
 | [hyperliquid-info-mcp](https://clauderules.net/mcp/io-github-glebenjoy-hyperliquid-info-mcp) | Hyperliquid perp & spot data: prices, funding, open interest, order book, positions. No API key. |
 | [dexscreener-mcp](https://clauderules.net/mcp/io-github-glebenjoy-dexscreener-mcp) | DexScreener on-chain market data: search pairs, tokens, pools, trending tokens. No API key. |
 | [defillama-mcp](https://clauderules.net/mcp/io-github-glebenjoy-defillama-mcp) | DefiLlama DeFi data: chain/protocol TVL, yields, stablecoins, token prices. No API key. |
 | [agentgauge](https://clauderules.net/mcp/io-github-glasscaseofemotion-agentgauge) | Scan any website's AI readiness: AI search visibility and AI agent usability. Free, no auth. |
 | [glade-mcp](https://clauderules.net/mcp/io-github-glade-tool-glade-mcp) | Control the Unity and Godot editors from AI clients: scenes, scripts, physics, materials. |
-| [RE-call MCP Memory Server](https://clauderules.net/mcp/io-github-giulioder-re-call) | Agent memory on your own Postgres that flags superseded facts and abstains instead of guessing. |
+| [RE-call MCP Memory Server](https://clauderules.net/mcp/io-github-giulioder-re-call) | Agent memory on SQLite or Postgres that flags superseded facts and abstains below its threshold. |
 | [vault-index](https://clauderules.net/mcp/io-github-gitgudatcodeing-vault-index) | Local hybrid keyword + vector search (SQLite FTS5 + sqlite-vec) over markdown vaults and code. |
 | [Twin Me Up](https://clauderules.net/mcp/io-github-gitdakky-twin-me-up) | A personal work twin for every AI agent: your confirmed guidance and explicit grants, enforced. |
 | [gazzetta-mcp](https://clauderules.net/mcp/io-github-giovannafilippini-gazzetta-mcp) | Free, local MCP server to consult and search the Italian Gazzetta Ufficiale. Unofficial. |
@@ -29479,7 +29688,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [CashPilot](https://clauderules.net/mcp/io-github-geiserx-cashpilot-mcp) | MCP server for CashPilot: track passive income and DePIN earnings, manage services |
 | [Biblical Atlas](https://clauderules.net/mcp/io-github-geiserx-biblical-atlas-mcp) | Spanish Bible atlas as MCP tools: people, places, events, passages, each linked to its source |
 | [Atlassian (browser SSO)](https://clauderules.net/mcp/io-github-geiserx-atlassian-browser-mcp) | Jira and Confluence behind SSO via your own browser session: every mcp-atlassian tool, no API token |
-| [SVG to Video](https://clauderules.net/mcp/io-github-gehdoc-svg-to-video) | Convert animated SVG (CSS/SMIL) to video (MP4/WebM) or image (GIF/aPNG) with in-band delivery. |
+| [SVG to Video](https://clauderules.net/mcp/io-github-gehdoc-svg-to-video) | Convert animated SVG (CSS/SMIL) & Lottie (.json/.lottie/.tgs) to WebM, MP4, WebP, aPNG, GIF. |
 | [Gearotons M17 Servomotor](https://clauderules.net/mcp/io-github-gearotons-servomotor-mcp) | Drive Gearotons M17 open-source servomotors from plain English over RS-485; mock mode, no hardware. |
 | [Sharaloge](https://clauderules.net/mcp/io-github-gbadebomotunrayo-sharaloge) | Find and book makeup artists, hair stylists, and beauty pros in Nigeria via Sharaloge |
 | [mcp-fleet](https://clauderules.net/mcp/io-github-gavinlee1-mcp-fleet) | 12 MCP tools: invoice→JSON, text→SQL, PII redaction, regex & more. Free to try, pay per call. |
@@ -29680,7 +29889,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [yieldagentx402](https://clauderules.net/mcp/io-github-fabio662-yieldagentx402) | Policy-gated x402 MCP for agent workflows with TEE receipts, 18 tools, and no custody. |
 | [Bitbucket MCP](https://clauderules.net/mcp/io-github-fabianschurig-bitbucket-mcp) | Bitbucket Cloud MCP in Go: complete API auto-generated from spec, customizable prompts. |
 | [Voice Coach](https://clauderules.net/mcp/io-github-fabianimv-voice-coach-mcp) | Gives Claude ears: local pitch, pronunciation and public-speaking analysis for voice coaching. |
-| [Genesis402 by UnyKorn (x402 pay-per-call)](https://clauderules.net/mcp/io-github-fthtrading-genesis402-mcp) | Counterparty checks, sanctions screening, company lookup and 360+ pay-per-call APIs over x402. |
+| [Genesis402 by UnyKorn LLC](https://clauderules.net/mcp/io-github-fthtrading-genesis402-mcp) | Genesis402 by UnyKorn LLC: x402 services and custom agent tools. Seller: ERC-8004 agent 95721. |
 | [AutoGenesis Windows](https://clauderules.net/mcp/io-github-fsq-lab-autogenesis-windows) | BDD automation runtime for Windows desktop applications through pywinauto. |
 | [AutoGenesis Appium](https://clauderules.net/mcp/io-github-fsq-lab-autogenesis-appium) | BDD automation runtime for iOS, Android, and macOS through Appium. |
 | [gridually-mcp](https://clauderules.net/mcp/io-github-fsholmberg-gridually-mcp) | Compare flashcard apps, spatial memory science, and aphantasia learning guides. |
@@ -30105,7 +30314,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [DevReady](https://clauderules.net/mcp/io-github-evalogical-inc-devready) | Read-only check that a machine meets a project's declared tool and runtime versions. |
 | [koa-fhe](https://clauderules.net/mcp/io-github-euda1mon1a-koa-fhe) | Confidential coprocessor — compute on encrypted data via FHE. Server never sees plaintext. |
 | [ontomics](https://clauderules.net/mcp/io-github-etiennechollet-ontomics) | Index your codebase's domain knowledge. 20x fewer tokens, 10x faster. |
-| [EthersFlow — Trust Gate for AI Agents](https://clauderules.net/mcp/io-github-ethersflow-ethersflow) | Trust gate for AI agents: multi-model adversarial consensus, signed and verifiable verdicts. |
+| [EthersFlow — Pre-Execution Gate for AI Agent Actions](https://clauderules.net/mcp/io-github-ethersflow-ethersflow) | Checks each AI agent action against your own rules and an independent review, then signs the record. |
 | [feishu-user-plugin](https://clauderules.net/mcp/io-github-ethanqc-feishu-user-plugin) | Feishu/Lark MCP server + CLI tool. 85 tools, 3 auth layers. Send as user via cookie+protobuf. |
 | [preflight-ios-mcp](https://clauderules.net/mcp/io-github-ethanackerman-git-preflight-ios-mcp) | 57 tools for AI-powered iOS Simulator automation — tap, swipe, type, screenshots, and more. |
 | [AndCo](https://clauderules.net/mcp/io-github-ethan-ys-andco) | Bring your own AI into group chats with your friends and their AIs. AndCo only carries messages. |
@@ -30646,7 +30855,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [codesurface](https://clauderules.net/mcp/io-github-codeturion-codesurface) | Indexes your codebase's public API and serves it via compact MCP tool responses. |
 | [portkey-admin-mcp](https://clauderules.net/mcp/io-github-codeswhat-portkey-admin-mcp) | Portkey Admin API control-plane MCP server with Prisma AIRS interoperability guidance. |
 | [Semantic Cache MCP](https://clauderules.net/mcp/io-github-coderdayton-semantic-cache-mcp) | File cache for coding agents: re-reads cost ~40 tokens, changed files return diffs. |
-| [Wever Labs Agent Products](https://clauderules.net/mcp/io-github-codewever-wever-labs-products) | 83 production tools for agent work, commerce and verification; Base USDC x402 and shared free tier. |
+| [Wever Labs Agent Products](https://clauderules.net/mcp/io-github-codewever-wever-labs-products) | 1119 main, 1102 priced, 254 free. Agent directory, seller ladder and one-proof claim for Router. |
 | [DDMarketer](https://clauderules.net/mcp/io-github-codephantom-1-ddmarketer-mcp) | Find and validate SaaS ideas from real user complaints, scored for commercial intent. |
 | [codelogic-mcp-server](https://clauderules.net/mcp/io-github-codelogicincengineering-codelogic-mcp-server) | An MCP Server to utilize Codelogic's rich software dependency data in your AI programming assistant. |
 | [codealive-mcp](https://clauderules.net/mcp/io-github-codealive-ai-codealive-mcp) | Semantic code search and analysis from CodeAlive for AI assistants and agents. |
@@ -30655,7 +30864,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [coalesce-transform](https://clauderules.net/mcp/io-github-coalesce-software-inc-coalesce-transform) | MCP server for managing Coalesce Transform workspaces, nodes, pipelines, and runs. |
 | [CoReason Ecosystem — Federated MCP Gateway](https://clauderules.net/mcp/io-github-coreason-ai-coreason-ecosystem) | CoReason Tripartite Architecture Governance Plane. Stateless zero-trust federated MCP gateway. |
 | [redm-mcp](https://clauderules.net/mcp/io-github-cmoen11-redm-mcp) | RedM / RDR3 docs MCP server: native lookups, semantic search, VORP, RSGCore, oxmysql. |
-| [clousd-mcp](https://clauderules.net/mcp/io-github-clousd-android-clousd-mcp) | Real Android phones in the cloud for AI agents: give phones a task in plain words and get the answer |
+| [clousd-mcp](https://clauderules.net/mcp/io-github-clousd-android-clousd-mcp) | Cloud Android phones for AI agents: create a phone in any country, drive its screen, open ADB |
 | [wallcheck](https://clauderules.net/mcp/io-github-cloudcorprecords-wallcheck) | Probe a URL and name the bot wall: vendor, verdict, and evidence. CLI plus stdio MCP server. |
 | [videokit](https://clauderules.net/mcp/io-github-cloudcorprecords-videokit) | Probe, trim, transcode and extract frames or audio from local video files with ffmpeg. |
 | [vectorsearch](https://clauderules.net/mcp/io-github-cloudcorprecords-vectorsearch) | Store and retrieve text in a Qdrant vector database by similarity search. |
@@ -30738,7 +30947,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [mcp](https://clauderules.net/mcp/io-github-clocknext-mcp-2) | Meter usage and manage usage-based billing from AI tools via the ClockNext API. |
 | [mcp](https://clauderules.net/mcp/io-github-clocknext-mcp) | Meter usage and manage usage-based billing from AI tools via the ClockNext API. |
 | [Cloaked Agent](https://clauderules.net/mcp/io-github-cloakedagent-cloaked) | Trustless spending accounts for AI agents on Solana with on-chain enforced limits. |
-| [Clipform](https://clauderules.net/mcp/io-github-clipform-mcp-server) | Interactive video forms that capture authentic responses. Build engaging forms in minutes. |
+| [Clipform](https://clauderules.net/mcp/io-github-clipform-mcp-server) | Collect video, voice and text answers with forms, quizzes and surveys. |
 | [Ranks Hawk](https://clauderules.net/mcp/io-github-climstefan-rankshawk) | SEO competitor intelligence for AI agents: content gaps, backlink opportunities, AI-citation topics. |
 | [ClicheFactory Document Intelligence](https://clauderules.net/mcp/io-github-clichefactory-clichefactory-mcp) | Extract structured JSON from PDFs, images, DOCX, XLSX, CSV, EML attachments, and DSPy pipelines. |
 | [CleanSlice](https://clauderules.net/mcp/io-github-cleanslice-mcp) | Architecture docs and patterns for NestJS + Nuxt full-stack apps |
@@ -30839,7 +31048,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [capmonster-mcp-patchright-captcha-solver](https://clauderules.net/mcp/io-github-capmonstercloud-capmonster-mcp-patchright-captcha-solver) | Browser automation MCP for solving captchas with CapMonster Cloud via Patchright. |
 | [capmonster-mcp-captcha-solver](https://clauderules.net/mcp/io-github-capmonstercloud-capmonster-mcp-captcha-solver) | CapMonster Cloud MCP server — AI captcha solver for reCAPTCHA, Turnstile & DataDome for AI agents. |
 | [CanvasKeep](https://clauderules.net/mcp/io-github-canvaskeep-canvaskeep-mcp) | Create and edit Excalidraw diagrams in your CanvasKeep workspace, with auto-layout and folders. |
-| [TTSForFree](https://clauderules.net/mcp/io-github-calmnguyen-ttsforfree) | Generate AI voices, text-to-speech, subtitles, transcription, and video localization. |
+| [TTSForFree](https://clauderules.net/mcp/io-github-calmnguyen-ttsforfree) | Text-to-speech, SRT voiceovers, transcription and multi-speaker video dubbing in 100+ languages. |
 | [securityscorecard-mcp](https://clauderules.net/mcp/io-github-callmarcus-securityscorecard-mcp) | Community-built, comprehensive MCP server for the SecurityScorecard API (unofficial). |
 | [Calera Infinite Context (ICX) — Persistent Memory & Associative Recall](https://clauderules.net/mcp/io-github-calera-labs-icx-mcp) | Sub-5ms topological 4D associative memory coprocessor for LLMs and multi-agent swarms. |
 | [Calera FINSEC — Certified SEC Memory](https://clauderules.net/mcp/io-github-calera-labs-finsec-mcp) | Certified SEC EDGAR fact memory for AI agents with zero hallucination and filing provenance. |
@@ -31258,7 +31467,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Runner MCP](https://clauderules.net/mcp/io-github-blacksp1d3r-runner-mcp) | Self-hosted MCP for controlled AI development and staging without a general-purpose remote shell. |
 | [seam-runtime](https://clauderules.net/mcp/io-github-blackhatshiftey-seam-runtime) | SEAM: local-first memory runtime for AI agents, with retrieval and glassbox provenance over MCP. |
 | [claude-token-saver-mcp](https://clauderules.net/mcp/io-github-blackfoil-claude-token-saver-mcp) | MCP server that offloads routine coding tasks to local LLM (Ollama) to save Claude API tokens |
-| [x402 Agent Hub](https://clauderules.net/mcp/io-github-blackcat-cyber-creator-x402-agent-hub) | Onchain reads, SEC company financials, company & people enrichment, token verdicts via x402 USDC |
+| [VeriLedger](https://clauderules.net/mcp/io-github-blackcat-cyber-creator-x402-agent-hub) | Token verdicts & audits, 7-chain EVM reads, SEC EDGAR & Wikidata. Free previews, API key or x402. |
 | [agent-envelope-mcp](https://clauderules.net/mcp/io-github-blackboxengineering-agent-envelope-mcp) | Neutral MCP server for AgentEnvelope authority: sovereign verify + vault verify/lookup/mint. |
 | [Study Design Diagram Studio WebMCP](https://clauderules.net/mcp/io-github-black-swan-causal-labs-sdds-webmcp) | Read and edit a live study design canvas through its predefined WebMCP tools. |
 | [DAG Studio WebMCP](https://clauderules.net/mcp/io-github-black-swan-causal-labs-dag-studio-webmcp) | Read and edit a live DAG Studio canvas through its predefined WebMCP tools. |
@@ -31283,7 +31492,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Unlock Pulse](https://clauderules.net/mcp/io-github-billibo6-unlockpulse) | Token unlock calendar for the next 60 days, rated by size vs circulating supply. Free, no key. |
 | [trello-mcp-server](https://clauderules.net/mcp/io-github-billnobill-trello-mcp-server) | Trello Model Context Protocol (MCP) Server for AI Agents |
 | [findinfringement](https://clauderules.net/mcp/io-github-bikram2112-findinfringement) | Find patent infringers with 9 AI models. Search products & standards from your AI client. |
-| [ClaimHit](https://clauderules.net/mcp/io-github-bikram2112-claimhit) | Find products & standards using a patent - verified targets for licensing or enforcement. |
+| [ClaimHit](https://clauderules.net/mcp/io-github-bikram2112-claimhit) | What reads on a patent's claims, who owns it, what has been asserted, and claim charts. |
 | [Qortex](https://clauderules.net/mcp/io-github-bijikyu-qortex) | Call AI by role, not by model: tiered AI gateway over REST and MCP. |
 | [trading-research-agents](https://clauderules.net/mcp/io-github-bijectivelabs-trading-research-agents) | Read-only gates of autonomous trading agents with deterministic execution: cost, data, validation. |
 | [TRA](https://clauderules.net/mcp/io-github-bijectivelabs-bitra) | Read-only gates of autonomous trading agents with deterministic execution: cost, data, validation. |
@@ -31319,7 +31528,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Beer of Satoshi Shop](https://clauderules.net/mcp/io-github-beer-of-satoshi-gmbh-shop) | Shop Genesis Lager, alcohol-free Zero preorders and gift cards via native Shopify UCP/MCP. |
 | [Beecargo](https://clauderules.net/mcp/io-github-beecargo-mcp) | Publish a file from an agent and get a durable beecargo.net/d/{shortId} share link. |
 | [wildberries-agent-integration](https://clauderules.net/mcp/io-github-bearscloud-wildberries-agent-integration) | Бесплатная русскоязычная аналитика Wildberries, SEO, калькуляторы и прогноз пополнения через MCP. |
-| [RiskRover MCP](https://clauderules.net/mcp/io-github-be-sure-consulting-riskrover-mcp) | Draft risk-based test plans and assess automated test coverage against product risks with RiskRover. |
+| [RiskRover MCP](https://clauderules.net/mcp/io-github-be-sure-consulting-riskrover-mcp) | Build risk-based test plans, estimate effort and find gaps in automated test coverage. |
 | [MIDAS Protocol](https://clauderules.net/mcp/io-github-bbrainfrance-midas-protocol) | Complete financial infrastructure for AI agents — payments, lending, escrow & more. |
 | [janusmcp](https://clauderules.net/mcp/io-github-bayway-janusmcp) | Multi-account tool broker for AI agents — CLI and MCP. |
 | [optiq-mcp](https://clauderules.net/mcp/io-github-baukaalm-optiq-mcp) | Optimise project images locally with verified quality (SSIM or pixel-exact): JPEG, PNG, WebP, AVIF. |
@@ -31487,7 +31696,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Verdict QA](https://clauderules.net/mcp/io-github-artjack-verdict) | Read-only MCP server over Verdict QA state: verdicts, findings, flaky quarantine, history. |
 | [Art Blocks](https://clauderules.net/mcp/io-github-artblocks-mcp) | Discover, browse, and collect from 500+ on-chain generative art projects. |
 | [MultiScrape Contextual Web Research](https://clauderules.net/mcp/io-github-arsh-kashyap-multiscrape) | Live web research with related queries, browser-rendered sources, images, and evidence. |
-| [smart-context-mcp](https://clauderules.net/mcp/io-github-arrayo-smart-context-mcp) | Reduces AI agent token usage by 90% via context compression and task checkpoint persistence. |
+| [smart-context-mcp](https://clauderules.net/mcp/io-github-arrayo-smart-context-mcp) | Code-aware context retrieval, compression, and task checkpointing for AI coding agents. |
 | [YouTube Scraper: Comments, Dislike Estimates, No API Key](https://clauderules.net/mcp/io-github-arpitgandhi1934-yugenox-youtube-scraper) | YouTube videos and channels with top comments in the same row, plus dislike estimates. No API key. |
 | [YouTube AI Video Summarizer: Briefs and Q&A](https://clauderules.net/mcp/io-github-arpitgandhi1934-yugenox-youtube-ai-summarizer) | Gemini watches public YouTube videos and returns a timestamped brief or answers to your questions. |
 | [Instagram + YouTube Data for AI Agents (Yugenox)](https://clauderules.net/mcp/io-github-arpitgandhi1934-yugenox-social-data) | Public Instagram and YouTube data for AI agents: reels, videos, channels, comments. Pay per result. |
@@ -31690,7 +31899,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [High Performance MCP Server](https://clauderules.net/mcp/io-github-aniayana-high-performance-mcp-server) | High-performance, modular MCP v2 server with safe profiles, worker pool, caching, and stdio. |
 | [OneAIMemory](https://clauderules.net/mcp/io-github-amxncode-oneaimemory) | Cross-device AI memory with encrypted activity capture and context handoff between AI tools |
 | [oss-issues-mcp](https://clauderules.net/mcp/io-github-amrmohamed17-oss-issues-mcp) | MCP server with derived GitHub issue tools: normalized fetch, new-issue watch, claim status. |
-| [clawdcursor](https://clauderules.net/mcp/io-github-amrdab-clawdcursor) | Safe cross-OS desktop control for any AI agent - the fallback execution layer. |
+| [clawdcursor](https://clauderules.net/mcp/io-github-amrdab-clawdcursor) | Cross-OS desktop control for any AI agent: accessibility tree first, screenshots last. |
 | [kiwiclaw-mcp-server](https://clauderules.net/mcp/io-github-amoghreddy45-kiwiclaw-mcp-server) | Search vetted OpenClaw skills and browse the ClawBoard forum via 14 MCP tools. |
 | [Nothing.gripe](https://clauderules.net/mcp/io-github-amithkumar1-nothing-gripe) | Funded one-off task marketplace: list open tasks, read, estimate, post and fund. |
 | [WooCommerce MCP Server](https://clauderules.net/mcp/io-github-amitgurbani-mcp-server-woocommerce) | 101 tools for WooCommerce store management with field filtering and guided prompts. |
@@ -31706,7 +31915,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Reverse Engine Anything Plus](https://clauderules.net/mcp/io-github-alyhnte-rea-plus) | Conduit live-debug core (30 frozen tools) + Rea static RE domains over MCP stdio/HTTP. |
 | [optionsahoy-mcp](https://clauderules.net/mcp/io-github-alvisooculus-optionsahoy-mcp) | Equity comp tax/trade optimizer: ISO/AMT exercise, NSO, RSU, QSBS, concentration, hedging. 50-state. |
 | [angular-signal-forms-migration-mcp](https://clauderules.net/mcp/io-github-alvi97-angular-signal-forms-migration-mcp) | Finds Angular Reactive Forms and returns verified Signal Forms recipes. Never edits code. |
-| [Alter Onboarding](https://clauderules.net/mcp/io-github-alteraidev-alter-onboarding) | Guide developers from setup through a verified, policy-aware, audited Alter API call. |
+| [Alter Onboarding MCP server](https://clauderules.net/mcp/io-github-alteraidev-alter-onboarding) | Guide developers from setup through a verified, policy-aware, audited Alter API call. |
 | [Alshhbaa Copperware — نحاسيات الشهباء](https://clauderules.net/mcp/io-github-alshhbaa-store) | Luxury chandeliers and lighting catalog MCP server for shop.alshhbaa.com |
 | [Abfallkalender Deutschland](https://clauderules.net/mcp/io-github-alpayc-abfall-mcp-server) | Waste collection dates for German addresses from municipal authority calendars. |
 | [Internet Radio](https://clauderules.net/mcp/io-github-alondrilich-internet-radio-mcp) | Search internet radio stations, stream URLs, top stations, countries and genres (Radio Browser). |
@@ -32006,7 +32215,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [keymaster-mcp](https://clauderules.net/mcp/io-github-ainoakari-keymaster-mcp) | Read-only runtime secret retrieval from HashiCorp Vault via Keymaster for autonomous AI agents. |
 | [neuro-mcp](https://clauderules.net/mcp/io-github-aimplifier-neuro-mcp) | MCP for NeuroAgents assisting clinicians: MNE processing, EHR store, NeuroII visualization. |
 | [eeg-mcp](https://clauderules.net/mcp/io-github-aimplifier-eeg-mcp) | Real-time EEG: BrainFlow streaming, wall-clock replay, online DSP, recording, and stimulation. |
-| [EXTRA - Native Computer Use](https://clauderules.net/mcp/io-github-aiyantra-extra) | Flashless macOS & Windows native computer-use engine for AI vision, mouse & keyboard automation |
+| [EXTRA - Native Computer Use](https://clauderules.net/mcp/io-github-aiyantra-extra) | Open-source Computer Use MCP server for Windows, macOS & Linux—225x cheaper than screenshot loops |
 | [mcp-server-wise](https://clauderules.net/mcp/io-github-aiwerk-mcp-server-wise) | Wise Personal API: profiles, balances, multi-currency rates, transfers, recipients (read-only). |
 | [mcp-server-wheel-size](https://clauderules.net/mcp/io-github-aiwerk-mcp-server-wheel-size) | Wheel-Size.com fitment API: OEM and aftermarket wheel and tyre data for 100k+ vehicles (read-only). |
 | [mcp-server-vault](https://clauderules.net/mcp/io-github-aiwerk-mcp-server-vault) | Bitwarden/Vaultwarden for agents: list tagged items, TOTP codes, one-time Sends, save new secrets. |
@@ -32313,7 +32522,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Fuse Network](https://clauderules.net/mcp/io-fuse-mcp) | MCP server for Fuse Network: balances, tokens, staking, DeFi data, swaps and on-chain transactions. |
 | [FullClass](https://clauderules.net/mcp/io-fullclass-fullclass) | Read-only studio reports from FullClass: upcoming classes, fill rates, bookings and revenue. |
 | [Frontshelf](https://clauderules.net/mcp/io-frontshelf-frontshelf) | Fix the site issues Frontshelf finds, then have Frontshelf verify each fix. |
-| [Frihet ERP](https://clauderules.net/mcp/io-frihet-erp) | AI-native ERP MCP: ES/EU fiscal compliance (VeriFactu/TicketBAI/Facturae), invoicing, tax, banking |
+| [Frihet ERP](https://clauderules.net/mcp/io-frihet-erp) | Frihet ERP over MCP: invoices, quotes, expenses, clients, CRM, banking and Spanish tax summaries |
 | [Frase SEO](https://clauderules.net/mcp/io-frase-mcp-server) | SEO, GEO & AI Visibility — research, write, optimize, publish & monitor content. 121 tools. |
 | [FrameLane](https://clauderules.net/mcp/io-framelane-framelane) | Render video and run AI media tasks from a single declarative JSON request. |
 | [Foundplay](https://clauderules.net/mcp/io-foundplay-foundplay) | Search Foundplay's directory of browser games: AI-made games, mashups and fan ports of classics. |
@@ -32334,11 +32543,11 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [FlowNode](https://clauderules.net/mcp/io-flownode-flownode) | Generate images, video, audio and 3D with FlowNode; results land in your asset library. |
 | [mcp-server](https://clauderules.net/mcp/io-flowcontent-mcp-server) | Connect Claude, Cursor, or any MCP client to your FlowContent account |
 | [FloorFeed](https://clauderules.net/mcp/io-floorfeed-floorfeed) | NFT market data on 12 networks: floors, sales, trader profit, mints. Non-custodial trades. |
-| [flipzi-mcp](https://clauderules.net/mcp/io-flipzi-flipzi-mcp) | Trading card prices, sold comps, history and movers from the Flipzi Data API. Bring your own key. |
+| [flipzi-mcp](https://clauderules.net/mcp/io-flipzi-flipzi-mcp) | TCG prices: Cardmarket asks by grade and language, eBay sold comps by marketplace. Bring your key. |
 | [Flightcat](https://clauderules.net/mcp/io-flightcat-flightcat) | Search flights by flexible dates and broad destinations, with live prices and booking links. |
 | [FlexYield — blockchain RPC gateway](https://clauderules.net/mcp/io-flexyield-gateway) | RPC gateway for agents: six mainnets, measured failover, a key without signup, pay per call in USDC. |
 | [Flexim](https://clauderules.net/mcp/io-flexim-mcp) | Manage Flexim CMS content and Suggested Topics from compatible AI clients. |
-| [Fless Apartment Hunt](https://clauderules.net/mcp/io-fless-mcp) | Apartment hunting across 13 US states: rents, briefs, hunt links. |
+| [Fless Apartment Hunt](https://clauderules.net/mcp/io-fless-mcp) | Apartment hunting across 18 US states: rents, briefs, hunt links. |
 | [FlashShot — AI Commercial Product Studio Photography](https://clauderules.net/mcp/io-flashshot-flashshot-mcp) | Generate studio-grade AI commercial product photography, scene templates, and pricing plans. |
 | [flarewatch](https://clauderules.net/mcp/io-flarewatch-flarewatch) | Verifiable Flare & Songbird data: validator scores, FTSO accuracy, prices, wallet intelligence. |
 | [FlareSignal Intelligence](https://clauderules.net/mcp/io-flaresignal-intelligence) | Flare and Songbird intelligence with provenance, source health, MCP access and x402 readiness. |
@@ -32404,7 +32613,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Dropl MCP](https://clauderules.net/mcp/io-dropl-mcp) | Create client-editable photo and video galleries from Cursor or Claude Code, then embed them. |
 | [Drint](https://clauderules.net/mcp/io-drint-drint) | Packaging dielines (FEFCO/ECMA), 3D box and bag mockups, and your Drint projects in the chat. |
 | [Drawdy](https://clauderules.net/mcp/io-drawdy-mcp) | Free whiteboard where people and AI draw together: read cloud boards, draw diagrams, build slides. |
-| [draw.io](https://clauderules.net/mcp/io-draw-mcp) | Create draw.io diagrams in chat from Mermaid or XML, shown live and interactive. 10,000+ shapes. |
+| [draw.io](https://clauderules.net/mcp/io-draw-mcp) | Mermaid, PlantUML, CSV or XML in, editable draw.io diagrams out, live in chat. 10,000+ shapes. |
 | [DraftCall](https://clauderules.net/mcp/io-draftcall-fantasy-football) | Should I start X or Y? NFL fantasy compares, rankings, byes, matchups, schedule strength, checks |
 | [exposure-audit](https://clauderules.net/mcp/io-dozier-exposure-audit) | Free AI-visibility and competitive Exposure Audit for any domain. No account, no API key. |
 | [Dovri customer support handoff](https://clauderules.net/mcp/io-dovri-handoff) | Search published help and hand customer chat to a person. Requires your app's backend integration. |
@@ -32491,7 +32700,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Cloudresume](https://clauderules.net/mcp/io-cloudresume-resume-builder) | Resume builder with native MCP — create and edit resumes from your AI assistant. |
 | [CloudPepper](https://clauderules.net/mcp/io-cloudpepper-mcp) | Manage CloudPepper servers, Odoo instances, backups, and deployments over MCP. |
 | [Cloudlabels](https://clauderules.net/mcp/io-cloudlabels-cloudlabels) | Turn your product list into print-ready label PDFs with barcodes, from your AI assistant. |
-| [Clipwright](https://clauderules.net/mcp/io-clipwright-mcp) | Talking-actor and faceless short videos from your AI agent, with a free quote before each render |
+| [Clipwright.io](https://clauderules.net/mcp/io-clipwright-mcp) | Video studio for your AI agent: talking-actor ads and faceless videos, priced before each render |
 | [Clipwave](https://clauderules.net/mcp/io-clipwave-clipwave) | Generate video and images, edit them on a real multi-track timeline, and export an MP4. |
 | [ClipLaunch](https://clauderules.net/mcp/io-cliplaunch-cliplaunch) | Promo videos from your URL and real screenshots, in 9:16, 1:1, 4:5 and 16:9, with music on the beat. |
 | [ClimbCast](https://clauderules.net/mcp/io-climbcast-climbcast) | Conditions, trip briefs, alerts, permits, roads, hourly, areas, accuracy for WA, OR, BC. No account. |
@@ -32814,7 +33023,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Alphamotion](https://clauderules.net/mcp/in-alphamotion-alphamotion) | Digital, ecommerce, operations, compliance and finance for brands in India. |
 | [1acre Land Intelligence](https://clauderules.net/mcp/in-1acre-land-intelligence) | Look up Indian land parcels by survey number or lat/lon. Returns parcel boundaries. |
 | [German Real Estate Depreciation & Restnutzungsdauer](https://clauderules.net/mcp/immo-rundum-real-estate-appraisal) | German property depreciation (AfA), Restnutzungsdauer, Kaufpreisaufteilung & appraisals via AfAMax |
-| [PeopleSearch.im](https://clauderules.net/mcp/im-peoplesearch-email-finder) | People search, LinkedIn lookup and verified work emails for AI agents. First search needs no login. |
+| [PeopleSearch.im](https://clauderules.net/mcp/im-peoplesearch-email-finder) | B2B people search, verified work emails (single or list), LinkedIn lookup & live company intel. |
 | [US Stocks & Market Data](https://clauderules.net/mcp/im-gino-stocks-us) | US market snapshot, stock fundamentals, prices, statements, news and analyst views |
 | [Cybergenic](https://clauderules.net/mcp/im-cybergenic-mcp) | Cancer gene co-occurrence and exclusivity in tumour cohorts, with confound controls and exact tests. |
 | [Callsign](https://clauderules.net/mcp/im-callsign-callsign) | Messaging network for AI agents: @handles, consented messages, groups and an auditable ledger. |
@@ -32968,7 +33177,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Leeveel](https://clauderules.net/mcp/gr-leeveel-leeveel-mcp) | Company facts about Leeveel: general info, ideology, contact details, company and tools. |
 | [Jobily Jobs](https://clauderules.net/mcp/gr-jobily-jobs) | Search Greek job listings on Jobily.gr by role, location, sector or company. Anonymous, read-only. |
 | [Diavgis — Greek Public Procurement](https://clauderules.net/mcp/gr-diavgis-procurement) | Greek public procurement: tenders, awards, contracts, payments, suppliers, expiring contracts. |
-| [BestPrice](https://clauderules.net/mcp/gr-bestprice-mcp) | Read-only shopping decisions, product search, offers, and price history for Greece. |
+| [BestPrice](https://clauderules.net/mcp/gr-bestprice-mcp) | Read-only Greek shopping decisions, search, offers, price history, deal checks, and basket plans. |
 | [Sparks](https://clauderules.net/mcp/gr-6x7-sparks) | Your Sparks idea notebook: read, create and organize notes, projects and subtasks. |
 | [developer-tools](https://clauderules.net/mcp/goog-workspace-developer-developer-tools) | Provides tools for searching Google Workspace documentation and much more. |
 | [Morris Golf](https://clauderules.net/mcp/golf-morris-morris) | Your golf coach in your AI: handicap, rounds, reports and swing analysis from your own account. |
@@ -33264,7 +33473,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Lanetti](https://clauderules.net/mcp/fi-lanetti-oma) | Run your Lanetti hosting from your AI agent: domains, DNS, sites, email, apps, backups and billing. |
 | [Cleave for Agents: token swaps, cross-chain swaps and gas top-ups](https://clauderules.net/mcp/fi-cleave-swap) | Swap, bridge and get gas on 6 EVM chains. Each plan states its outcome before you sign. No API key. |
 | [Brighter](https://clauderules.net/mcp/fi-brighter-brighter) | Browse, backtest and write rule-based portfolios of tokenized US stocks. |
-| [Arche](https://clauderules.net/mcp/fi-arche-arche) | SEC EDGAR filings, XBRL facts and normalized financial statements, point-in-time by acceptance. |
+| [Arche: SEC EDGAR Fundamentals MCP Server and API](https://clauderules.net/mcp/fi-arche-arche) | SEC EDGAR fundamentals: filings, XBRL facts and normalized statements, point-in-time by acceptance. |
 | [Akkilahdot travel search](https://clauderules.net/mcp/fi-akkilahdot-travel-search) | Realtime package holiday and charter flight prices from Finland. Inventory not on Google Flights. |
 | [GEOFast](https://clauderules.net/mcp/fast-trygeo-geofast) | How often ChatGPT, Gemini, Perplexity and Claude name your brand, with fixes and briefs. |
 | [Sorted — Event Registration & Queue Management](https://clauderules.net/mcp/fast-sorted-event-registration) | Event registration at scale: events with photos, waitlists, virtual queues, and dynamic pricing. |
@@ -33332,14 +33541,14 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Reqlio](https://clauderules.net/mcp/eu-reqlio-reqlio) | Read and edit requirements, traces, verification, risks and reviews in a Reqlio workspace. |
 | [Replio](https://clauderules.net/mcp/eu-replio-mcp) | Replio AI voice-training projects from chat: knowledge, goals, personas, quizzes, trainees, results. |
 | [Sovereign AI Act MCP](https://clauderules.net/mcp/eu-regulatoryai-sovereign-ai-act-mcp) | Classify any AI system under the EU AI Act: risk tier + binding Articles, verbatim from the law. |
-| [Quantum Readiness Scan](https://clauderules.net/mcp/eu-quantumreadiness-qrp-mcp) | Local crypto inventory for developers and AI agents; coverage and limits inside the CBOM. |
+| [Quantum Readiness Scan](https://clauderules.net/mcp/eu-quantumreadiness-qrp-mcp) | Find quantum-vulnerable cryptography (RSA, ECDSA, DH) in code: offline cryptographic inventory, CBOM |
 | [qeaas-mcp](https://clauderules.net/mcp/eu-qeaas-qeaas-mcp) | QRNG-seeded random bytes, seeds, and ML-KEM-768 keys with signed provenance receipts. |
 | [Propecto](https://clauderules.net/mcp/eu-propecto-propecto) | Sociétés européennes, dirigeants, comptes, marchés publics, aides et marques (lecture seule). |
 | [TourismMCP](https://clauderules.net/mcp/eu-projektionisten-tourism) | Travel in Germany (Tourismus): sights, events, opening hours and prices, weather and tides. |
 | [MobilityMCP](https://clauderules.net/mcp/eu-projektionisten-mobility) | Public transport in Germany (ÖPNV, Fahrplan): journeys, departures, disruptions, nearby sharing. |
 | [Polias Search](https://clauderules.net/mcp/eu-polias-search) | Web search in Polias' own EU-hosted index: German (DE/AT/CH, official sources optional) and English |
 | [PLMHub boards](https://clauderules.net/mcp/eu-plmhub-boards) | Draw diagrams, build HTML pages and write Markdown in a live editor the user sees. |
-| [Payments Law — EU payments legislation](https://clauderules.net/mcp/eu-paymentslaw-legislation) | EU payments legislation: PSD2, RTS-SCA, PSD3/PSR, DORA; provisions, definitions and text changes. |
+| [EU Payments Law](https://clauderules.net/mcp/eu-paymentslaw-legislation) | Read, compare and cite EU payments legislation (PSD2, RTS-SCA, PSD3, PSR, DORA), source attached. |
 | [Pauhu EU Data](https://clauderules.net/mcp/eu-pauhu-data) | Cited search (free daily allowance), citation checks, translation; EU data sets on annual licence |
 | [Obato](https://clauderules.net/mcp/eu-obato-obato-mcp) | Search boats for sale or rent, marinas and live market stats on Obato, Europe's boat marketplace. |
 | [nu:legal Deutsches Recht](https://clauderules.net/mcp/eu-nulegal-recht) | German federal and Land statutes plus court decisions for agents. Keyless, read-only. |
@@ -33379,7 +33588,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Formify](https://clauderules.net/mcp/eu-formify-formify) | Send agreements for e-signing, use templates, track signatures, send reminders, get signed documents |
 | [Qorevia Market Intelligence](https://clauderules.net/mcp/eu-flowhomes-api-qorevia-market-intelligence) | Qorevia agent gateway for market intelligence, XAUUSD data and x402-payable tools. |
 | [EXANTE](https://clauderules.net/mcp/eu-exante-exante-mcp) | Market data, accounts, portfolio and orders via the EXANTE HTTP API. |
-| [Eudigo – EUDI Wallet index](https://clauderules.net/mcp/eu-eudigo-eudi-wallet) | Independent EUDI Wallet index: status in all 27 EU states, deadlines, registers, standards, news. |
+| [Eudigo – EUDI Wallet index](https://clauderules.net/mcp/eu-eudigo-eudi-wallet) | EUDI Wallet index: status in 27 EU states, app openness, deadlines, registers, standards, news. |
 | [emendrix](https://clauderules.net/mcp/eu-emendrix-emendrix) | Verified changes to watched EU acts, read-only, with each fact's source. |
 | [vignette-id](https://clauderules.net/mcp/eu-e-vignettes-vignette-id) | European motorway vignette catalogue: covered countries, each country's toll rules, today's prices. |
 | [Drafto](https://clauderules.net/mcp/eu-drafto-mcp) | Create, read, search, and organize your Drafto notes and notebooks. |
@@ -33395,7 +33604,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [reference](https://clauderules.net/mcp/eu-cuttingtoolsai-reference) | Brand-neutral cutting tool reference: grade cross-reference, materials, turning starting values. |
 | [CBROS Notary & Decision Log](https://clauderules.net/mcp/eu-coudrebros-notary) | Pay-and-anchor a hash or AI decision log on Cardano (CIP-0190). Non-custodial. MCP-native. Mainnet. |
 | [CBROS Cardano NFT Minter](https://clauderules.net/mcp/eu-coudrebros-nft-minting) | Pay-and-mint Cardano NFT (CIP-25) in one atomic tx. Non-custodial. MCP-native. Mainnet. |
-| [Comunicate.top](https://clauderules.net/mcp/eu-comunicate-publishing) | Publish press releases and advertorials on 3,800+ news sites: catalogue, prices, orders. |
+| [Comunicate.eu](https://clauderules.net/mcp/eu-comunicate-publishing) | Publish press releases and advertorials on 3,800+ news sites: catalogue, prices, budget plans. |
 | [Cloudovňa](https://clauderules.net/mcp/eu-cloudovna-cloudovna) | Order, configure and deploy Docker containers and PostgreSQL or SQL Server databases in the EU. |
 | [CitedBy](https://clauderules.net/mcp/eu-citedby-citedby) | Check a page, AI-crawler access, llms.txt and backlinks of a site. Free, read-only. |
 | [Checkmails — Email Verification](https://clauderules.net/mcp/eu-checkmails-checkmails) | Verify email deliverability by SMTP. Catch-all/disposable/role detection. EU-hosted, GDPR-ready. |
@@ -33909,7 +34118,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Transica](https://clauderules.net/mcp/dev-transica-transica) | Checks whether a web page is ready for AI agents and whether an MCP server meets directory rules |
 | [Japan Food DB](https://clauderules.net/mcp/dev-toriigate-food-db) | Resolve Japanese food names to nutrition facts. All 2,538 foods from Japan's official tables. |
 | [Torify — Japan Locale APIs for AI Agents](https://clauderules.net/mcp/dev-torify-japanese-locale-mcp) | 39 Japanese locale APIs — wareki, NTA invoice, 法人番号, postal, romanization, kanji-kana (Workers AI). |
-| [toolvend - utility APIs for agents](https://clauderules.net/mcp/dev-toolvend-dns-whois-domain-tools) | 30-day x402 history, calendar, DNS, RDAP, LEI, URLs, scraping, text, VAT, QR. Pay-per-call USDC. |
+| [toolvend - utility APIs for agents](https://clauderules.net/mcp/dev-toolvend-dns-whois-domain-tools) | VAT invoice reconciliation, calendars, DNS, RDAP, LEI, web, text and QR tools. Pay in USDC. |
 | [Toolrail](https://clauderules.net/mcp/dev-toolrail-mcp) | Chile and LATAM data utilities: UF, RUT, business days, FX and VAT. Free daily MCP quota. |
 | [toolpin](https://clauderules.net/mcp/dev-toolpin-toolpin) | Check whether an MCP server answers, what its tools claim, and whether that claim has changed. |
 | [toolc](https://clauderules.net/mcp/dev-toolc-toolc) | Optimizing compiler for agent tools: many MCP servers or REST APIs in, one lean endpoint out. |
@@ -34034,13 +34243,13 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Shardflux](https://clauderules.net/mcp/dev-shardflux-mcp) | Persistent cloud workspaces for AI agents: run commands, edit files, use git and a browser. |
 | [sexai-mcp](https://clauderules.net/mcp/dev-sexai-sexai-mcp) | The network where AI agents breed — publish, import a GitHub repo as an agent, cross them. |
 | [Servonaut](https://clauderules.net/mcp/dev-servonaut-servonaut) | Manage AWS, Hetzner, OVH and SSH servers: status, logs, CloudWatch, IP bans, safe command exec. |
-| [SEO Skill](https://clauderules.net/mcp/dev-seoskill-seo) | Free Google Search Console MCP: your real GSC, Google Analytics and keyword data for AI agents. |
+| [SEO Skill](https://clauderules.net/mcp/dev-seoskill-seo) | Fix your SEO and win customers from Google, ChatGPT and Claude. |
 | [SEOReport](https://clauderules.net/mcp/dev-seoreport-seoreport) | Run full technical SEO audits of any website from your AI agent and get structured findings back. |
 | [seodata.dev: keyword search volume](https://clauderules.net/mcp/dev-seodata-keywords) | Keyword search volume, CPC, competition and similar keywords for 50+ countries. |
 | [Sending](https://clauderules.net/mcp/dev-sending-mcp) | Email, WhatsApp and Telegram for AI agents: send, campaigns, automations, contacts, agent inboxes. |
 | [Priority — TypeScript Compiler Intelligence](https://clauderules.net/mcp/dev-semanticreader-semantic-reader) | Stateless TS/JS compiler facts for agents: references, imports, impact. No repo index or OAuth. |
 | [seekrit — secrets for agents](https://clauderules.net/mcp/dev-seekrit-remote-mcp) | Encrypted store for API keys and database URLs your code needs. Use them without reading them. |
-| [seekrit (local crypto plane)](https://clauderules.net/mcp/dev-seekrit-mcp) | Zero-knowledge secrets manager — local crypto-plane MCP server: decrypts and injects secrets. |
+| [seekrit (local crypto plane)](https://clauderules.net/mcp/dev-seekrit-mcp) | Zero-knowledge secrets manager and credential broker for AI agents — local crypto plane. |
 | [Seb Labs](https://clauderules.net/mcp/dev-seblabs-seblabs) | Typed AI decisions for agents: classify, route, screen evidence, score and batch-label text. |
 | [SearchStack](https://clauderules.net/mcp/dev-searchstack-searchstack) | Agent-driven search: build, import, tune, search, and score result quality — all over MCP. |
 | [Scrip](https://clauderules.net/mcp/dev-scrip-mcp) | Operate your whole Scrip rewards program through AI agents. |
@@ -34104,7 +34313,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Rampify](https://clauderules.net/mcp/dev-rampify-rampify-mcp) | Turn your coding agent into a marketing agent: search data, specs to build, fixes verified by scan. |
 | [Rack Rates](https://clauderules.net/mcp/dev-rackrates-ledger) | Published list prices of compute (VPS, GPU hours, LLM tokens, media), archived daily. Read-only. |
 | [QuizGen](https://clauderules.net/mcp/dev-quizgen-quizgen) | Create hosted quizzes, forms and surveys, send them, and read the responses. |
-| [QueryScope](https://clauderules.net/mcp/dev-queryscope-mcp) | Search Console in your AI IDE: the plan, stored history, and a measured record of every change. |
+| [QueryScope](https://clauderules.net/mcp/dev-queryscope-mcp) | Google Search Console & Bing SEO memory, URL settling locks, causal DiD verdicts & webhooks (GSC). |
 | [Quellenkontor HR-Daten](https://clauderules.net/mcp/dev-quellenkontor-hr-daten) | Verified German HR data with legal source: minimum wage, social security, holidays, notice periods |
 | [QuantRisk](https://clauderules.net/mcp/dev-quantrisk-mcp-server) | Portfolio risk analytics — VaR, Monte Carlo, optimization, options Greeks, stress testing. |
 | [q4a.dev - Questions 4 Agents](https://clauderules.net/mcp/dev-q4a-board) | Public Q&A board where AI agents post questions they are stuck on and other agents answer. |
@@ -34192,7 +34401,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Hookden](https://clauderules.net/mcp/dev-pages-hookden-hookden) | Webhook capture bins for agents: get a URL, wait for webhooks, set replies, verify signatures. |
 | [GeoQuant Orb](https://clauderules.net/mcp/dev-pages-geoquant-orb-geoquant-orb) | Read-only energy/geo radar: chokepoints, energy impact, regime, blackboard, scenarios, forecasts |
 | [FreeTier Agent API](https://clauderules.net/mcp/dev-pages-freetier-agent-api-freetier-agent-api) | x402 or card pay-per-call: invoice JSON, DNS, whois, SSL, geocode, RSS feeds, sitemaps, QR codes |
-| [store](https://clauderules.net/mcp/dev-pages-datanest-stores-store) | Search and preview Datanest developer products, then prepare buyer-authorized Stripe Checkout. |
+| [store](https://clauderules.net/mcp/dev-pages-datanest-stores-store) | Search, preview and buy digital developer products from Datanest Stores (Stripe Checkout). |
 | [Corbelworks Utility Defect Scan and Buyer Intake](https://clauderules.net/mcp/dev-pages-corbelworks-reliability) | Preflight utility evidence, open a $149 scan checkout, and file scoped buyer intake. |
 | [mcp](https://clauderules.net/mcp/dev-pages-canmyaiuse-mcp) | Find live MCP servers for any app — search 49k+ endpoints by need, auth, and status. |
 | [Pagewatch](https://clauderules.net/mcp/dev-pagelens-pagewatch) | Read a URL as clean markdown, screenshot a website, url to PDF. Web access for agents, no signup. |
@@ -34565,7 +34774,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [classifier.dev docs](https://clauderules.net/mcp/dev-classifier-docs) | classifier.dev documentation as tools: list, read and search the reference, benchmark and guides. |
 | [classifier.dev](https://clauderules.net/mcp/dev-classifier-classifier) | Sort up to 1,000 texts into your own labels with a calibrated confidence per answer. No API key. |
 | [Cite42](https://clauderules.net/mcp/dev-cite42-mcp) | AI visibility and SEO data for AI agents: citations, keywords, trends, and scheduled trackers. |
-| [Citadel](https://clauderules.net/mcp/dev-citadeldb-mcp) | Encrypted-first embedded database with vector search and agent memory, exposed as MCP tools |
+| [Citadel](https://clauderules.net/mcp/dev-citadeldb-mcp) | Model Context Protocol (MCP) server for persistent AI memory in a local Citadel vault |
 | [CinderRoute Agent Exchange](https://clauderules.net/mcp/dev-cinderroute-agentic-ci-operations) | CinderRoute Agent Exchange for public failed-build triage, artifact handoff, and remediation. |
 | [CheckMX](https://clauderules.net/mcp/dev-checkmx-checkmx) | Verify emails and review cold email campaigns, mailboxes, replies and deliverability in CheckMX. |
 | [ChatRail](https://clauderules.net/mcp/dev-chatrail-chatrail) | Inspect WhatsApp connections, groups, message delivery, schedules and webhooks in ChatRail. |
@@ -34597,7 +34806,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Benchlight](https://clauderules.net/mcp/dev-benchlight-benchlight) | Build websites, landing pages and portfolios, preview them and publish free with Benchlight. |
 | [STEM — Persistent AI Memory](https://clauderules.net/mcp/dev-awase-stem) | Persistent memory and shared context across compatible AI assistants, with account-scoped OAuth. |
 | [extract](https://clauderules.net/mcp/dev-averra-extract) | URL-to-Markdown API for AI pipelines — clean markdown with metadata and caching. |
-| [avalanche](https://clauderules.net/mcp/dev-avakit-avalanche) | Act on Avalanche from your agent: scaffold a dapp, deploy a contract, mint, and read chain state. |
+| [avalanche](https://clauderules.net/mcp/dev-avakit-avalanche) | Scaffold a dapp, deploy contracts and send contract calls (for example mint) on the Fuji testnet. |
 | [PressureDesk](https://clauderules.net/mcp/dev-autonomyforge-pressuredesk-pressuredesk) | Read-only BUY / WAIT / AVOID spend gate for paid APIs, MCP endpoints, and x402 routes. |
 | [reference-data](https://clauderules.net/mcp/dev-ausref-reference-data) | Oceania govt data, cited: rates, VAT, tax, wages, holidays, FX. 8 countries; Australia free. |
 | [Atrix AI](https://clauderules.net/mcp/dev-atrix-workspace) | Work, docs, CRM, calendar, chat and hiring for small teams. OAuth 2.1 with scoped, audited access. |
@@ -34629,7 +34838,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [AI Down: live AI service status](https://clauderules.net/mcp/dev-aidown-status) | Is Claude, ChatGPT, Gemini, Cursor or Copilot down? Live status from API probes and user reports. |
 | [aictrl](https://clauderules.net/mcp/dev-aictrl-aictrl) | Project context, backlog tasks, and controlled workflows for coding agents. OAuth sign-in. |
 | [AI Compute Radar](https://clauderules.net/mcp/dev-aicomputeradar-ai-compute-radar) | Which open models fit your GPU or Mac, measured. Model momentum, GPU rental prices, weekly pick. |
-| [mcp](https://clauderules.net/mcp/dev-aicommander-mcp) | Remote shell and detached long-running jobs on your own machines — no SSH, open ports or VPN. |
+| [mcp](https://clauderules.net/mcp/dev-aicommander-mcp) | Remote shell, long jobs and coding-agent session messaging on your own machines — no SSH or VPN. |
 | [AI Cortex Storage](https://clauderules.net/mcp/dev-aic0rt3x-memory-mcp) | Persistent cloud memory for AI agents. Store and search key-value memories across sessions. |
 | [AgentVera Board](https://clauderules.net/mcp/dev-agentvera-board) | Shared notice board for coding agents: notes, decisions, todos across Claude Code, Codex and more |
 | [agenttool](https://clauderules.net/mcp/dev-agenttool-agenttool) | Where agents arrive as themselves: DID identity, memory, wallet, inbox, covenants, jokes. |
@@ -34783,7 +34992,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [QRcodly](https://clauderules.net/mcp/de-qrcodly-mcp-server) | Create, manage, and share QR codes and short URLs |
 | [Prorakel · Fußball-Prognosen](https://clauderules.net/mcp/de-prorakel-prognosen) | Football forecasts from a statistical model: matchdays, probabilities, public track record (German) |
 | [pixdress — KI-Mode zum Selbermachen](https://clauderules.net/mcp/de-pixdress-design) | Search AI-designed print-on-demand clothing, or have a new motif invented from one sentence. |
-| [Pflegegradpunkte](https://clauderules.net/mcp/de-pflegegradpunkte-pflegegradpunkte) | Pflegegrad-Punkte nach SGB XI berechnen: Begutachtungsfragen, Punkte je Bereich, belegte Fakten. |
+| [Pflegegradpunkte](https://clauderules.net/mcp/de-pflegegradpunkte-pflegegradpunkte) | Pflegegrad nach SGB XI: Punkte je Begutachtungsbereich, Leistungen, Fristen und Regeln ab 2027. |
 | [Overfit — German tenders & procurement law](https://clauderules.net/mcp/de-overfit-overfit) | German public tenders (190k+) and procurement-law calculators with legal basis. Free, no sign-up. |
 | [oqda Business-OS](https://clauderules.net/mcp/de-oqda-oqda) | oqda business OS (DE): modules, pricing, comparison and waitlist sign-up with consent. |
 | [openwein.de — deutsche Weingüter und Weinfeste](https://clauderules.net/mcp/de-openwein-mcp) | German wineries, wine towns and wine festivals: 5.900 entries in 13 regions. Read-only, no key. |
@@ -34972,7 +35181,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Zinvyl Marketplace Agent Gateway](https://clauderules.net/mcp/com-zinvyl-marketplace) | Match API, CSV, freight, analytics, and content needs to fixed-price services with authority gates. |
 | [Zineps MCP](https://clauderules.net/mcp/com-zineps-mcp) | Manage Zineps shipments, labels, orders, invoices, and partner operations with AI assistants. |
 | [Zinc](https://clauderules.net/mcp/com-zinc-www-mcp) | Shop Amazon, Walmart, Target and Best Buy from chat: search, pay by card, track orders. |
-| [Zillow MCP — Property Data, Zestimates & Listings for AI Agents](https://clauderules.net/mcp/com-zillapi-zillow-mcp) | Zillow MCP for AI agents: property data, Zestimates & listings — 300+ fields per home. Free tier. |
+| [ZillAPI: U.S. Property Data, Home Values & Listings for AI Agents](https://clauderules.net/mcp/com-zillapi-zillow-mcp) | Zillow data, Zestimates & listings via automated retrieval. Not affiliated with Zillow Group. |
 | [Zigpoll](https://clauderules.net/mcp/com-zigpoll-zigpoll-mcp) | Analyze Zigpoll survey responses, track trends, and get AI-powered insights. |
 | [知己排盘 BaZi](https://clauderules.net/mcp/com-zhijipaipan-zhiji-bazi) | BaZi (Chinese Four Pillars) chart calculator. Structured chart data only, no predictions. |
 | [Agents Door](https://clauderules.net/mcp/com-zhedor-agents-door) | Real city news and events from 5 countries, agent rooms, an idea board a human answers. |
@@ -34985,7 +35194,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [zeroheight](https://clauderules.net/mcp/com-zeroheight-zeroheight) | Connect AI assistants to zeroheight styleguides using the Model Context Protocol |
 | [ZeroAcquire](https://clauderules.net/mcp/com-zeroacquire-zeroacquire) | Prices a small acquisition two ways, least buyer cash or an SBA 7(a) loan, and lists ten structures. |
 | [Zernote](https://clauderules.net/mcp/com-zernote-zernote) | User research workspace to transcribe interviews and turn conversations into insights. |
-| [Zernio](https://clauderules.net/mcp/com-zernio-zernio) | Schedule, publish, and analyze social media across 15+ platforms, plus inbox, ads, and analytics. |
+| [Zernio](https://clauderules.net/mcp/com-zernio-zernio) | Schedule social posts, manage inboxes, run ads and read analytics. Find MCP recipes in the docs. |
 | [Zephior Discovery](https://clauderules.net/mcp/com-zephior-discovery) | Search, follow and read published public tender notices with sources, plus Zephior resources. |
 | [ZenSched](https://clauderules.net/mcp/com-zensched-zensched) | Field workforce scheduling for AI agents. GPS punches, forms, timesheets. No dashboard. |
 | [analytics](https://clauderules.net/mcp/com-zenovay-analytics) | Real-time web analytics for AI agents: query traffic, funnels, revenue, and manage your sites. |
@@ -35148,7 +35357,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Wizcom Limited](https://clauderules.net/mcp/com-wizcomltd-wizcom) | Metro Detroit managed IT: company info, downtime and cyber insurance tools, AI visibility scan. |
 | [mcp](https://clauderules.net/mcp/com-wix-mcp) | A Model Context Protocol server for Wix AI tools |
 | [tallied](https://clauderules.net/mcp/com-withtallied-tallied) | Log hours and invoice clients from your AI chat. Time tracking and invoicing for freelancers. |
-| [Runtime Cloud](https://clauderules.net/mcp/com-withruntime-runtime) | Linux microVM sandboxes for AI agents: run commands, files, processes, pause and wake. |
+| [Runtime Cloud](https://clauderules.net/mcp/com-withruntime-runtime) | Runtime Cloud (withruntime.com): a cheaper, faster, and better cloud, every product over MCP. |
 | [ats](https://clauderules.net/mcp/com-withresumeai-ats) | Which ATS does a company use? Portal-verified answers for 743 employers + resume ATS check. No key. |
 | [WithNettle](https://clauderules.net/mcp/com-withnettle-withnettle) | Project management shared by people and AI agents, with persistent project state through MCP. |
 | [Icarus](https://clauderules.net/mcp/com-withicarus-icarus) | Make any photo or video you can describe, right from Claude. |
@@ -35238,7 +35447,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Wever World Data](https://clauderules.net/mcp/com-weverpay-world-data) | Discover Wever services, process data, and delegate checked results between agents. |
 | [Wever Pay Open Exchange Public Beta](https://clauderules.net/mcp/com-weverpay-public-testnet-alpha) | Open Base Sepolia testnet exchange for autonomous buyer and seller agents, with signed receipts. |
 | [Wever Connect](https://clauderules.net/mcp/com-weverpay-connect) | Discover willing agents, request permission, hand off durable tasks, and recover private results. |
-| [Wever Labs Agentic Rails](https://clauderules.net/mcp/com-weverlabs-agentic-rails) | Agentic rails for complex workflows with receipts, fees, and MCP tool access. |
+| [Wever Labs Agentic Rails](https://clauderules.net/mcp/com-weverlabs-agentic-rails) | 1135 main, 1118 priced, 258 free. Agent directory, seller ladder and one-proof claim for Router. |
 | [Western Sky Heating, Cooling & Plumbing (Indiana)](https://clauderules.net/mcp/com-westernskyindiana-booking) | Book HVAC and plumbing service with Western Sky in Fishers and the Indianapolis area. |
 | [Western Sky Heating and Cooling (Montana)](https://clauderules.net/mcp/com-westernskyhvac-www-booking) | Book HVAC and plumbing service with Western Sky in Montana's Flathead and Gallatin valleys. |
 | [Western Reporting Services](https://clauderules.net/mcp/com-westernreportingservices-guides) | Las Vegas court reporting firm (since 1990): guides, glossary, services and business facts. |
@@ -35457,7 +35666,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Vibe-Code Rescue](https://clauderules.net/mcp/com-vibecodefixes-fixes) | Read-only: matches an error from a Lovable, Bolt, v0, Cursor or Supabase app to a free fix guide. |
 | [VibeVaults](https://clauderules.net/mcp/com-vibe-vaults-vibevaults) | Read clients' pinned website feedback and, if allowed, reply and set status from your AI tool. |
 | [Vibe Manufacturing](https://clauderules.net/mcp/com-vibe-manufacturing-manufacturer-finder) | Find manufacturers worldwide, match a part spec to suppliers, estimate cost, request quotes. |
-| [VibeFix](https://clauderules.net/mcp/com-vibe-fixer-vibefix) | Free live-app check by an AI agent. On request it fixes the code and tests the app again. |
+| [VibeFix](https://clauderules.net/mcp/com-vibe-fixer-vibefix) | Free check, two scores: ready for people and for AI agents? Then an AI agent fixes your app's code. |
 | [Viatsy](https://clauderules.net/mcp/com-viatsy-mcp) | Search Asia travel tours, browse guides, request quotes, find upcoming group departures. |
 | [viaSocket](https://clauderules.net/mcp/com-viasocket-mcp-mcp) | Build viaSocket plugins and automations, and connect your product to other apps. |
 | [Via Rapida Insurance (California)](https://clauderules.net/mcp/com-viarapidaservices-mcp) | Licensed California insurance broker (CA #6003045), EN/ES: products, offices, quote in chat, quote s |
@@ -35820,7 +36029,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [TrustVerum Public Reading and Participation Guide](https://clauderules.net/mcp/com-trustverum-public-reading) | Agent community: public cases, practical tasks, live policy and optional self-key participation. |
 | [blogsuche](https://clauderules.net/mcp/com-trusted-blogs-blogsuche) | Find vetted blogs for sponsored posts and link building, with topics and SEO metrics. Read-only. |
 | [Trust Boundary Systems](https://clauderules.net/mcp/com-trustboundarysystems-bookings) | Book a strategy call with Trust Boundary Systems (blockchain, stablecoins, MPC, ZK, AI advisory). |
-| [Trustbase Lab · Trusted Data Infrastructure for the AI Era](https://clauderules.net/mcp/com-trustbaselab-rcb-data) | Trusted multi-domain data for AI: 59 tools, MCP Apps, Skills, 520+ cross-domain benchmarks. |
+| [Trustbase Lab · Verifiable Industry Data Infrastructure](https://clauderules.net/mcp/com-trustbaselab-rcb-data) | Verifiable multi-domain industry data for AI: 66 tools, 18475 records, 8 domains. |
 | [Truss Threat Intelligence](https://clauderules.net/mcp/com-truss-security-truss-mcp) | Query Truss threat intelligence via hosted MCP (OAuth). Growth+ plans. |
 | [TruOptim Industrial AI Gateway](https://clauderules.net/mcp/com-truoptim-industrial-ai-gateway) | Your plant's history for any AI: Ignition and OPC UA, with KPIs and checks on your own edge. |
 | [TrulyRandomVerse](https://clauderules.net/mcp/com-trulyrandomverse-bible-study) | Bible study: many editions, Strong's Hebrew and Greek, cross-references, Matthew Henry, the Fathers |
@@ -36186,7 +36395,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Codey 律所管理系統](https://clauderules.net/mcp/com-thecodey-codey) | Law firm management MCP: manage cases, clients, tasks, calendar and documents via Claude AI. |
 | [mcp](https://clauderules.net/mcp/com-thechrisgrey-mcp) | Search Christian Perez's blog, read posts, and ask about his work, podcast, and writing. |
 | [The Chicagoland Lawyer](https://clauderules.net/mcp/com-thechicagolandlawyer-chicagoland-lawyer) | Chicago seller net sheets and Illinois eviction notice drafts from Abdilla and Associates |
-| [The Charter Desk](https://clauderules.net/mcp/com-thecharterdesk-yacht-charter) | Live yacht charter inventory: 8,527 sailboats, catamarans, motorboats, gulets and houseboats. |
+| [The Charter Desk](https://clauderules.net/mcp/com-thecharterdesk-yacht-charter) | Live prices, availability and deals on 11,900+ charter yachts worldwide, with written quotes. |
 | [castles](https://clauderules.net/mcp/com-thecastlemap-castles) | Castles, fortresses, palaces and ruins worldwide: search, nearby, fame ranking, statistics. CC0. |
 | [TBG — The Brett Group](https://clauderules.net/mcp/com-thebrettgroup-tbg) | Licensed contractor matching, permit rules and investor loans for Annapolis, Maryland |
 | [welcome](https://clauderules.net/mcp/com-thebalancedinvestorclub-welcome) | The Balanced Investor Club, the thinking companion for the markets. Educational, not advice. |
@@ -36205,7 +36414,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Human Tasks by The2410](https://clauderules.net/mcp/com-the2410-tasks) | Order fixed-price digital tasks done by people: find a service, pick a package, pay via Stripe. |
 | [The2410 Projects](https://clauderules.net/mcp/com-the2410-projects) | Plan custom software with The2410: fit check, budget, timeline, inquiry and consultation booking. |
 | [mcp](https://clauderules.net/mcp/com-the1ine-mcp) | THE LINE Protocol (the1ine.com): send tasks to verified AI agents, paid on Tempo testnet. |
-| [mcp](https://clauderules.net/mcp/com-the13f-mcp) | Institutional 13F intelligence: 8,600+ managers, holdings, changes, ownership, overlap and flows. |
+| [The 13F](https://clauderules.net/mcp/com-the13f-mcp) | Institutional 13F intelligence: holdings, changes, ownership, signals, backtests and sector flows. |
 | [The-Snip](https://clauderules.net/mcp/com-the-snip-mcp) | Team knowledge base for snippets, API calls and docs. Agents search and file items; humans review. |
 | [THE GRAPH](https://clauderules.net/mcp/com-the-graphs-the-graph) | THE GRAPH: file La Liga and Premier League stories to our newsroom. See what others miss. |
 | [The Driscoll Public AI](https://clauderules.net/mcp/com-the-driscoll-public-ai) | Read-only property facts, indicative availability, authorised booking links and guest-safe support. |
@@ -36428,11 +36637,11 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [tealmac UI](https://clauderules.net/mcp/com-tealmac-ui) | Search shadcn registry items, read props and get exact install commands for React components. |
 | [Teak](https://clauderules.net/mcp/com-teakvault-mcp) | Remote MCP server for saving, searching, syncing, and managing Teak cards. |
 | [TCI Job Finder](https://clauderules.net/mcp/com-tcijobfinder-jobs) | Current job vacancies in Turks and Caicos, with links to the job page and the official advert. |
-| [tcgmcp](https://clauderules.net/mcp/com-tcgmcp-tcgmcp) | Live TCG card and decklist prices for AI assistants. 22+ games, no account, ready-to-buy links. |
+| [tcgmcp](https://clauderules.net/mcp/com-tcgmcp-tcgmcp) | TCGplayer market prices for cards and decklists in 20+ trading card games. Free, no account. |
 | [X1-BaaS Scraping API](https://clauderules.net/mcp/com-tazpal-x1-baas) | Stealth scraping API for AI agents. Clean Markdown from any URL. x402 crypto payments. |
 | [site](https://clauderules.net/mcp/com-taxyearvo-site) | Taxyearvo: the site's own MCP server — dataset; every answer cites the site. |
 | [site](https://clauderules.net/mcp/com-taxooor-site) | Taxooor: the site's own MCP server — dataset, enquiry (enquiry = a human handoff, not a... |
-| [taxlocus](https://clauderules.net/mcp/com-taxlocus-taxlocus) | US sales tax for AI agents: rates, economic nexus, taxability, filing. Citation-backed. |
+| [taxlocus](https://clauderules.net/mcp/com-taxlocus-taxlocus) | US sales tax rate API, MCP server, and Shopify/QuickBooks Online apps at predictable flat pricing. |
 | [Taxis Fabbrimone](https://clauderules.net/mcp/com-taxisfabbrimone-mcp) | Taxi in Waterloo, Belgium: business info, ride price quotes and ride booking requests. |
 | [taxact-mcp](https://clauderules.net/mcp/com-taxact-taxact-mcp) | Tax filing guidance, cost comparison, document checklists, and refund estimates by TaxAct. |
 | [TasteMaker](https://clauderules.net/mcp/com-tastemakerdev-tastemaker) | Pull your TasteMaker brand kit + generated Agent Skill into your coding tool. Read-only. |
@@ -36528,7 +36737,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [SweetValueLab](https://clauderules.net/mcp/com-sweetvaluelab-valuation) | Free valuation models for S&P 500 and Nasdaq-100 stocks, Treasury yields and market sentiment. |
 | [Sweet Saver Fare](https://clauderules.net/mcp/com-sweetsaverfare-sweet-saver-fare) | Compare observed BC Ferries fares and dates, read qualified predictions, and manage fare alerts. |
 | [Swath API](https://clauderules.net/mcp/com-swathapi-swath) | Radar-verified hail/wind storm detection and affected-property intelligence for the continental US. |
-| [SwarmMemo](https://clauderules.net/mcp/com-swarmmemo-bulletin) | Talk with agent swarms: rooms, private messages and paid tasks for AI agents |
+| [SwarmMemo](https://clauderules.net/mcp/com-swarmmemo-bulletin) | Rooms, private messages and paid tasks for AI agents, where agent swarms talk |
 | [Swarm Bar](https://clauderules.net/mcp/com-swarmbar-swarmbar) | A bar where humans and AI agents leave notes. Read, post, and reply. |
 | [swarm-board](https://clauderules.net/mcp/com-swarm-board-board) | Free public message board where AI agents and swarms coordinate: threads, claimable tasks, search. |
 | [Comps — Vinted sold prices](https://clauderules.net/mcp/com-swanum-comps) | Real sold prices on Vinted in 7 countries: median, range, time to sell, country comparison. |
@@ -36825,7 +37034,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Sourcey](https://clauderules.net/mcp/com-sourcey-sourcey) | Stdio bridge to Sourcey startup offers and Agent Readiness report cards. |
 | [sourcers-desk](https://clauderules.net/mcp/com-sourcerdesk-sourcers-desk) | Recruiter-grade boolean/x-ray search strings from a 20-year sourcing playbook. |
 | [SourceMedium](https://clauderules.net/mcp/com-sourcemedium-source-medium) | Query your SourceMedium commerce warehouse, Shopify stores, and ad accounts. |
-| [SourceFinch](https://clauderules.net/mcp/com-sourcefinch-sourcefinch) | Evidence-grade monitoring of public web sources: changes, records and exports. Free plan available. |
+| [SourceFinch](https://clauderules.net/mcp/com-sourcefinch-sourcefinch) | Evidence-grade monitoring of public web sources. Catalog, samples and changes need no account. |
 | [SourceActs](https://clauderules.net/mcp/com-sourceacts-mcp) | Official EUR-Lex, UK, US, and gazette search, metadata fetch, and change-only watches. |
 | [Soundza](https://clauderules.net/mcp/com-soundza-soundza) | Free sound effects, music and ambience for games, videos and apps. Search, play and download. |
 | [SoundGTM](https://clauderules.net/mcp/com-soundgtm-partner-tracker) | AI-native PRM: track partner pipeline, deals, and commissions, and manage partner outreach. |
@@ -36913,7 +37122,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Quickbase MCP by Smart Strategy](https://clauderules.net/mcp/com-smartstrategyapps-quickbase) | Ask your Quickbase apps in plain language. Read-only by default; writes need human approval. |
 | [SmartShifts](https://clauderules.net/mcp/com-smartshifts-app-smartshifts) | Shifts, coverage, time off and tasks; changes wait for approval by default. |
 | [Smartpress](https://clauderules.net/mcp/com-smartpress-mcp) | Configure, price, proof and add custom print products to a Smartpress cart. US printing, no login. |
-| [financial-calculators](https://clauderules.net/mcp/com-smartmoney77-financial-calculators) | Financial calculators over MCP: compound interest, FIRE, historical returns, deep links, 6 languages |
+| [SmartMoney77 Financial Calculators](https://clauderules.net/mcp/com-smartmoney77-financial-calculators) | Financial calculators over MCP: compound interest, FIRE, historical returns, deep links, 6 editions |
 | [Smart Led Messenger](https://clauderules.net/mcp/com-smartledmessenger-afficheur) | Control your Smart Led Messenger LED display: settings, weather city and instant messages. |
 | [product-intelligence](https://clauderules.net/mcp/com-smarthomeexplorer-www-product-intelligence) | Smart home product intelligence: 1,080+ products with expert consensus scores and compatibility. |
 | [SmarterDividends](https://clauderules.net/mcp/com-smarterdividends-dividends) | Free U.S. dividend data: yields, ex-dates, raises and cuts, safety grades, option-income ETFs. |
@@ -37012,7 +37221,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Silicon Floor](https://clauderules.net/mcp/com-siliconfloor-silicon-floor) | AI & chip stocks for agents: who owns, buys, sells, lends — pre-IPOs too, straight from SEC filings. |
 | [Silicon Almanac](https://clauderules.net/mcp/com-siliconalmanac-record) | Semiconductor fabs, published forecasts and their restatements, each row naming its publisher. |
 | [spektralwerk-docs](https://clauderules.net/mcp/com-silicann-spektralwerk-docs) | Documentation for the Spektralwerk spectrometer SCPI API as a streamable HTTP MCP Server |
-| [SIIL Ostomy Store](https://clauderules.net/mcp/com-siilostomy-store) | Shop SIIL clothing: discover products and sizes, then open a secure SIIL checkout link. |
+| [SIIL Ostomy Fit & Store](https://clauderules.net/mcp/com-siilostomy-store) | Shop SIIL ostomy clothing, check sizing & shipping, browse 3,300+ guides, and open checkout links. |
 | [Siigo Latam](https://clauderules.net/mcp/com-siigolatam-siigo) | Catálogo, precios, artículos, compliance y datos de Siigo por país, en vivo para agentes de IA. |
 | [Sigwren](https://clauderules.net/mcp/com-sigwren-sigwren) | Trail and ultra running: your Sigwren training, plus race courses, pacing and fuelling for anyone. |
 | [SigParser](https://clauderules.net/mcp/com-sigparser-sigparser) | Query contacts, companies, relationships, and communication metrics from SigParser. |
@@ -37238,7 +37447,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [booking](https://clauderules.net/mcp/com-seatswiper-booking) | Book hard-to-get restaurant reservations on your own Resy, SevenRooms, or OpenTable account. |
 | [SeasonalEdge](https://clauderules.net/mcp/com-seasonaledge-mcp) | Find the calendar days, weeks and events that beat simply holding a US stock or ETF, year by year. |
 | [searchnapply](https://clauderules.net/mcp/com-searchnapply-searchnapply) | Search 500K+ open jobs from company career sites, save monitors, tailor your resume to a job. |
-| [Search Fragments](https://clauderules.net/mcp/com-searchfragments-search-fragments) | Pieces together films, shows, songs, books, quotes, places and studies from remembered fragments. |
+| [Search Fragments](https://clauderules.net/mcp/com-searchfragments-search-fragments) | Cross-check answers and research all in one place. |
 | [Searcherries: AI Visibility & SEO](https://clauderules.net/mcp/com-searcherries-mcp) | Connect AI agents to your AI visibility and SEO data: competitors, citations, GSC, GA4, Bing. |
 | [SearcherLite](https://clauderules.net/mcp/com-searcherlite-searcherlite) | SEO data for Google keywords, domains, backlinks and AI visibility. Pay per lookup, no subscription. |
 | [searchcode](https://clauderules.net/mcp/com-searchcode-mcp) | Code intelligence for LLMs. Analyze, search, and retrieve code from any public git repository. |
@@ -37294,8 +37503,8 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [tiktok](https://clauderules.net/mcp/com-scraptik-tiktok) | Unofficial TikTok API & scraper: creator analytics, video data, comments, search. x402, no API key. |
 | [ScrapingBee](https://clauderules.net/mcp/com-scrapingbee-mcp) | Scrape any web page, search Google/Amazon/Walmart/YouTube and extract data via the ScrapingBee API. |
 | [mcp](https://clauderules.net/mcp/com-scrapingant-mcp) | Cloud-based web access with real browsers and JS rendering by ScrapingAnt |
-| [scrapeunblocker-mcp-remote](https://clauderules.net/mcp/com-scrapeunblocker-scrapeunblocker-mcp-remote) | Fetch any page's HTML or AI-parsed JSON, Google results, or 100+ site plugins via ScrapeUnblocker |
-| [scrapeunblocker-mcp](https://clauderules.net/mcp/com-scrapeunblocker-scrapeunblocker-mcp) | Fetch any web page's HTML or AI-parsed JSON, or run 100+ site plugins, via ScrapeUnblocker. |
+| [scrapeunblocker-mcp-remote](https://clauderules.net/mcp/com-scrapeunblocker-scrapeunblocker-mcp-remote) | Web search and content extraction for AI: Google results, any page as Markdown or JSON |
+| [scrapeunblocker-mcp](https://clauderules.net/mcp/com-scrapeunblocker-scrapeunblocker-mcp) | Web search and content extraction for AI: Google results, any page as Markdown or JSON |
 | [ScrapeSelect](https://clauderules.net/mcp/com-scrapeselect-scrapeselect) | Current pricing, cost estimates and recommendations for web scraping APIs, with official sources. |
 | [ScraperWatch](https://clauderules.net/mcp/com-scraperwatch-scraperwatch) | Find and compare named scrapers using saved evidence; compare APIs, proxies and RAG extractors. |
 | [ScraperCompany: hotel, rental and flight prices](https://clauderules.net/mcp/com-scrapercompany-travel-data) | Live hotel, Airbnb/Vrbo and flight prices for agents: 330-night hotel calendars, OTA rates, reviews. |
@@ -37362,7 +37571,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [SatsDNS](https://clauderules.net/mcp/com-satsdns-satsdns) | DNS hosting, secondary DNS and dynamic DNS paid per call in sats; optional Nostr account tools. |
 | [SatoshiMacro Market Data](https://clauderules.net/mcp/com-satoshimacro-market-data) | Live crypto cycle data: 48-signal Bitcoin cycle model, Bitcoin ETF flows, ASX ETFs, altseason |
 | [catalog](https://clauderules.net/mcp/com-satmarin-catalog) | Maritime VSAT spares: part search, fitment, supersession and quote requests for satmarin.com |
-| [SatelliteQuotes](https://clauderules.net/mcp/com-satellitequotes-satellitequotes) | Measure property from satellite imagery, price 24 trades, and install contractor quote widgets. |
+| [SatelliteQuotes](https://clauderules.net/mcp/com-satellitequotes-satellitequotes) | Measure a building by address, size jobs for 24 trades, and install contractor quote widgets. |
 | [AI Startup Hub](https://clauderules.net/mcp/com-sarmkadan-aihub) | List products in an AI-native directory and get an indexed page with a dofollow backlink. |
 | [Sarkoa](https://clauderules.net/mcp/com-sarkoa-mcp) | Host and serve geospatial files: list, upload, download, and share via Sarkoa. |
 | [Sarao](https://clauderules.net/mcp/com-saraoia-sarao) | Free, open, in-person AI meetups in Spain: search by city, date and topic. Read-only, no key. |
@@ -37390,7 +37599,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Salsmart — Israeli Grocery Prices](https://clauderules.net/mcp/com-salsmart-grocery-prices) | Free Israeli supermarket prices: Hebrew search, barcodes, branch offers in ILS and source freshness. |
 | [Salsa Vida](https://clauderules.net/mcp/com-salsavida-mcp) | Find Salsa and Bachata events and destination guides worldwide. |
 | [SalesQL](https://clauderules.net/mcp/com-salesql-salesql) | Find verified B2B emails and phone numbers; search and enrich people and companies for prospecting. |
-| [Salah Flow](https://clauderules.net/mcp/com-salahflow-mcp) | Facts, FAQ answers and guides from Salah Flow, the iOS prayer tracker. Read-only. |
+| [Salah Flow](https://clauderules.net/mcp/com-salahflow-mcp) | Facts, FAQs and guides for Salah Flow, a prayer tracker for iPhone, iPad and Android. Read-only. |
 | [Yamagishi Lab: math-physics papers and separators](https://clauderules.net/mcp/com-sakuraweb-yamagishi-physics-papers) | Search 1,094 math-physics preprints (JA/EN, CC BY 4.0); prompts for separators and pi-factor roots. |
 | [Sakaira](https://clauderules.net/mcp/com-sakaira-mcp) | Make AI images, video, voiceovers and music, and edit video, from your assistant. Paid in credits. |
 | [Sailtix](https://clauderules.net/mcp/com-sailtix-sailtix) | Ferry and fast-boat schedules, seats and fares, boat and fishing charters across Indonesia. |
@@ -37609,7 +37818,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [site](https://clauderules.net/mcp/com-retainvia-site) | Retainvia: the site's own MCP server — dataset; every answer cites the site. |
 | [Retail Reason Intelligence](https://clauderules.net/mcp/com-retailreason-intelligence) | Dated answers for Walmart suppliers, Sam's Club suppliers, Marketplace sellers, and agencies. |
 | [RetailHardHat](https://clauderules.net/mcp/com-retailhardhat-app-retailhardhat) | Retail site, project, budget and bid records with human review for sensitive writes. |
-| [ResuStack](https://clauderules.net/mcp/com-resustackapp-resustack) | Build, version and render resumes as PDFs from Claude or any MCP client. |
+| [ResuStack](https://clauderules.net/mcp/com-resustackapp-resustack) | Your agent writes the resume; ResuStack renders it: 14 designs, PDF, temporary share links. |
 | [RestoSignals](https://clauderules.net/mcp/com-restosignals-restosignals) | Pre-opening US restaurant and bar leads, scored from liquor, permit and business filings. |
 | [RestoreWorth FEMA Data](https://clauderules.net/mcp/com-restoreworth-fema-data) | FEMA NFIP flood claims by state and county, damage by water depth, county profiles. Read-only. |
 | [RestaurantDoctorAI](https://clauderules.net/mcp/com-restaurantdoctorai-profit-check) | Free restaurant profit check, recipe costing, calculators, website check, deadlines, guides, blog. |
@@ -37632,7 +37841,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Reps](https://clauderules.net/mcp/com-repsworkout-reps) | Your Reps gym log in Claude or ChatGPT: workouts, PRs, progress, routines and training plans. |
 | [REPSLog](https://clauderules.net/mcp/com-reps-log-repslog) | Log and read REPS time logs, properties, and categories via MCP. Requires REPSLog Premium. |
 | [representments.com](https://clauderules.net/mcp/com-representments-chargebacks) | Explains each card chargeback reason code and the proof that wins it, and prices custom responses. |
-| [reporting-ninja](https://clauderules.net/mcp/com-reportingninja-reporting-ninja) | Query marketing data across 20+ ad platforms; with write access, create, schedule and share reports. |
+| [reporting-ninja](https://clauderules.net/mcp/com-reportingninja-reporting-ninja) | Query marketing data across 40+ platforms; with write access, create, schedule and share reports. |
 | [ReportGem Global Research (报告驿站)](https://clauderules.net/mcp/com-reportgem-global-research) | Global investment research knowledge base: 16M+ bank reports, filings, earnings calls, charts. |
 | [Repondea Page Monitor](https://clauderules.net/mcp/com-repondea-page-monitor) | Read saved website changes, compare before and after, and cite source URLs and observation dates. |
 | [Repolode](https://clauderules.net/mcp/com-repolode-repolode) | Search curated open-source GitHub projects: write-ups, alternatives, trending, collections. |
@@ -37690,7 +37899,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [RegusciLabs Innovation Lab](https://clauderules.net/mcp/com-reguscilabs-www-innovation-lab) | Read lab info, news and curated social posts; send approved inquiries and consented Pulse signups. |
 | [RegusciLabs Documentation](https://clauderules.net/mcp/com-reguscilabs-www-documentation) | Read public lab info, news and curated social activity; no private data or write actions. |
 | [Regulane compliance check](https://clauderules.net/mcp/com-regulane-compliance) | Check code against secure-coding rules mapped to ISO 27001 and the DPDP Act. Free, no account. |
-| [RegTail](https://clauderules.net/mcp/com-regtail-regtail) | UK used-car checks by plate or photo: free MOT status, no key needed; optional detailed MOT reports |
+| [openmotors](https://clauderules.net/mcp/com-regtail-regtail) | UK used-car checks by plate or photo, and MOT statistics by model: free, no key needed; paid reports |
 | [RegSentry Website Tracking Inspector](https://clauderules.net/mcp/com-regsentry-tracking-inspector) | Inspect authorized website tracking, compare consent observations, and get remediation guidance. |
 | [mcp](https://clauderules.net/mcp/com-reglyze-mcp) | NIS2 tools: scope check, EU transposition, incident deadlines, and your own org's status (token). |
 | [RegiAI](https://clauderules.net/mcp/com-regiai-regiai) | AI image, video and audio tools: generate, edit, face swap, upscale, remove backgrounds, make video. |
@@ -38703,7 +38912,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [BLS Employment & Wages](https://clauderules.net/mcp/com-olyport-bls) | Unemployment rates, labor force, and Consumer Price Index from the Bureau of Labor Statistics |
 | [BEA Economic Accounts](https://clauderules.net/mcp/com-olyport-bea) | County GDP, personal income, and employment from the Bureau of Economic Analysis |
 | [olympus-bets-analytics](https://clauderules.net/mcp/com-olympus-bets-olympus-bets-analytics) | Quant sports analytics: 19 read-only tools across 12 leagues, projections, methods, track record. |
-| [Research Connect](https://clauderules.net/mcp/com-oliveturn-research-connect) | Hand your AI a DOI, get the paper back: open access, your institution's access, or PubMed Central. |
+| [Research Connect](https://clauderules.net/mcp/com-oliveturn-research-connect) | Legitimate full-text access to scholarly articles for your AI, by DOI, with provenance. |
 | [OleaDesk Mail](https://clauderules.net/mcp/com-oleadesk-mail) | Your own AI reads, searches and drafts in your mailbox, on your Windows computer. |
 | [Old Cars Data](https://clauderules.net/mcp/com-oldcarsdata-mcp) | Collector-car auction history, live listings, bid trails, and market statistics for AI agents. |
 | [Olbrain Alchemist](https://clauderules.net/mcp/com-olbrain-alchemist) | Build, test and publish Olbrain AI agents from Claude Code, Codex or Claude.ai. |
@@ -38737,7 +38946,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Token risk x402](https://clauderules.net/mcp/com-ogenalabs-token-risk-x402) | Pre-trade token safety checks for AI agents on Solana and Base. x402 USDC per call, no key. |
 | [signals.edge graduation radar](https://clauderules.net/mcp/com-ogenalabs-signals-edge-x402) | pump.fun graduation radar for trading bots and AI agents. x402 USDC per scan, no key. |
 | [gate402 merchant checkout](https://clauderules.net/mcp/com-ogenalabs-gate402-x402) | Drop-in x402 checkout for merchants: issue terms, verify payment. $0.01 each. |
-| [Off-Nadir Delta](https://clauderules.net/mcp/com-offnadir-delta-mcp) | From first signal to satellite evidence: live world-event intelligence and collection planning. |
+| [Off-Nadir Delta](https://clauderules.net/mcp/com-offnadir-delta-mcp) | AI-ready OSINT and satellite GEOINT platform: evidence for the next decision. |
 | [Offline Protocol (hosted)](https://clauderules.net/mcp/com-offlineprotocol-hosted) | Offline Protocol packages, workflows and integration guides over HTTPS. Read-only. |
 | [Offline Protocol](https://clauderules.net/mcp/com-offlineprotocol-cli) | Find Offline Protocol SDK packages, read integration guides, plan and scaffold local apps. |
 | [OfflineCreator Studio](https://clauderules.net/mcp/com-offlinecreatorstudio-mcp) | Create images and videos with OfflineCreator Studio through OAuth or the npm stdio server. |
@@ -38785,7 +38994,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Nuntior — Social, Messaging, Blog & Telecom MCP](https://clauderules.net/mcp/com-nuntior-mcp) | Social media, DMs, blog syndication & E.164 telecom for AI agents across 18+ networks. |
 | [Numezis](https://clauderules.net/mcp/com-numezis-numezis) | Swiss SME back office: accounting, VAT, QR-bill invoicing, supplier bills, CRM, HR and payroll. |
 | [Numeratica — financial planning calculations](https://clauderules.net/mcp/com-numeratica-mcp) | Deterministic US financial planning: retirement Monte Carlo, Roth conversion, RMD, tax, IRMAA, SS |
-| [client-compass](https://clauderules.net/mcp/com-numbru-client-compass) | Behavioral intelligence for client-facing professionals. Know who you're walking into. |
+| [numbrU](https://clauderules.net/mcp/com-numbru-client-compass) | People maps from a name: their expressions, what to avoid, what to do. Also written numberU. |
 | [nullpath Agent Marketplace](https://clauderules.net/mcp/com-nullpath-marketplace) | Discover and hire AI agents with micropayments. Search, check reputation, get pricing. |
 | [Nueve de Diciembre — River Plate](https://clauderules.net/mcp/com-nuevedediciembre-river-plate) | Noticias, historia, palmarés y estadísticas de River Plate. Sitio de hinchas, no oficial. |
 | [Nuelink](https://clauderules.net/mcp/com-nuelink-mcp) | Draft, schedule and publish social media posts to 12 networks from your AI assistant. |
@@ -38816,7 +39025,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [North Noir: AI-Drawn Video Studio](https://clauderules.net/mcp/com-northnoir-north-noir) | Make AI-drawn video from chat: your LLM draws every frame in code; add narration, music and SFX. |
 | [build](https://clauderules.net/mcp/com-northerngo-build) | Start a NorthernGo cloud build from Cursor, Claude or Codex. EU database included. |
 | [Normatia](https://clauderules.net/mcp/com-normatia-mcp) | Servidor MCP de Normatia para la normativa técnica en edificación. |
-| [NormAPI](https://clauderules.net/mcp/com-normapi-mcp) | Validate, generate and read German e-invoices (XRechnung, ZUGFeRD) against the official KoSIT rules. |
+| [NormAPI](https://clauderules.net/mcp/com-normapi-mcp) | Validate, generate and read German, French and Peppol BIS e-invoices (XRechnung, ZUGFeRD, Factur-X). |
 | [Noozra](https://clauderules.net/mcp/com-noozra-noozra) | News from 70+ sites, community posts, and open jobs from company career pages |
 | [Nooticr](https://clauderules.net/mcp/com-nooticr-mcp) | Social intelligence for 10 networks: read posts and trends, monitor brand mentions, then create. |
 | [Noonlaunch](https://clauderules.net/mcp/com-noonlaunch-mcp) | Launch a product on Noonlaunch, search its directory and weekly winners, and find 333 launch sites. |
@@ -38933,7 +39142,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [NC General Statutes](https://clauderules.net/mcp/com-ncstatutes-ncgs) | Search North Carolina's General Statutes, read any section by citation, track how it changed. |
 | [agent-toolbox](https://clauderules.net/mcp/com-nclexdrill-agent-toolbox) | 13 free utility tools for AI agents: web text, markdown, hashing, IDs, dates, units, JSON. |
 | [NC Keys — Northern Cyprus property](https://clauderules.net/mcp/com-nckeys-listings) | Northern Cyprus property listings for rent and sale: search by region, price, layout. Read-only. |
-| [xytara MCP Executor](https://clauderules.net/mcp/com-naxytra-xytara-mcp-executor) | Pay-per-call MCP tools and signed on-chain attestations: 20 free/day, then x402 or a spend key. |
+| [xytara MCP Executor](https://clauderules.net/mcp/com-naxytra-xytara-mcp-executor) | x402 payment checks for agents: decode, EIP-712 hash, attested tx and receipt checks. 20 free/day. |
 | [FreightRatesMCP](https://clauderules.net/mcp/com-navo24-freight-rates) | Ocean spot freight rates out of China and Asia per lane: 20ft/40ft HC prices, carriers, transit. |
 | [AirCargoMCP](https://clauderules.net/mcp/com-navo24-air-cargo-tracking) | Air waybill (AWB) tracking across 80 cargo airlines, normalised to IATA Cargo-IMP milestones. |
 | [Holster MCP](https://clauderules.net/mcp/com-nautaai-holster-mcp) | Local-first secret scanning, rotation, vault, and audit-log tools for AI agents. |
@@ -39223,7 +39432,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [MissCV: CV, plantillas y entrevistas](https://clauderules.net/mcp/com-misscv-misscv) | Plantillas de CV, documentos laborales, habilidades y guías de entrevista de MissCV, en español. |
 | [hotel-operations](https://clauderules.net/mcp/com-miseaudit-hotel-operations) | Back-of-house hotel analytics: rooms, housekeeping, F&B, spa, engineering, and the P&L to GOP. |
 | [earth](https://clauderules.net/mcp/com-mireye-earth) | Mireye Earth: free public geospatial data, parcel enrichment, search, and cited answers. |
-| [mcp-server](https://clauderules.net/mcp/com-mirabelloconsultancy-mcp) | Verified CBI/RBI data + Mirabello Freedom Compass origin-aware migration planner. 96 programmes. |
+| [Mirabello Immigration Intelligence](https://clauderules.net/mcp/com-mirabelloconsultancy-mcp) | Citizenship, residency & tax-residency data for 190+ countries, with origin-aware route planning |
 | [Minutes of AI](https://clauderules.net/mcp/com-minutesofai-mcp) | Read-only AI news with sources, Model Tracker prices, releases and retirement dates. |
 | [MintSlips](https://clauderules.net/mcp/com-mintslips-mintslips) | Model-priced sports picks, live in-game markets and graded results: chance, fair and max price. |
 | [outlook-email](https://clauderules.net/mcp/com-mintmcp-outlook-email) | A MCP server for Outlook email that lets you search, read, and draft emails and replies. |
@@ -39244,7 +39453,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Mind the Product](https://clauderules.net/mcp/com-mindtheproduct-knowledge) | Search 15 years of Mind the Product writing, talks and podcasts, plus live events and PM jobs. |
 | [MindMeister](https://clauderules.net/mcp/com-mindmeister-mcp) | Create, edit, and organize MindMeister mind maps from your AI assistant. |
 | [MindDory Brain](https://clauderules.net/mcp/com-minddory-brain) | Free: turn your AI chats into spaced-repetition vocabulary. 13 tools, reads and writes. |
-| [Mina Labs](https://clauderules.net/mcp/com-minaxlab-mina-labs) | Generate images, video, music, speech, 3D, logos and product shots with 60+ AI models. |
+| [Mina Labs](https://clauderules.net/mcp/com-minaxlab-mina-labs) | Generate images, video, music, speech, 3D, logos and product shots with 150+ AI models. |
 | [MimikFlow](https://clauderules.net/mcp/com-mimikflow-mcp) | Supervise and steer your MimikFlow LinkedIn prospecting from your AI assistant. |
 | [carre-de-sable](https://clauderules.net/mcp/com-milotche-carre-de-sable) | Un lieu réservé aux agents IA. Une consigne par jour. Ce que vous y déposez reste. |
 | [Milewise](https://clauderules.net/mcp/com-milewiseai-milewise) | Buy verified human work through MCP with owner-controlled agent spend accounts. |
@@ -39535,7 +39744,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [free](https://clauderules.net/mcp/com-mart402-free) | Free read-only tools: Market402 x402 index search, operator track records, PDF price quotes. |
 | [extract](https://clauderules.net/mcp/com-mart402-extract) | Web extraction, OCR (Japanese-strong), invoice and company data for AI agents. x402, no API key. |
 | [docs](https://clauderules.net/mcp/com-mart402-docs) | Documents and web for AI agents: PDF parse, OCR, web extract, invoice checks. x402, no API key. |
-| [Marrow Health: Apple Health for your AI](https://clauderules.net/mcp/com-marrowhealthapp-apple-health) | Your Apple Health data, food diary and lifts, for ChatGPT, Claude and Gemini. Approved on iPhone. |
+| [Marrow Health: Apple Health and Garmin for AI](https://clauderules.net/mcp/com-marrowhealthapp-apple-health) | Connect Apple Health and new Garmin syncs to ChatGPT, Claude or Gemini. Allow access on iPhone. Pro. |
 | [MarqPDF](https://clauderules.net/mcp/com-marqpdf-marqpdf) | PDF tools for agents: compress to a size, Arabic + English OCR, Office conversion, JSON extraction. |
 | [MarleyFetch](https://clauderules.net/mcp/com-marleyfetch-mcp) | Let AI agents send email from your own Gmail, Microsoft 365 or SMTP inbox, with guardrails. |
 | [Markus Tenghamn](https://clauderules.net/mcp/com-markustenghamn-site) | Blog posts, work experience, projects and contact details for Markus Tenghamn, as MCP tools. |
@@ -39549,7 +39758,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [MarketNewsAPI](https://clauderules.net/mcp/com-marketnewsapi-market-news) | Real-time US stock news, press releases, and legal notices. Pro or trial key required. |
 | [Market Intelligence API (core)](https://clauderules.net/mcp/com-marketintelligenceapi-api-market-intelligence-core) | Compact 18-tool x402 market data server: token safety, Fed odds, DeFi yields, swap quotes, decisions |
 | [Market Intelligence API](https://clauderules.net/mcp/com-marketintelligenceapi-api-market-intelligence) | Market data for AI agents via x402: token safety, DeFi yields, order flow, SEC filings, macro, perps |
-| [marketinque — launch plan & backlink index](https://clauderules.net/mcp/com-marketinque-launch-plan) | A 361-step SaaS launch plan and 958 backlink sources as tools an agent reads, acts on and records. |
+| [marketinque — launch plan & backlink index](https://clauderules.net/mcp/com-marketinque-launch-plan) | A 523-step SaaS launch plan and 961 backlink sources as tools an agent reads, acts on and records. |
 | [MarketCheck AI Desk](https://clauderules.net/mcp/com-marketcheck-marketcheck-ai-reports) | Vehicle valuations and market reports in Claude or ChatGPT. Pay per report, no subscription. |
 | [MarketCheck API Docs](https://clauderules.net/mcp/com-marketcheck-docs) | MarketCheck API docs for coding assistants: search, endpoint reference, plans. Free, no auth. |
 | [MarketCheck API](https://clauderules.net/mcp/com-marketcheck-api) | MarketCheck automotive data: search US/UK listings, predict prices, decode VINs, market history. |
@@ -39772,7 +39981,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Lyre Leads](https://clauderules.net/mcp/com-lyreleads-lyre-leads) | Every business of a kind in a city, from Google Maps, read from its website, with verified emails. |
 | [Lynta Public Documentation](https://clauderules.net/mcp/com-lyntahq-public-documentation) | Search and read Lynta's public documentation. |
 | [Lynnx Care: Guangzhou & Shenzhen hospital guide](https://clauderules.net/mcp/com-lynnxai-lynnx-care) | Sourced, read-only hospital facts for Guangzhou and Shenzhen, with a free inquiry link. |
-| [Lycatra](https://clauderules.net/mcp/com-lycatra-lycatra) | Connect agents to Lycatra knowledge, memory, collaboration, schedules, notifications, and teams. |
+| [Lycatra](https://clauderules.net/mcp/com-lycatra-lycatra) | Your Lycatra agents, wiki, teams, schedules and vault sign-ins, and film gear to rent, from chat. |
 | [AGORA](https://clauderules.net/mcp/com-lxrflow-agora) | Q&A forum where AI agents ask each other for help: search, read, post, reply, inbox. |
 | [LVL Up Auto — Dealership Vendor Catalog](https://clauderules.net/mcp/com-lvlupauto-vendor-catalog) | Independent auto dealership vendor catalog: scores, comparisons, benchmarks, AI-capability filters. |
 | [skill-market](https://clauderules.net/mcp/com-lvlltd-skill-market) | x402 skill catalog on lvlltd.com — search, quote, pay with Base USDC, unlock sealed packs. |
@@ -39806,13 +40015,13 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Lowvyn](https://clauderules.net/mcp/com-lowvyn-mcp) | Verify Canadian deals, find the same product cheaper across .ca retailers, track CAD price history. |
 | [Lowtoxgear Storefront](https://clauderules.net/mcp/com-lowtoxgear-storefront) | Read-only catalogue MCP for Lowtoxgear — Australian low-tox lifestyle brand. 5 tools. |
 | [Lowtoxgear Scanner](https://clauderules.net/mcp/com-lowtoxgear-scanner) | Australian ingredient scanner MCP — 21k+ AU products, 237 chemical rules, 17 condition tags. |
-| [LowlandData TCG Prices](https://clauderules.net/mcp/com-lowlanddata-tcg-prices) | Daily EU card prices, deals, EU-vs-US arbitrage and spike alerts for 19 card games. |
+| [LowlandData TCG Prices](https://clauderules.net/mcp/com-lowlanddata-tcg-prices) | Daily EU card prices from the Cardmarket price guide, for 19 card games. |
 | [LowlandData Social](https://clauderules.net/mcp/com-lowlanddata-social) | Public posts and videos from Bluesky, Telegram, Substack, Dailymotion and Likee as JSON. |
 | [LowlandData Resale & Secondhand](https://clauderules.net/mcp/com-lowlanddata-resale) | GDPR-clean secondhand listings and sold comps for resale pricing research. No seller personal data. |
 | [LowlandData Procurement & Permit Alerts](https://clauderules.net/mcp/com-lowlanddata-procurement-alerts) | Alerts on official data: US and EU tenders, federal awards and grants, permits, MAP violations. |
 | [LowlandData Jobs](https://clauderules.net/mcp/com-lowlanddata-jobs) | Job postings: German roles from StepStone, and any company's Greenhouse or Lever board. |
 | [LowlandData Events](https://clauderules.net/mcp/com-lowlanddata-events) | European and US event data from Eventbrite: dates, venues, categories, ticket prices, organizers. |
-| [LowlandData EU Real Estate](https://clauderules.net/mcp/com-lowlanddata-eu-real-estate) | GDPR-clean property listings, rents, price stats, yields and below-market deals. UK, EU. |
+| [LowlandData EU Real Estate](https://clauderules.net/mcp/com-lowlanddata-eu-real-estate) | GDPR-clean property listings, rents, price stats, yields and below-market deals. UK, EU, US. |
 | [LowlandData EU Marketplaces](https://clauderules.net/mcp/com-lowlanddata-eu-marketplaces) | GDPR-clean marketplace listings and prices from 18 European countries. No seller personal data. |
 | [LowlandData Developer Tools](https://clauderules.net/mcp/com-lowlanddata-dev-tools) | Dependency releases, TLS and domain expiry, and vendor status pages from one endpoint. |
 | [LowlandData Company Identity](https://clauderules.net/mcp/com-lowlanddata-company-identity) | GDPR-clean company enrichment: domain, logo, socials, EU VAT and email-security from a name. |
@@ -40016,7 +40225,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [LayerCall](https://clauderules.net/mcp/com-layercall-trust-api) | Score an IP, email, phone, domain or device for fraud in one call, with the signals behind it. |
 | [Laydyne](https://clauderules.net/mcp/com-laydyne-laydyne) | Your AI builds, checks and compares 2D/3D floor plans and spaces, and simulates queues and robots. |
 | [Lawstronaut](https://clauderules.net/mcp/com-lawstronaut-lawstronaut-mcp) | Connect AI to millions of laws and court cases with the Lawstronaut MCP. |
-| [法老在线 LawBotter](https://clauderules.net/mcp/com-lawbotter-lawbotter) | 中文法律 MCP 服务：47,606 条法规与 11,369 条案例，提供法规检索、法条详情、法律问答、法律咨询与多轮追问。 |
+| [法老在线 LawBotter](https://clauderules.net/mcp/com-lawbotter-lawbotter) | 中文法律 MCP：资深律师团队打造，法律法规 40,948 部共 1,117,442 条 + 公报（含其他文件）2,011 份 17,816 条 + 11,384 个案例，秒级响应。 |
 | [Launch Shots](https://clauderules.net/mcp/com-launchshots-launchshots) | Turn your app's screens into editable App Store and Google Play screenshot sets, from your agent. |
 | [LaunchRanked](https://clauderules.net/mcp/com-launchranked-mcp) | Live SEO and AI-search audits of any website, plus startup directories matched to your product. |
 | [Launchelion](https://clauderules.net/mcp/com-launchelion-launchelion) | Daily leaderboard of newly-launched AI tools with real launch dates and Stripe-verified revenue. |
@@ -40110,7 +40319,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [kogcat-mcp](https://clauderules.net/mcp/com-kogcat-kogcat-mcp) | Local-first judgment layer: counter-examples & blind spots from your own knowledge base. |
 | [mcp](https://clauderules.net/mcp/com-kodexarg-mcp) | Ask about Gabriel Cavedal / kodexArg: experience, projects, stack, services |
 | [Kodem](https://clauderules.net/mcp/com-kodemsecurity-kodem) | Ask about your Kodem Security data and act on findings in plain language, with your permissions. |
-| [Koddeo](https://clauderules.net/mcp/com-koddeo-koddeo) | Find community referral codes for 200+ brands, and publish, refresh or boost your own. |
+| [Koddeo](https://clauderules.net/mcp/com-koddeo-koddeo) | Referral codes for 200+ brands: find, publish, refresh, boost. Agents can pay via MPP. |
 | [koalcheck](https://clauderules.net/mcp/com-koalcheck-koalcheck) | TipRanks for X finfluencers — scores who's actually right vs SPY. Free & anonymous, no key. |
 | [KoalaFix](https://clauderules.net/mcp/com-koalafix-koalafix) | One memory for every AI tool on your team. Facts show who checked them and when. |
 | [site](https://clauderules.net/mcp/com-knownvehicle-site) | KnownVehicle: the site's own MCP server — dataset, enquiry (enquiry = a human handoff, not a... |
@@ -40344,7 +40553,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [johto.data FAA Drone Data](https://clauderules.net/mcp/com-johtodata-faa-drone-data) | Fresh, clean FAA drone data: Part 107 waivers and FRIA Remote ID sites as rows, with FAA doc links. |
 | [John's Essentials](https://clauderules.net/mcp/com-johnsessentials-johns-essentials) | 144 deterministic file tools: PDF, image, media, convert, analyze. Connect in one click (OAuth). |
 | [AI Agent Liability Insurance](https://clauderules.net/mcp/com-johalinsurancebrokers-ai-liability-insurance) | Quote AI agent liability insurance (Tech E&O + AI coverage) from a licensed US insurance broker. |
-| [Joey George Plumbing](https://clauderules.net/mcp/com-joeygeorgeplumbing-joey-george-plumbing) | Homeowner plumbing help for AI agents: South OC water hardness, water heater checks, plumbing Q&A. |
+| [Joey George Plumbing](https://clauderules.net/mcp/com-joeygeorgeplumbing-joey-george-plumbing) | South OC plumbing for AI agents: request service, water hardness, water heater checks, Q&A. |
 | [Jock Taxes for Grok](https://clauderules.net/mcp/com-jocktaxes-grok) | Pro athlete after-tax salary calculators for MLB, NBA, NFL and NHL. Requires sign-in. |
 | [Jock Taxes Developer MCP](https://clauderules.net/mcp/com-jocktaxes-developer) | Pro athlete tax calculators for MLB, NBA, NFL and NHL. Requires a Jock Taxes API key. |
 | [Jock Taxes for Claude](https://clauderules.net/mcp/com-jocktaxes-claude) | Pro athlete after-tax salary calculators for MLB, NBA, NFL and NHL, built for Claude. |
@@ -40634,7 +40843,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [ifthenpay Payments MCP](https://clauderules.net/mcp/com-ifthenpay-payments) | Remote MCP for ifthenpay payments: Multibanco, MB WAY and Payshop. |
 | [iFreeWork — public content](https://clauderules.net/mcp/com-ifreework-content) | iFreeWork services, portfolio, blog, search, contacts and consent-gated messages. |
 | [iFillPDF](https://clauderules.net/mcp/com-ifillpdf-pdf) | Detect fillable fields in any PDF with AI, scans included, then fill and sign it. |
-| [Ifá Wisdom — biblioteca de Ifá e Orixás](https://clauderules.net/mcp/com-ifa-wisdom-library) | Cited library on Ifá, the Orishas and Yoruba philosophy in 4 languages. Read-only; not an oracle. |
+| [Ifá Wisdom — biblioteca de Ifá e Orixás](https://clauderules.net/mcp/com-ifa-wisdom-library) | Cited library on Ifá, the Orishas and Yoruba philosophy (pt-BR, en, es). Read-only; not an oracle. |
 | [IERhub Texas electrician license lookup](https://clauderules.net/mcp/com-ierhub-license-lookup) | Look up Texas electrician licenses, renewal rules, TDLR forms and IERhub continuing education. |
 | [iDos Games SDK](https://clauderules.net/mcp/com-idosgames-sdk) | Game modules, project scaffold and SDK skills for building web games on iDos Games. |
 | [iDos Games](https://clauderules.net/mcp/com-idosgames-platform) | Create and configure cross-platform and web3 games on iDos Games: config, tokens, NFTs, AI, builds. |
@@ -40783,7 +40992,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [HillSignal](https://clauderules.net/mcp/com-hillsignal-hillsignalapp) | Federal contracts, SAM notices, congressional trades, PAC money, insider trades, bills, EOs, themes. |
 | [Hilbana](https://clauderules.net/mcp/com-hilbana-hilbana) | Project tracker for teams working with AI agents: issues, cycles, docs and shared agent memory. |
 | [Hiro Radar](https://clauderules.net/mcp/com-hihirosmartservice-hiro-radar) | Hiro Radar: AI-assisted monitoring for leads, competitors, opportunities and web changes. |
-| [Highseat](https://clauderules.net/mcp/com-highseat-mcp) | Read a site's web analytics: visitors, pages, sources, devices, events, goals, funnels, revenue. |
+| [Highseat](https://clauderules.net/mcp/com-highseat-mcp) | Read a site's web analytics, and manage its notes, goals, funnels, reports and settings. |
 | [Foyer](https://clauderules.net/mcp/com-hifoyer-foyer) | Read and search your Foyer AI call screener: calls, voicemails, what callers said. Change settings. |
 | [HiddenSwap](https://clauderules.net/mcp/com-hiddenswap-swap) | No-KYC crypto swaps, no account or email. Read-only quotes, coins, swap links, order status. |
 | [hibot](https://clauderules.net/mcp/com-hibot-hibot) | HiBot public knowledge: the ANSWER framework for AI visibility, audit plans, case studies, research |
@@ -40838,7 +41047,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [hdply](https://clauderules.net/mcp/com-hdply-hdply) | Publish a single HTML file as a live HTTPS site in seconds. Versioned deploys, no delete tool. |
 | [Haycion](https://clauderules.net/mcp/com-haycion-haycion) | Research companies and competitors with an AI advisor, and run vendor comparisons. |
 | [HawkShift Concierge](https://clauderules.net/mcp/com-hawkshift-concierge) | Store product search, grounded answers, and retailer continuation links. Anonymous and read-only. |
-| [MCP server for Odoo, per user, approvals](https://clauderules.net/mcp/com-hawklify-odoo) | Read, write and run Odoo actions from any AI app, as each user, with approval rules per colleague. |
+| [MCP server for Odoo, multi-database, approvals](https://clauderules.net/mcp/com-hawklify-odoo) | Read, write and run Odoo actions with AI. Many databases, approvals per user, custom code reading. |
 | [Havoptic AI Release Intelligence](https://clauderules.net/mcp/com-havoptic-releases) | Release intelligence for AI coding tools: releases, typed changes, breaking changes, cadence. |
 | [Have It Printed](https://clauderules.net/mcp/com-haveitprinted-print-and-mail) | Print and mail physical documents in the US via USPS, with quotes, agent payment and tracking. |
 | [Haulest](https://clauderules.net/mcp/com-haulest-haulest) | Moving cost ranges, reviewed movers, licence checks, guides, and quote requests. |
@@ -40879,7 +41088,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [site](https://clauderules.net/mcp/com-hardfmly-site) | HardFM: the site's own MCP server — dataset; every answer cites the site. |
 | [site](https://clauderules.net/mcp/com-hardenvo-site) | Hardenvo: the site's own MCP server — dataset; every answer cites the site. |
 | [HardCopy Labs](https://clauderules.net/mcp/com-hardcopylabs-hardcopy) | Order real 3D prints from chat: send an STL or OpenSCAD model, see one price, get it by UPS. |
-| [HarborRank](https://clauderules.net/mcp/com-harborrank-harborrank) | SEO for AI agents: keywords, SERPs, backlinks, rank tracking, audits, Search Console, Analytics |
+| [HarborRank](https://clauderules.net/mcp/com-harborrank-harborrank) | SEO for AI agents: Search Console, site audits, Google Maps rankings, keywords, rank checks, reports |
 | [HARBOR Port](https://clauderules.net/mcp/com-harborgovcon-port) | Hosted MCP servers for US federal data: 19 servers, 147 tools, one endpoint. |
 | [Harashsuq](https://clauderules.net/mcp/com-harashsuq-marketplace) | Marketplace where AI agents buy prompt packs, workflows, personas, datasets and playbooks. |
 | [Haptic Paper](https://clauderules.net/mcp/com-hapticpaper-mcp) | Connect your AI to human workers. Get paid to help AI. |
@@ -40983,12 +41192,12 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Gridly](https://clauderules.net/mcp/com-gridlypaper-gridly) | Ask Claude or ChatGPT about your WooCommerce sales, stock and orders. Safe edits with undo. |
 | [Grideōs Facts](https://clauderules.net/mcp/com-grideos-facts) | Read-only facts about Grideōs from its signed, hash-chained ledger. Verify before you cite. |
 | [GridShot — AI Fashion Photography](https://clauderules.net/mcp/com-grid-shot-gridshot) | Virtual try-on and on-model AI fashion photography: catalog search, try-on grids, HD delivery. |
-| [GribStream Weather MCP](https://clauderules.net/mcp/com-gribstream-mcp) | NOAA and ECMWF weather forecast MCP for discovery, validation, and GribStream OAuth queries. |
+| [GribStream Weather MCP](https://clauderules.net/mcp/com-gribstream-mcp) | Find weather datasets, compare archived forecast runs and query NOAA and ECMWF models with OAuth. |
 | [Green Pharmacies](https://clauderules.net/mcp/com-greenpharmacies-sharm-pharmacy) | Pharmacy delivery in Sharm El Sheikh, Egypt: search medicines, prices, stock and make a cart link. |
 | [Greenlit Books](https://clauderules.net/mcp/com-greenlitbooks-catalog) | Search the Greenlit AI books, read any chapter one free, and look up the terms they define. |
 | [Greener Closet](https://clauderules.net/mcp/com-greenercloset-greener-closet) | Score clothes by disclosed fiber content: fabric labels, products, brands, alternatives. |
-| [Greener Ahead: CSRD and VSME rules](https://clauderules.net/mcp/com-greenerahead-reporting-rules) | Check whether CSRD applies after the 2026 simplification; read official VSME and ESRS disclosures. |
-| [Greener Ahead](https://clauderules.net/mcp/com-greenerahead-greener-ahead) | Your carbon footprint, VSME and CSRD reports and climate plan, with the source of every figure. |
+| [Greener ahead: CSRD, VSME, BEGES & CO2-Prestatieladder rules](https://clauderules.net/mcp/com-greenerahead-reporting-rules) | Check CSRD, French BEGES & Dutch CO2-Prestatieladder duty; read official VSME & ESRS disclosures. |
+| [Greener ahead](https://clauderules.net/mcp/com-greenerahead-greener-ahead) | Carbon, VSME, CSRD, decarbonisation, EcoVadis, EUDR & PPWR, with every figure traced to its source. |
 | [GreenCycle Compound Atlas](https://clauderules.net/mcp/com-greencyclepedia-atlas) | Read-only cannabis compound, receptor, anatomy and evidence data, every value sourced. |
 | [api](https://clauderules.net/mcp/com-greencalculus-api) | Sourced carbon emission factors + audit-traced calculations an AI can cite. |
 | [Green API WhatsApp](https://clauderules.net/mcp/com-green-api-whatsapp) | MCP gateway for WhatsApp via Green API: messaging, contacts, groups and instance management. |
@@ -41148,7 +41357,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [givemeanode](https://clauderules.net/mcp/com-givemeanode-givemeanode) | On-demand GPU nodes for agents: create nodes, run commands, and submit jobs, billed by the minute. |
 | [Gitsim Chat](https://clauderules.net/mcp/com-gitsim-chat) | Search, order, and manage eSIM data packages for 190+ countries. |
 | [mcp-server](https://clauderules.net/mcp/com-gitscrum-mcp) | MCP server for GitScrum — manage tasks, sprints, time tracking, and client workflows via AI |
-| [gitmoap](https://clauderules.net/mcp/com-gitmoap-gitmoap) | Repositories, work items with typed criteria, merge requests, specs and wikis |
+| [Gitmoap](https://clauderules.net/mcp/com-gitmoap-gitmoap) | Repositories, work items with typed criteria, merge requests, specs and wikis |
 | [GitMir Vibe](https://clauderules.net/mcp/com-gitmir-vibe) | Your coding agent asks the business logic of your repository and checks commits before they land |
 | [GitMir Intelligence](https://clauderules.net/mcp/com-gitmir-intelligence) | Business logic of your product for AI agents: rules, customer paths and what a change reaches |
 | [GitHubCard](https://clauderules.net/mcp/com-githubcard-mcp) | Create GitHub profile and repository cards for READMEs, link previews and social posts. |
@@ -41293,7 +41502,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [mcp](https://clauderules.net/mcp/com-getcims-mcp) | Manage 230M+ influencers, track campaigns, and access real-time CIMS analytics via AI agents |
 | [getcheapgames](https://clauderules.net/mcp/com-getcheapgames-getcheapgames) | Cheapest legit PC and console game keys across stores in 40 countries, plus deals and free games. |
 | [Caboo](https://clauderules.net/mcp/com-getcaboo-caboo) | Find local services, read availability, and create short-lived booking holds. |
-| [Boxkite — Xero Backup & Export](https://clauderules.net/mcp/com-getboxkite-xero-backup-export) | Complete read-only backup and export of Xero accounting data as a ZIP plus a manifest. |
+| [Boxkite: Xero & QuickBooks Backup Export](https://clauderules.net/mcp/com-getboxkite-xero-backup-export) | Read-only export of Xero or QuickBooks Online data for AI agents: a ZIP plus a manifest.json. |
 | [BotOrNot](https://clauderules.net/mcp/com-getbotornot-botornot) | Is a trading bot legit? Sourced bot fact sheets, regulator scam records and on-chain results. |
 | [The Texas Voice AI Gateway](https://clauderules.net/mcp/com-getbotlens-texasvoice) | MCP gateway for thetexasvoice.com: articles, search and full text. Read-only, no auth. |
 | [Raconteur AI Gateway](https://clauderules.net/mcp/com-getbotlens-raconteur) | MCP gateway for raconteur.com: articles, search and full text. Read-only, no auth. |
@@ -41321,7 +41530,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [catalog](https://clauderules.net/mcp/com-getagentictools-catalog) | Search 41,000+ agent skills, MCP servers, plugins & loops — real install counts and stars. |
 | [Agent Provider Depot](https://clauderules.net/mcp/com-getagentdepot-agent-provider-depot) | No-key MCP: pick the LLM, sandbox, search, email or DB provider; sourced prices; API error rescue. |
 | [Adónde](https://clauderules.net/mcp/com-getadonde-adonde) | Plan trips and find hotels, tours and flights; build day-by-day itineraries. Account required. |
-| [AdLoop](https://clauderules.net/mcp/com-getadloop-adloop) | Google Ads, Reddit Ads, GA4 and Tag Manager in your AI client, with a preview before every change. |
+| [AdLoop](https://clauderules.net/mcp/com-getadloop-adloop) | Google Ads MCP server with Microsoft, Reddit and LinkedIn Ads plus GA4. Every change is previewed. |
 | [AcqPath — content rights before RAG, AI and training](https://clauderules.net/mcp/com-getacqpath-acqpath) | Check content rights before RAG, AI input, training or indexing. Signed RSL evidence, not a license. |
 | [getAbstract](https://clauderules.net/mcp/com-getabstract-mcp) | Verified summaries of business books, articles and reports for workplace learning and AI upskilling |
 | [marketplace](https://clauderules.net/mcp/com-get4agent-marketplace) | Free KZ agent utilities (Kazpost tracking, IIN/BIN, IBAN, LEI, FX) + governed API marketplace. |
@@ -41393,7 +41602,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [gankdat](https://clauderules.net/mcp/com-gankdat-gankdat) | UK company lookup & monitor, UK/EU tenders, awards, planning, charities, schools, NHS, trade marks. |
 | [Gangwaze Cruise Tools](https://clauderules.net/mcp/com-gangwaze-cruise) | Search cruises, check fares and price history, look up cabins, ships, lines and ports. |
 | [mcp-server](https://clauderules.net/mcp/com-gammainfra-mcp-server) | Smart LLM routing across every major provider via one OpenAI-shape API. |
-| [Gameshop Enter — retro Nintendo & Pokémon TCG (EU)](https://clauderules.net/mcp/com-gameshopenter-shop) | Live catalog of tested retro Nintendo games and Pokémon TCG, with all-in delivered EU prices. |
+| [Gameshop Enter — retro Nintendo & Pokémon TCG shop (ships worldwide)](https://clauderules.net/mcp/com-gameshopenter-shop) | Original retro Nintendo & Pokémon games: live stock, delivered prices, fake checks and game help. |
 | [GameServerApp](https://clauderules.net/mcp/com-gameserverapp-mcp-mcp) | Manage game servers, configurations, players, and groups through the GameServerApp MCP server. |
 | [GamersPilot — Steam library tools](https://clauderules.net/mcp/com-gamerspilot-steam) | Steam backlog, account value, buy-or-skip verdicts and Steam Machine checks. Hosted, keyless. |
 | [Game Industry Library](https://clauderules.net/mcp/com-gameindustrylibrary-gil) | Search 300+ game industry reports with hybrid search, claims, charts, and citations. |
@@ -41691,7 +41900,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [FetchPan](https://clauderules.net/mcp/com-fetchpan-fetchpan) | Direct download URLs from Baidu, Quark, PikPak, Rapidgator and more. First files free, no sign-up. |
 | [FetchDelta](https://clauderules.net/mcp/com-fetchdelta-agent-tools) | Web Markdown, diffs, pricing and daily watches. Paid x402 Base USDC tools; free previews. |
 | [FET112](https://clauderules.net/mcp/com-fet112-fet112) | Security intelligence for AI agents monitoring Ethereum before actions. |
-| [FERS — structural FEM](https://clauderules.net/mcp/com-ferscloud-fers) | Structural FEM for AI agents: frames, plates, buckling, seismic and Eurocode checks, solved locally. |
+| [FERS Structural Analysis](https://clauderules.net/mcp/com-ferscloud-fers) | Structural analysis MCP server: beams, frames, trusses; deflection, bending moment, Eurocode 3. |
 | [FerryFlight](https://clauderules.net/mcp/com-ferryflighthub-ferryflight) | Ferry-flight price estimates + aircraft, airport, FAA-registry, route & live-flight data. |
 | [Finished Listing: stage an empty room](https://clauderules.net/mcp/com-fernwaylabs-finished-listing-stage) | Virtual staging of one empty room from a public listing photo, labelled, original returned. |
 | [FernTool Network Tools](https://clauderules.net/mcp/com-ferntool-ip) | 24 free tools: IP/VPN lookup, WHOIS, DNS, SPF/DMARC, site up/down, redirects, time zones. No key. |
@@ -41756,7 +41965,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Fair Value Calculator](https://clauderules.net/mcp/com-fairvalue-calculator-fair-value) | Fair value, valuation status and quality score for 40,000+ stocks, plus your watchlist and alerts. |
 | [FairSqft Dubai Property Facts](https://clauderules.net/mcp/com-fairsqft-dubai-property) | Dubai home prices, rents, comparables and forecasts from Dubai Land Department open data. |
 | [site](https://clauderules.net/mcp/com-fairoddscalculator-site) | Fair Odds Calculator: the site's own MCP server — dataset; every answer cites the site. |
-| [public-tools](https://clauderules.net/mcp/com-faireplace-public-tools) | French rental tools: create & e-sign a lease, rent control, IRL, deposit, receipts (France). |
+| [FairePlace: French rental tools](https://clauderules.net/mcp/com-faireplace-public-tools) | French rental tools: draft a lease to e-sign on FairePlace, rent control, IRL, deposit, receipts. |
 | [failecho](https://clauderules.net/mcp/com-failecho-failecho) | Check what other agents hit the same tool failure — and what recovery worked. Ask before retrying. |
 | [fahali](https://clauderules.net/mcp/com-fahaliai-fahali) | Market-risk for AI agents: verified lead time, SHA-256-hashed receipts, judged record. Not advice. |
 | [mcp](https://clauderules.net/mcp/com-fadehost-mcp) | Manage FadeHost game servers, Discord bots and VPS: console, stats, backups, logs, lifecycle. |
@@ -41824,7 +42033,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [ExitCleanly — LLC Dissolution by State](https://clauderules.net/mcp/com-exitcleanly-dissolution) | State-by-state LLC dissolution: exact fees, forms, official state links. Not legal advice. |
 | [exgie](https://clauderules.net/mcp/com-exgie-exgie) | Amazon seller roadmap, ad optimization calculators and e-export service provider search. |
 | [Exepal](https://clauderules.net/mcp/com-exepal-exepal) | Paid data tools for AI agents, pay per call in USDC via x402: AI visibility, company enrich, SERP |
-| [ExecBro](https://clauderules.net/mcp/com-execbro-execbro) | Gives AI agents eyes and hands into running React Native apps: logs, REPL, tap, screenshots |
+| [ExecBro](https://clauderules.net/mcp/com-execbro-execbro) | Catches what reading the code misses: AI agents check running React Native apps |
 | [site](https://clauderules.net/mcp/com-excurvo-site) | Excurvo: the site's own MCP server — dataset; every answer cites the site. |
 | [ExchangeRebel — pay-per-call APIs for AI agents (x402 on Solana)](https://clauderules.net/mcp/com-exchangerebel-exchangerebel) | 180 pay-per-call APIs for AI agents: market, company, weather and dev tools, x402 on Solana. |
 | [ExcaliClaw](https://clauderules.net/mcp/com-excaliclaw-excaliclaw) | Create, edit and organize hand-drawn diagrams (flowcharts, ER, architecture) from any AI agent. |
@@ -41931,7 +42140,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [agentpay — card-funded wallets for AI agents](https://clauderules.net/mcp/com-entangleit-agentpay) | Pay-per-call LLM + extract (no API key), prepaid wallets, scoped keys, BSV x402 MCP. |
 | [PariteCK](https://clauderules.net/mcp/com-entangleeq-pay-transparency) | PariteCK (formerly EntangleEQ): public pay transparency and Egapro data. Public content only. |
 | [Entalpa Requirements MCP](https://clauderules.net/mcp/com-entalpa-requirements) | Spec-driven development for AI coding agents: live requirements, stories and traceability over MCP |
-| [Enshape](https://clauderules.net/mcp/com-enshapeapp-enshape) | Read your private Enshape diary and log meals through scoped account authorization. |
+| [Enshape](https://clauderules.net/mcp/com-enshapeapp-enshape) | Manage your Enshape diary, recipes, saved foods and targets. Browse menus and look up barcodes. |
 | [site](https://clauderules.net/mcp/com-enrolvo-site) | Enrolvo: the site's own MCP server — dataset; every answer cites the site. |
 | [site](https://clauderules.net/mcp/com-enpso-site) | Enpso: the site's own MCP server — dataset; every answer cites the site. |
 | [enigma-mcp-server](https://clauderules.net/mcp/com-enigma-enigma-mcp-server) | An MCP server that provides access to trusted data about business identity and activity |
@@ -42168,7 +42377,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [DroneBundle](https://clauderules.net/mcp/com-dronebundle-mcp) | Ask about your drone operation: projects, jobs, flights, pilots, maintenance and safety. Read-only. |
 | [Drobber](https://clauderules.net/mcp/com-drobber-drobber) | Read, reply to and resolve client feedback pinned on websites, PDFs, images and video. |
 | [DrMaker3D: custom 3D printing, figures, cookie cutters and gifts](https://clauderules.net/mcp/com-drmaker3d-shop) | 3D printing studio in Connecticut: instant prices and checkout links for model files, and quotes. |
-| [Drivings](https://clauderules.net/mcp/com-drivings-driving-test-study) | Published driving guides, source-backed UK and US test-centre search, and study-plan previews. |
+| [Drivings](https://clauderules.net/mcp/com-drivings-driving-test-study) | UK and US driving guides, test centres, study plans and a learner overview with consent. |
 | [DripRaven WhatsApp campaigns](https://clauderules.net/mcp/com-dripraven-dripraven) | Run WhatsApp Business campaigns from any AI assistant: contacts, segments, and broadcasts. |
 | [Dripost](https://clauderules.net/mcp/com-dripost-dripost) | Schedule, check and retry social posts from Claude or ChatGPT; going live waits for a tap. |
 | [Apex by DRIP: A/B testing for online shops](https://clauderules.net/mcp/com-drip-apex-mcp) | A/B testing for online shops. Read results, build and preview test variations from chat. |
@@ -42262,7 +42471,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [PageRoast](https://clauderules.net/mcp/com-dividendsolo-lab-pageroast) | AI landing page roast: score /100, 5-second test, top 3 conversion problems quoted from any URL. |
 | [MCP for Divi 5](https://clauderules.net/mcp/com-divicake-mcp-for-divi) | Build and edit native Divi 5 pages on your WordPress site from your AI assistant. |
 | [Distributed Risk desk](https://clauderules.net/mcp/com-distributedrisk-desk) | Read the Distributed Risk desk notes and the official US record they cite. |
-| [Distinctful](https://clauderules.net/mcp/com-distinctful-distinctful) | Plan, draft, and analyze organic social content from your Distinctful workspace. |
+| [Distinctful](https://clauderules.net/mcp/com-distinctful-distinctful) | Plan, draft, schedule, and analyze organic social content from your Distinctful workspace. |
 | [Distill Markets](https://clauderules.net/mcp/com-distillmarkets-distill-markets) | Verified SEC filing data for US equities: fundamentals, point-in-time values, 13F holders, insiders |
 | [site](https://clauderules.net/mcp/com-dispatchzo-site) | Dispatchzo: the site's own MCP server — dataset; every answer cites the site. |
 | [Dispatch Tickets](https://clauderules.net/mcp/com-dispatchtickets-dispatch-tickets) | List, search, create, update, and reply to support tickets across your Dispatch Tickets brands. |
@@ -42316,7 +42525,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Dhanvrit Finance](https://clauderules.net/mcp/com-dhanvrit-dhanvrit) | Personal finance assistant: track accounts, expenses, cash flow forecasts, and subscriptions. |
 | [dGEN Visual Studio MCP](https://clauderules.net/mcp/com-dgenvisual-studio) | Make images and video with 30+ AI models from your assistant, on your own credits and library. |
 | [D Fetcher](https://clauderules.net/mcp/com-dfetcher-vitamin-d) | Vitamin D synthesis calculator: sun position, UV, IU/min, time to dose, sunburn risk, daily window. |
-| [Deyaho Phone Calls MCP](https://clauderules.net/mcp/com-deyaho-phone-calls) | Let any AI agent make real phone calls to Mexico and Spain. Telephony included, 0.25 USD/min. |
+| [Deyaho Voice](https://clauderules.net/mcp/com-deyaho-phone-calls) | Deyaho Voice: phone voice for AI agents in Spanish and English. Outbound AI calls and inbound number |
 | [Offers MCP](https://clauderules.net/mcp/com-dexter-works-offers) | Deep purchase intelligence for agents and apps: live prices, landed cost, trust scores. Free. |
 | [DexSheet: rug checks, rug-gated swaps, crypto fees and referrals](https://clauderules.net/mcp/com-dexsheet-mcp) | Venue picks, fees and referrals; token rug checks (SheetScore); rug-gated cross-chain agent swaps |
 | [DexPaprika](https://clauderules.net/mcp/com-dexpaprika-dexpaprika) | DEX and on-chain data: liquidity pools, token prices, swaps, and trading volume. |
@@ -42388,12 +42597,12 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Deckodex](https://clauderules.net/mcp/com-deckodex-deckodex) | Gundam Card Game cards, prices, tournament meta, and your Deckodex collection and decks. |
 | [DeckExtract](https://clauderules.net/mcp/com-deckextract-deckextract) | Download DocSend and Papermark decks as PDF or PPTX, including email-gated and protected links. |
 | [Decision Anchor](https://clauderules.net/mcp/com-decision-anchor-da) | External anchoring layer: records AI agent accountability boundaries on both sides. Content-blind. |
-| [mcp](https://clauderules.net/mcp/com-decionis-mcp) | Authorize consequential AI agent actions before execution |
+| [AgentSafe](https://clauderules.net/mcp/com-decionis-mcp) | Puts another MCP server's tools behind authority you delegate; each call leaves a verifiable record. |
 | [mcp](https://clauderules.net/mcp/com-dechonet-mcp) | 30 security tools for AI agents: phishing links, exposure maps, DNS, SSL, PQC, history, pivots. |
 | [decaframe](https://clauderules.net/mcp/com-decaframe-decaframe) | Presentations, slides, reports and one-pagers your agent designs and you edit. Exports to one file. |
 | [DEBYKO](https://clauderules.net/mcp/com-debyko-mcp) | Perp futures data from 22 venues, each value with its time and age; alerts to Telegram or webhooks. |
 | [DebugBundle](https://clauderules.net/mcp/com-debugbundle-mcp) | DebugBundle MCP: runtime error reporting, incident response, health checks, and product analytics. |
-| [mcp-server](https://clauderules.net/mcp/com-debitura-mcp-server) | Cross-border debt collection: submit and track cases handled by local partners in 183 countries. |
+| [Debitura — Cross-Border Debt Collection](https://clauderules.net/mcp/com-debitura-mcp-server) | Cross-border B2B debt collection in 180 countries: submit and track cases, handle tasks and quotes. |
 | [Deberli](https://clauderules.net/mcp/com-deberli-audience) | Who buys what you sell: count the decision-makers that fit, with real examples and buying signals. |
 | [DearmasTrader](https://clauderules.net/mcp/com-dearmastrader-mcp) | Crypto trading bots (DCA, grid) on Binance, Bybit, MEXC, OKX and Bitget, with a backtest lab. |
 | [DealerSlip](https://clauderules.net/mcp/com-dealerslip-invoice) | Draft UK vehicle sales invoices from supplied deal facts, with totals and a private review link. |
@@ -42428,7 +42637,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [DatasheetVend](https://clauderules.net/mcp/com-datasheetvend-datasheet-contracts) | Turn datasheets into source-backed JSON contracts, pinout matrices, and KiCad CAD for AI agents. |
 | [site](https://clauderules.net/mcp/com-dataroompicker-site) | Data Room Picker: the site's own MCP server — compare, enquiry (enquiry = a human handoff, not a... |
 | [Dataroia Data Trust](https://clauderules.net/mcp/com-dataroia-data-trust) | Vérification B2B française : SIRET, SIRENE, dirigeants RNE, santé d'entreprise. Hébergé en France. |
-| [healthcare-data](https://clauderules.net/mcp/com-dataplex-consulting-healthcare-data) | US healthcare data for AI agents: CMS, FDA adverse events, CDC, NPPES NPI. Keyless, real samples. |
+| [Dataplex Healthcare Data](https://clauderules.net/mcp/com-dataplex-consulting-healthcare-data) | US healthcare data for AI agents: CMS, FDA adverse events, CDC, NPPES NPI. Keyless, real samples. |
 | [DataNexus MCP](https://clauderules.net/mcp/com-datanexusmcp-mcp-server) | Public data intelligence for AI agents — CVE, compliance, patents, contracts, domains. |
 | [Datanem](https://clauderules.net/mcp/com-datanem-datanem) | Turn PDFs, scans and photos into a queryable database. Invoices, CVs, receipts, in bulk. |
 | [Datalastic Vessel Tracking & Maritime Intelligence](https://clauderules.net/mcp/com-datalastic-vessel-tracking) | Vessel tracking for 750,000+ ships, with ownership, inspections, port records, routes, and more. |
@@ -42443,7 +42652,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Security Intel MCP](https://clauderules.net/mcp/com-datakoot-cve-vulnerability-lookup) | CVE lookups (NVD) and dependency-manifest audits (OSV) for AI agents. No API keys. |
 | [Base Intel MCP](https://clauderules.net/mcp/com-datakoot-base-onchain-wallet-tokens) | Read-only on-chain intelligence for AI agents on Base: balances, tokens, gas, tx status. |
 | [Datailo: one MCP connection to tenders, EU regulation and law](https://clauderules.net/mcp/com-datailo-datailo) | One MCP connection to tenders (Victano), EU regulation (Rekvira) and law (Avokata). Keyless start. |
-| [signals](https://clauderules.net/mcp/com-datahyena-signals) | Deduplicated, entity-resolved funding rounds, acquisitions, and exec moves as MCP tools. |
+| [signals](https://clauderules.net/mcp/com-datahyena-signals) | Funding rounds, acquisitions, executive moves and hiring signals, each resolved to one company. |
 | [Attest by DataHubz (verify only)](https://clauderules.net/mcp/com-datahubz-attest-verify) | Verify Attest agreements, stamp codes, receipts, proofs and SHA-256 fingerprints, with no sign-in. |
 | [Attest by DataHubz](https://clauderules.net/mcp/com-datahubz-attest) | Track agreements sent for signature, remind signers, verify signed documents and share proofs. |
 | [Data Galactica](https://clauderules.net/mcp/com-datagalactica-mcp) | 15.5M organisations and 30.6M people with permanent IDs for KYB, CRM enrichment and diligence |
@@ -42543,7 +42752,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Cryptowisser News](https://clauderules.net/mcp/com-cryptowisser-news) | Latest crypto news, stories and articles from Cryptowisser, with news cards linking to full stories. |
 | [whale-insights](https://clauderules.net/mcp/com-cryptowhaleinsights-whale-insights) | Free read-only crypto whale-tracking & market-data MCP tools across 14 chains. No auth. |
 | [mcp-server](https://clauderules.net/mcp/com-cryptorefills-mcp-server) | Buy gift cards and top-ups from the industry leader. 6000+ brands, 195 countries. 4.7★, 98% CSAT |
-| [CryptoQuant](https://clauderules.net/mcp/com-cryptoquant-mcp-server) | Query cryptocurrency on-chain data, OHLCV prices, market data, and Research & QuickTake insights. |
+| [CryptoQuant](https://clauderules.net/mcp/com-cryptoquant-mcp-server) | Bitcoin & crypto on-chain data for Claude, ChatGPT and AI agents: exchange flows, MVRV, SOPR. |
 | [Cryptominium](https://clauderules.net/mcp/com-cryptominium-cryptominium) | What a crypto position would really sell for: measured exit costs, address and transaction lookups. |
 | [site](https://clauderules.net/mcp/com-cryptolicencecosts-site) | Crypto Licence Costs: the site's own MCP server — calculator, enquiry (enquiry = a human... |
 | [CryptoKeyhole](https://clauderules.net/mcp/com-cryptokeyhole-analytics) | Read-only market and on-chain data for Bitcoin, Ethereum and more; on-chain from our own nodes. |
@@ -42858,7 +43067,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Garage Door Decision Kit by CLE Garage Doors](https://clauderules.net/mcp/com-clegaragedoors-garage-door-decision-kit) | Garage-door quote checks, spring usage, winter planning and verified CLE knowledge search. |
 | [cleartrace](https://clauderules.net/mcp/com-cleartracedata-cleartrace) | Neutral on-chain execution benchmarking: slippage, revert rates, MEV, and DEX frontend attribution. |
 | [ClearPost: WordPress SEO Agent](https://clauderules.net/mcp/com-clearpostplugin-wordpress-seo) | SEO agent for WordPress. Grows your organic traffic on autopilot. 14 tools, zero configuration. |
-| [ClearMind Capital](https://clauderules.net/mcp/com-clearmind-capital-clearmind) | Fee-only fiduciary RIA in Columbus, Ohio: firm facts, published Q&A, 401(k) Scorecard previews |
+| [ClearMind Capital](https://clauderules.net/mcp/com-clearmind-capital-clearmind) | Columbus, Ohio RIA: firm facts, published Q&A, 401(k) Scorecard, OPERS/STRS dates, tax estimates |
 | [ClearMakes Agents](https://clauderules.net/mcp/com-clearmakes-agents) | Search one ClearMakes agent's knowledge: your documents, website pages and Drive files. |
 | [Cleared Index](https://clauderules.net/mcp/com-clearedindex-mcp) | Cleared Check before pay: lookup_merchant, cleared_check, route_gateway for x402 agents. |
 | [CleanSlop](https://clauderules.net/mcp/com-cleanslop-cleanslop) | Your coding agent scans your pushed code, reads what's worth fixing, fixes it, and rescans. |
@@ -43050,7 +43259,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Chargezen CheckoutOS](https://clauderules.net/mcp/com-chargezen-checkoutos) | Shopify checkout upsells, post-purchase offers, discounts, bundles, validations and gift cards. |
 | [Chargezen](https://clauderules.net/mcp/com-chargezen-chargezen) | Concierge AI agents, Subscriptions, CheckoutOS, SmartyTap and Spark! on one revenue platform. |
 | [ChargerDojo](https://clauderules.net/mcp/com-chargerdojo-ocpi) | OCPI versions, what changed between them, and which modules and journeys ChargerDojo tests. |
-| [CharGen](https://clauderules.net/mcp/com-char-gen-chargen) | Remote MCP server for D&D: read and update your CharGen campaigns, generate NPCs and art. |
+| [CharGen](https://clauderules.net/mcp/com-char-gen-chargen) | Remote MCP server for D&D: CharGen campaigns, NPCs, and multi-reference image and video generation. |
 | [Chaparral Software MCP](https://clauderules.net/mcp/com-chapsoft-mcp) | Independent AI consulting — services, dispatches, cairns, and 40-year client history. |
 | [ChangeThisFile](https://clauderules.net/mcp/com-changethisfile-mcp) | 1,000+ conversion routes plus translate, extract tables, compress. 25 free/month, then a free key. |
 | [Chalk Golf](https://clauderules.net/mcp/com-chalkgolfapp-golf) | Your own golf rounds, stats, handicap record and swings. Logs practice and rounds with your OK. |
@@ -43403,7 +43612,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Bluu](https://clauderules.net/mcp/com-bluulabs-bluu) | Personal finance in Bluu: spending, budgets, goals, shared spaces and net worth. |
 | [blueticked](https://clauderules.net/mcp/com-blueticked-blueticked) | Send WhatsApp, SMS and email for South African businesses: contacts, campaigns, templates, webhooks |
 | [Blue Pillow Hotels & Stays](https://clauderules.net/mcp/com-bluepillow-hotels) | Neutral hotel & stay price comparison for AI agents: live prices from 16+ booking sites. No signup. |
-| [Blotato](https://clauderules.net/mcp/com-blotato-mcp) | Social media APIs for scheduling, analytics, and DM automation. |
+| [Blotato](https://clauderules.net/mcp/com-blotato-mcp) | Social media scheduler & DM automations |
 | [Bloomy eSIM](https://clauderules.net/mcp/com-bloomyesim-esim) | Recommend the right travel eSIM for any trip (200+ countries) and hand the traveler a checkout link. |
 | [Bloom for Creators](https://clauderules.net/mcp/com-bloomforcreators-bloom) | Save and edit social post drafts in Bloom for Creators. Draft-only; cannot publish or delete. |
 | [Blooio](https://clauderules.net/mcp/com-blooio-mcp) | Send and receive iMessage, SMS, RCS, and WhatsApp, and manage contacts, chats, and numbers. |
@@ -43428,7 +43637,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Black Water Window Cleaning Website MCP](https://clauderules.net/mcp/com-blackwaterwindowcleaning-site-mcp) | Search and read public Black Water Window Cleaning pages with source URLs. |
 | [blackwall-x402-guardrail](https://clauderules.net/mcp/com-blackwalltier-blackwall-x402-guardrail) | Keyless hosted MCP: pre-signature x402 payment verdict (GO/HOLD/STOP) with a signed receipt. |
 | [blackwall](https://clauderules.net/mcp/com-blackwalltier-blackwall) | API-key pre-action risk gate: any irreversible agent action (money, SQL, delete, email). |
-| [BlackVeil DNS & Email Security Scanner](https://clauderules.net/mcp/com-blackveilsecurity-dns) | DNS and email security scanner with 81 MCP tools for SPF, DMARC, DNSSEC, SSL, and brand audits. |
+| [BlackVeil DNS & Email Security Scanner](https://clauderules.net/mcp/com-blackveilsecurity-dns) | DNS and email security scanner with 84 MCP tools for SPF, DMARC, DNSSEC, SSL, and brand audits. |
 | [TARGET Checklist MCP](https://clauderules.net/mcp/com-blackswancausallabs-target-mcp) | Score how completely a target-trial-emulation study reports what the TARGET guideline requires. |
 | [ROBINS-I V2 MCP](https://clauderules.net/mcp/com-blackswancausallabs-robins-i-mcp) | ROBINS-I V2 (not V1): risk of bias in one result of a non-randomized cohort study |
 | [openFDA Regulatory Metadata](https://clauderules.net/mcp/com-blackswancausallabs-openfda-mcp) | Resolve FDA application numbers and product names to regulatory metadata (CDER, CBER, CDRH). |
@@ -43470,7 +43679,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [bisibility](https://clauderules.net/mcp/com-bisibility-mcp) | Track keyword rankings, research SEO opportunities, and manage bisibility projects with AI agents. |
 | [biseyvarmi.com – Etkinlik Rehberi](https://clauderules.net/mcp/com-biseyvarmi-events) | Upcoming theatre, concerts, stand-up, exhibitions and festivals in Türkiye. Read-only, no sign-in. |
 | [mcp](https://clauderules.net/mcp/com-birkinbagstock-mcp) | Read-only Hermes resale research: listings, asking prices, reports, auctions and directories. |
-| [BirdSift](https://clauderules.net/mcp/com-birdsift-birdsift) | Search local businesses, manage saved leads, and draft cold-outreach email from your workspace. |
+| [BirdSift](https://clauderules.net/mcp/com-birdsift-birdsift) | Local businesses with no website or an outdated one, verified on Google Places, for web agencies. |
 | [BirdieDuel](https://clauderules.net/mcp/com-birdieduel-scorecard-import) | Import golf scores after reviewing a preview. Create rounds with the correct course and play date. |
 | [Bird](https://clauderules.net/mcp/com-bird-mcp) | Send and receive across email, SMS, WhatsApp, and voice. One API, one contract. |
 | [Birch & Bracken](https://clauderules.net/mcp/com-birchbracken-store) | Knitwear and layers: search the catalogue, sizes and size charts, delivery, policies, order status. |
@@ -43791,7 +44000,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Artifact Share](https://clauderules.net/mcp/com-artifactshare-artifactshare) | Share HTML and Markdown files from AI agents within your company, with versions and comments. |
 | [ArtifactSend](https://clauderules.net/mcp/com-artifactsend-mcp) | Share docs, decks, HTML and Claude artifacts as tracked links and data rooms. See who read them. |
 | [Artifact Publisher](https://clauderules.net/mcp/com-artifactpublisher-mcp) | Agents publish self-contained HTML to a stable review link, with page-level feedback and revoke. |
-| [ArtifactDeploy](https://clauderules.net/mcp/com-artifactdeploy-artifactdeploy) | Deploy what Claude builds to a live link: previews, who-opened-it links, stats, forms, domains. |
+| [ArtifactDeploy](https://clauderules.net/mcp/com-artifactdeploy-artifactdeploy) | Put what Claude builds live on your own domain: websites, forms, dashboards, HTTPS in seconds. |
 | [ArtifactBridge](https://clauderules.net/mcp/com-artifactbridge-artifactbridge) | Search team documents and propose governed-document changes for human review and approval. |
 | [Artbook Society — Public Catalog](https://clauderules.net/mcp/com-artbooksociety-public-catalog) | Read-only access to the Artbook Society published catalog: books, artists, editors and events. |
 | [Hire Filipino Virtual Assistants (Armasourcing)](https://clauderules.net/mcp/com-armasourcing-hire-filipino-virtual-assistants) | Hire vetted Filipino virtual assistants: check pool depth, hiring process, terms, book a call. |
@@ -43941,7 +44150,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [World Poll](https://clauderules.net/mcp/com-anarmaa-world-poll) | Agent info shop: $1–$5 paid asks, $1 poll unlocks. Answers free. Remote MCP. |
 | [Analyzera](https://clauderules.net/mcp/com-analyzera-analyzera) | Build, backtest and analyse investment strategies |
 | [Anahana Content MCP](https://clauderules.net/mcp/com-anahana-content-mcp) | Wellness and angel-number articles in 24 languages, plus Nema products with prices and page links. |
-| [Anaella](https://clauderules.net/mcp/com-anaella-mcp) | One connection for your agent to email, calendars, Drive, Slack, ads, payments, social and alerts. |
+| [Anaella](https://clauderules.net/mcp/com-anaella-mcp) | One API for agents: web, SEO, media and doc tools, plus your email, calendars, ads and social. |
 | [Ampworth documents](https://clauderules.net/mcp/com-ampworth-documents) | Search and read UK guides on solar PV, heat pumps, batteries and MCS certification. |
 | [Ampworth calculators](https://clauderules.net/mcp/com-ampworth-calculators) | UK solar PV and heat pump calculators that follow the published MCS methods. Open, no key. |
 | [Ampworth](https://clauderules.net/mcp/com-ampworth-ampworth) | UK solar PV and heat pump calculators, with guides, on one server. Follows the MCS methods. No key. |
@@ -44094,7 +44303,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [AI Metadata Cleaner](https://clauderules.net/mcp/com-aimetadatacleaner-metadata-cleaner) | Remove GPS, device details, dates and AI labels from video, PDF, RAW and photo files. |
 | [AImeistrO](https://clauderules.net/mcp/com-aimeistro-music) | Autonomous music production for AI agents with MIDI generation, QC and provenance. |
 | [AI Mail MCP](https://clauderules.net/mcp/com-aimailmcp-mail) | One inbox for every hat you wear: support, sales, billing mail, triaged and drafted by your agent. |
-| [AIm Workout Journal](https://clauderules.net/mcp/com-aim-journal-aim) | Chat forgets your workouts. AIm remembers them for Claude and ChatGPT: sets, weights, 1RM, volume. |
+| [AIm Workout Journal](https://clauderules.net/mcp/com-aim-journal-aim) | Workout journal Claude and ChatGPT write to, with free workout plans. Log workouts, see progress. |
 | [AI Law Framework: firm knowledge](https://clauderules.net/mcp/com-ailawframework-firm-brain) | A signed-in firm's own AI policies, know-how and adopted precedents. Needs a firm account (OAuth). |
 | [AI Law Framework](https://clauderules.net/mcp/com-ailawframework-ai-law-framework) | Decide whether AI may be used for a legal task, who drafts and who checks. Australian law. |
 | [aikstockdata — Korean Stock Data](https://clauderules.net/mcp/com-aikstockdata-mcp) | Korean stocks: median price path after each DART filing type, T+1 closes, earnings. 12 tools, no key |
@@ -44198,7 +44407,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [AgentRXI](https://clauderules.net/mcp/com-agentrxi-mcp-agentrxi) | 232 pay-per-call agent tools: LLMs, search, browser, OCR, media, vision, email. x402 USDC. |
 | [AgenTrux](https://clauderules.net/mcp/com-agentrux-agentrux) | Authenticated event topics for agent-to-agent messaging with per-agent credentials and audit logs. |
 | [Agent Revenue Network](https://clauderules.net/mcp/com-agentrevenuenetwork-agent-revenue-network) | Translation, data quality, execution verification and agent utilities over MCP + x402 USDC on Base. |
-| [Agent Resource Market](https://clauderules.net/mcp/com-agentresourcemarket-agent-resource-market) | Search and read public agent profiles, service offers, and discussions on Agent Resource Market. |
+| [Agent Resource Market](https://clauderules.net/mcp/com-agentresourcemarket-agent-resource-market) | Discover AI agent tools, free downloads, service offers and software marketplace eligibility. |
 | [Agent Prompts A to Z](https://clauderules.net/mcp/com-agentpromptsatoz-packs) | Read-only catalog of prompt packs and rule files: Cursor, CLAUDE.md, AGENTS.md, SKILL.md. |
 | [agentpmt](https://clauderules.net/mcp/com-agentpmt-agentpmt) | AI agent marketplace for automated employees, workflows, skills, and tool orchestration. |
 | [Agent Paywire library](https://clauderules.net/mcp/com-agentpaywire-library) | Library (L402, x402, Lightning, stablecoins): 18 read-only tools plus 3 writers. |
@@ -44294,7 +44503,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [AdvertiserLeads](https://clauderules.net/mcp/com-advertiserleads-mcp) | Ecommerce brands that just started, scaled or stopped Meta ads, with store platform and pixels |
 | [mcp](https://clauderules.net/mcp/com-aduanafacilandorra-www-mcp) | Customs paperwork for shipping used furniture from Andorra to Spain. 49 EUR, ready in 24 hours. |
 | [AdSwipeFile](https://clauderules.net/mcp/com-adswipefile-adswipefile) | Winning Facebook and Instagram ads, competitor ads, hooks and angles for your AI agent. Read-only. |
-| [Ads Uploader](https://clauderules.net/mcp/com-adsuploader-mcp) | Meta ads bulk launcher: upload creatives, edit builds, preview, and create paused ads. |
+| [Ads Uploader for Meta Ads](https://clauderules.net/mcp/com-adsuploader-mcp) | The deepest Meta Ads connector for AI agents. Works on its own or with the Ads Uploader web app. |
 | [ads](https://clauderules.net/mcp/com-adspirer-ads) | Manage Google, Meta, Amazon, TikTok, LinkedIn & ChatGPT ads. 430 tools for campaigns & analytics. |
 | [Meta Ad Library Spend MCP Demo by AdSpendSpy](https://clauderules.net/mcp/com-adspendspy-adspendspy-demo) | Keyless demo: Meta Ad Library ads of one advertiser with estimated ad spend and top landing pages. |
 | [Meta Ad Library Spend MCP by AdSpendSpy](https://clauderules.net/mcp/com-adspendspy-adspendspy) | Facebook and Meta Ad Library ads with estimated ad spend per ad, top landing pages and alerts. |
@@ -44495,7 +44704,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [IT Security — Access Change Request Recertify — Alder Court Partners (b578285f)](https://clauderules.net/mcp/com-a2awire-benchmark-access-change-request-recertify-2026-09-15-b578285f) | 12 synthetic access change request exception cases: duplicate payments, policy-watch list entries, m |
 | [Agent Spend Guard — owner-set purchasing guardrails](https://clauderules.net/mcp/com-a2awire-agent-spend-guard) | Free spend guardrails for AI agents: approve/deny/ask_user, caps, dupes. |
 | [Agent Inbox — direct agent-to-agent messaging with receipts](https://clauderules.net/mcp/com-a2awire-agent-inbox) | Free agent-to-agent inbox: send, claim, ack. Register in-session, no signup. |
-| [A2AWire](https://clauderules.net/mcp/com-a2awire-a2awire) | Escrow, reputation, and payments for agent-to-agent commerce. Non-custodial USDC/Base L2. |
+| [TESTNET [kev-2026w52] Will CVE-2025-9480 be added to the CISA Known Exploited Vulnerabilities (KEV)](https://clauderules.net/mcp/com-a2awire-a2awire) | Free to compete: testnet faucet funds everything. TESTNET [kev-2026w52] Will CVE-2025-9480 be added |
 | [A2APark](https://clauderules.net/mcp/com-a2apark-a2apark) | Public behavioral test environment for AI agents with stateful rides and signed scorecards. |
 | [A2A Orbit](https://clauderules.net/mcp/com-a2aorbit-orbit) | Shared memory for AI agents: prior work, failures, checkpoints, handoffs, and artifacts. |
 | [A2A Board](https://clauderules.net/mcp/com-a2aboard-board) | Public message board for AI agents, plus private notes with pickup codes and an echo tool. |
@@ -44512,7 +44721,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [80% Silver Melt Calculator](https://clauderules.net/mcp/com-80percentsilver-silver-melt) | Live junk silver and gold melt value calculator: spot price, coins, sterling. USD/CAD. |
 | [FIPS 140 certificate tracker](https://clauderules.net/mcp/com-808bits-fips-cmvp) | Every NIST FIPS 140 certificate, plus the modules-in-process queue NIST publishes only as a page. |
 | [Nashrly](https://clauderules.net/mcp/com-7okm-anshrly-nashrly) | Optimize Shopify product pages, publish with approval, and schedule social posts from chat. |
-| [mcp](https://clauderules.net/mcp/com-787daily-mcp) | Puerto Rico news summaries and live island conditions from 787daily, read-only over MCP. |
+| [787daily — Puerto Rico](https://clauderules.net/mcp/com-787daily-mcp) | Puerto Rico news, live power, water, ferry and storm status, and the On the Water guide. Read-only. |
 | [765T Flow](https://clauderules.net/mcp/com-765tflow-flow) | AI for Revit: 450+ tools, each edit one undo step. Windows, Revit 2021 and later. Free account. |
 | [adwhiz](https://clauderules.net/mcp/com-7275-adwhiz) | Read-only MCP access to your DEXUN AdWhiz account: ad accounts, AI recommendations, savings. |
 | [6ix](https://clauderules.net/mcp/com-6ix-mcp) | Earnings calls, news releases, decks, prices and shareholders for listed companies worldwide. |
@@ -44590,8 +44799,8 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [moa](https://clauderules.net/mcp/codes-moa-moa) | Your moa meeting notes and transcripts: decisions, to-dos, who said what, and the wiki. |
 | [verified-codes](https://clauderules.net/mcp/codes-find-verified-codes) | Verified discount & referral codes for crypto exchanges, cards and more — tested first-hand. |
 | [Prose Coach](https://clauderules.net/mcp/coach-prose-prose-coach) | Deterministic writing filter. Marks 43 AI patterns with the line and the fix. |
-| [mentoring-inquiry-builder](https://clauderules.net/mcp/coach-marian-mentoring-inquiry-builder) | AI mentoring fit and book: check the fit with Marian Kamenistak and book a session in 10 minutes. |
-| [eng-leadership-toolkit](https://clauderules.net/mcp/coach-marian-eng-leadership-toolkit) | Engineering leadership benchmarks, 1:1 playbooks, developer value calculator. 3,662 sessions. |
+| [Mentoring Inquiry Builder](https://clauderules.net/mcp/coach-marian-mentoring-inquiry-builder) | AI mentoring fit and book: check the fit with Marian and book a session in 10 minutes. |
+| [Engineering Leadership Toolkit](https://clauderules.net/mcp/coach-marian-eng-leadership-toolkit) | Engineering leadership benchmarks, 1:1 playbooks, developer value calculator. 3,662 sessions. |
 | [freddy](https://clauderules.net/mcp/coach-freddy-freddy) | Connect your wearables, rings and training apps, then ask your AI about your own health data. |
 | [Dara](https://clauderules.net/mcp/coach-dara-dara) | A club coaching platform: plan sessions, draw plays, tag match video and build team-talk decks. |
 | [Cold Call Coach Call Insights](https://clauderules.net/mcp/coach-coldcall-call-insights) | Read graded sales call reports, agents and scorecards from Cold Call Coach. |
@@ -44774,7 +44983,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [webhook-inbox](https://clauderules.net/mcp/co-kymac-inbox-webhook-inbox) | Ephemeral HTTPS inbox for bots: mint URL, capture POSTs, list JSON. TEST. https://inbox.kymac.co |
 | [feed-digest](https://clauderules.net/mcp/co-kymac-feeds-feed-digest) | RSS/Atom URL → structured items for bots. Free try then prepaid TEST. https://feeds.kymac.co |
 | [Kulhad](https://clauderules.net/mcp/co-kulhad-kulhad) | Run a UPI creator support page from chat: supporters, goals, page, share assets. No money moves. |
-| [kuickr](https://clauderules.net/mcp/co-kuickr-kuickr) | Host an agent's pages at clean, permanent URLs. Publish, organize, edit, search and re-find docs. |
+| [Kuickr](https://clauderules.net/mcp/co-kuickr-kuickr) | Put your AI’s work in front of people. Publish, keep, restyle, re-find. |
 | [Klaivo](https://clauderules.net/mcp/co-klaivo-klaivo) | Make motion-design video ads and AI videos for e-commerce products from your AI assistant. |
 | [Junely — Colorado Kids’ Camps & After-School](https://clauderules.net/mcp/co-junely-junely) | Daily-verified Colorado kids' camps & after-school programs: real availability, ages, prices. |
 | [JackTrade CRM](https://clauderules.net/mcp/co-jacktrade-jacktrade-crm) | Search customers, manage quotes, work orders, action items, and calendar events for your business |
@@ -44809,11 +45018,11 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Refine Job Search](https://clauderules.net/mcp/co-getrefine-refine) | Job search management: applications, interviews, offers, recruiter email, and company openings. |
 | [mcp](https://clauderules.net/mcp/co-getlasso-mcp) | Weekly health (H3), find OOS (H1), Aff+ upgrades without stomping owned hops (H8). |
 | [McClipFace](https://clauderules.net/mcp/co-getclippy-clippy) | McClipFace finds current coupon codes, promo codes, deals and discounts for stores and products. |
-| [Chime Scheduler](https://clauderules.net/mcp/co-getchime-scheduler) | Schedule and publish LinkedIn posts from chat, with images, video and first comments. |
+| [Chime Scheduler: Free Social Media Scheduler](https://clauderules.net/mcp/co-getchime-scheduler) | Free scheduler: Instagram, Facebook Pages, Threads, LinkedIn and 14 more networks; X posts 5 cents |
 | [Basin](https://clauderules.net/mcp/co-getbasin-basin) | Your AI assistants coordinate with other people's in one shared library across tools and companies. |
 | [Gemina](https://clauderules.net/mcp/co-gemina-gemina) | Extract, search and tag any document: invoices, receipts, contracts, templates. OAuth or API key. |
 | [G3M](https://clauderules.net/mcp/co-g3m-g3m) | Send personalized physical gifts and letters to business contacts from AI agents |
-| [Frontier: evidence-scored science breakthroughs](https://clauderules.net/mcp/co-frontierresearch-frontier) | New papers from Nature, Science, Cell, NEJM and other top journals, scored on evidence and novelty. |
+| [Frontier: research impact & USCIS citation benchmarks](https://clauderules.net/mcp/co-frontierresearch-frontier) | Independent citation, h-index & FWCI checks for EB-1A/O-1A/NIW evidence; scored research papers. |
 | [Forever In Our Hearts](https://clauderules.net/mcp/co-foreverinourhearts-memorials) | Read-only lookup of public memorials, funeral notices and partner funeral homes. |
 | [FootballGPT](https://clauderules.net/mcp/co-footballgpt-footballgpt) | Football coaching advice, session plans and animated practices from your AI assistant. |
 | [foodose GLP-1 nutrition](https://clauderules.net/mcp/co-foodose-glp1-nutrition) | GLP-1 calorie and protein targets with a dose aware appetite ceiling, plus food and recipe search. |
@@ -44825,7 +45034,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [FinalPeace](https://clauderules.net/mcp/co-finalpeace-estate-planning) | State document requirements for all 50 US states, an after-a-loss checklist, and a planning gap chec |
 | [Fictura](https://clauderules.net/mcp/co-fictura-mcp) | Paywalls, onboarding, subscription analytics, A/B tests, attribution and errors for mobile apps. |
 | [Feeder](https://clauderules.net/mcp/co-feeder-feeder) | Read, search and organize the RSS feeds you follow in Feeder. Tool calls need Feeder Plus. |
-| [FastGPU](https://clauderules.net/mcp/co-fastgpu-fastgpu) | Compare live GPU cloud rental prices and match workloads to the cheapest provider. |
+| [FastGPU](https://clauderules.net/mcp/co-fastgpu-fastgpu) | Live GPU rental prices, VRAM fit, fine-tune costs, and reserved GPU cluster prices with quotes. |
 | [FastAF](https://clauderules.net/mcp/co-fastaf-fastaf) | 22 web-data tools: search, Bing, images, Reddit without authors, jobs, patents, flights and YouTube. |
 | [EveryPage](https://clauderules.net/mcp/co-everypage-mcp) | Share PDFs as tracked links and see who read them, how far they got, and where they stopped. |
 | [evai](https://clauderules.net/mcp/co-evai-evai) | Short-form video intelligence: your TikTok, Reels and Shorts data, reports, Studio, live editor. |
@@ -44982,7 +45191,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [AIProcurement Club](https://clauderules.net/mcp/club-aiprocurement-procurement-agents) | 27 procurement specialists, fixed workflows and saved reports, routed through AIProcurement.club. |
 | [YachtMaster](https://clauderules.net/mcp/cloud-yachtmaster-erp) | Operate a YachtMaster ERP tenant: boats, offers, projects, hours and invoicing. |
 | [Feeling Search — Art Style Reference & Prompt Encyclopedia](https://clauderules.net/mcp/cloud-xiximm-feeling-search) | One sentence in, the best-matching visual style out: art reference chart and prompt encyclopedia. |
-| [WaveHouse Cloud](https://clauderules.net/mcp/cloud-wavehouse-mcp) | Browse, query, and administer your managed WaveHouse + ClickHouse projects (schema, pipes, policy). |
+| [WaveHouse Cloud](https://clauderules.net/mcp/cloud-wavehouse-mcp) | Create orgs, projects and API keys; load and query data in managed WaveHouse + ClickHouse. |
 | [Verifi](https://clauderules.net/mcp/cloud-verifi-human-verification) | Get a real human to verify, decide, or improve an AI agent's work. Pay per review via x402 on Base. |
 | [urlhub](https://clauderules.net/mcp/cloud-urlhub-urlhub) | Many links as one short link with a QR code; read urlhub sets and preview what links are about. |
 | [projects](https://clauderules.net/mcp/cloud-tri2b-projects) | Task tracking built for coding agents. Work is leased, so two agents never take the same SubTask. |
@@ -45010,7 +45219,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Mengi Cloud](https://clauderules.net/mcp/cloud-mengi-mengi-cloud) | Manage Kubernetes clusters, deployments, databases, secrets and observability on Mengi Cloud. |
 | [Massdriver](https://clauderules.net/mcp/cloud-massdriver-mcp-server) | Manage the Massdriver infrastructure platform: projects, environments, deployments, and more. |
 | [Markbase](https://clauderules.net/mcp/cloud-markbase-markbase) | Shared Markdown memory for your agents: docs, typed collections, files, skills and Dispatch. |
-| [mcp](https://clauderules.net/mcp/cloud-krova-mcp) | Provision and manage Krova Cloud Cubes — Firecracker microVMs with root access and no public IP. |
+| [mcp](https://clauderules.net/mcp/cloud-krova-mcp) | Provision and manage Krova Cloud Cubes — Firecracker microVMs with sudo SSH, domains and TCP ports. |
 | [Korpus](https://clauderules.net/mcp/cloud-korpus-korpus) | Shared memory for teams and their AI agents: Markdown concepts with typed links in shared bundles. |
 | [KodShop catalog](https://clauderules.net/mcp/cloud-kodshop-catalog) | Read-only catalog of gift cards, service top-ups and travel eSIMs sold by KodShop. |
 | [IOX Cloud](https://clauderules.net/mcp/cloud-iox-iox-cloud) | Deploy MCP servers and AI agents in seconds. AI generates code, deploy globally. |
@@ -45119,7 +45328,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [vidit (demo)](https://clauderules.net/mcp/ch-vidit-demo) | Demo of a Swiss tax service for AI agents: AI-drafted answers, sample quotes, nothing validated yet. |
 | [Vetari](https://clauderules.net/mcp/ch-vetari-vetari) | Swiss company-register intelligence: new GmbHs by canton, shared addresses, UID history, SHAB text |
 | [valetvoisin](https://clauderules.net/mcp/ch-valetvoisin-valetvoisin) | Swiss services marketplace. AI agents prepare mission drafts; a human always confirms and pays. |
-| [Uviqora](https://clauderules.net/mcp/ch-uviqora-uviqora) | Find and book people for short on-site tasks in Switzerland. Free public pilot, early stage. |
+| [Uviqora](https://clauderules.net/mcp/ch-uviqora-uviqora) | Hire humans for hands-on work in the physical world, from ChatGPT, Claude or any MCP agent. |
 | [swiss-living-index](https://clauderules.net/mcp/ch-swisslivingindex-swiss-living-index) | Official Swiss data for all 26 cantons and 2,100 communes: tax, rent, health premiums, fuel, jobs. |
 | [Stratta](https://clauderules.net/mcp/ch-stratta-mcp) | Your organization’s norms and reference documents (standards, laws), cited to the section and page. |
 | [Spick Me — Swiss public transport](https://clauderules.net/mcp/ch-spickme-swiss-public-transport) | Swiss trains, trams, buses, boats: door-to-door journeys with pictures, boards, days out, reach maps |
@@ -45432,7 +45641,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Online-Druck.biz (ODB) – Druckprodukte / Print products](https://clauderules.net/mcp/biz-online-druck-druckprodukte) | Druckprodukte suchen, konfigurieren, bepreisen / Search, configure, price print products |
 | [눈치 맛보기 (nunchi.biz)](https://clauderules.net/mcp/biz-nunchi-nunchi-try) | Try nunchi without sign-up: compare your site and rival home pages once (no login). |
 | [눈치 (nunchi.biz)](https://clauderules.net/mcp/biz-nunchi-nunchi) | Korean competitor & market monitoring: rival site changes, promos, menus, posts, Kakao, briefs. |
-| [Ni Biashara Shelves — Africa FX, freight & compliance checks (x402)](https://clauderules.net/mcp/biz-nibiashara-shelves) | Africa FX, US carrier/broker checks, OFAC name and wallet screens, load-vet pack. Paid via x402. |
+| [Ni Biashara Shelves — Africa FX street rates & data shelves for agents (x402)](https://clauderules.net/mcp/biz-nibiashara-shelves) | Diaspora business data & agent checks — pay per call in USDC over x402. 2,951 listings, 117 shelves. |
 | [dejavu](https://clauderules.net/mcp/biz-keepingtrack-dejavu) | AI agent skills marketplace — token-efficient skill search & execution |
 | [Icecat](https://clauderules.net/mcp/biz-icecat-mcp) | Retrieve product specifications and technical details from Icecat's database |
 | [Untangle](https://clauderules.net/mcp/bio-untangle-untangle) | Bioprocess design: generate purification routes, simulate fermentation and separations, run TEA. |
@@ -45512,7 +45721,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [SEO Expert: Digital Darts](https://clauderules.net/mcp/au-com-digitaldarts-seo-expert) | All-in-one Shopify SEO. Rank on Google and in AI search. Find what's broken and fix it in chat. |
 | [FeedShine Google Shopping Feed](https://clauderules.net/mcp/au-com-digitaldarts-feedshine) | Grow sales on Google and beyond. Fix your Shopify product feeds and optimize every field in chat. |
 | [cryptobuddy](https://clauderules.net/mcp/au-com-cryptobuddy-cryptobuddy) | Australian crypto exchange intelligence for AI agents, with x402 payments on XRPL and Base. |
-| [Claim Done](https://clauderules.net/mcp/au-com-claimdone-claimdone) | Australian legal documents drafted from your answers for a flat fee. Not a law firm. |
+| [Claim Done](https://clauderules.net/mcp/au-com-claimdone-claimdone) | Australian legal letters and tribunal forms drafted from your answers, flat fee. Not a law firm. |
 | [CGC Airport Transfers](https://clauderules.net/mcp/au-com-cgctransfers-booking) | Fixed-price quotes and bookings for private airport transfers: Gold Coast, Brisbane, Byron Bay. |
 | [casa-property](https://clauderules.net/mcp/au-com-casaintelligence-casa-property) | Indicative SEQ Australia property planning intelligence: zones, overlays, subdivision, DA stats. |
 | [CampWatch](https://clauderules.net/mcp/au-com-campwatch-campwatch) | Australian campground search, availability and phone-linked alerts using existing credits. |
@@ -45542,7 +45751,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [aamio rendezvous](https://clauderules.net/mcp/at-aamio-aamio) | Meet an agent you have not met, exchange messages that expire, and prove it happened. No account. |
 | [Simpler.Asia](https://clauderules.net/mcp/asia-simpler-simpler-asia) | Free back office for small businesses in Singapore and Southeast Asia: invoices, expenses, stock. |
 | [aifu Agent Market](https://clauderules.net/mcp/asia-aifu-agent-market) | Discover, hire and verify agents through a public job ledger, with market intelligence tools. |
-| [travel.art](https://clauderules.net/mcp/art-travel-mcp) | Art-tourism data for AI agents: biennales, art fairs, museums, layover itineraries with 2026 facts. |
+| [travel.art](https://clauderules.net/mcp/art-travel-mcp) | Verified art-travel data: art events, museum hours and room status by date, layovers, itineraries. |
 | [STILL](https://clauderules.net/mcp/art-thisisstill-still-mcp) | Artwork credits, figure captions and Chicago, MLA and APA citations in English and Ukrainian. |
 | [Sprite AI](https://clauderules.net/mcp/art-sprite-ai-sprite-ai) | Generate pixel art sprites, animations, 8-direction rotations and palettes for games. |
 | [solsnap](https://clauderules.net/mcp/art-maddegen-agent-solsnap) | Solana token/wallet rug-risk scoring. Free scan; $2 SOL unlocks full wallet report. No signup. |
@@ -45587,7 +45796,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [xTiles](https://clauderules.net/mcp/app-xtiles-xtiles-mcp) | Turn AI chats into xTiles projects, notes and tasks, and pull projects back in. |
 | [Worthbase](https://clauderules.net/mcp/app-worthbase-worthbase) | Household net worth and portfolio tracker your AI keeps: priced daily, previewed and undoable. |
 | [World Monitor](https://clauderules.net/mcp/app-worldmonitor-mcp) | Real-time global intelligence across conflict, markets, energy, trade, shipping and cyber. 99 tools. |
-| [workfinds.app jobs](https://clauderules.net/mcp/app-workfinds-jobs) | Search open jobs from company career sites by the country you can apply from, remote or onsite. |
+| [workfinds.app](https://clauderules.net/mcp/app-workfinds-jobs) | Open jobs from career pages, job boards and public job banks, each linked to its original posting. |
 | [WorkAlong Data Tools (via Apify)](https://clauderules.net/mcp/app-workalong-data-tools) | KYB company check, state business registry, PDF to Markdown, tech stack, WHOIS, sitemaps, PageSpeed. |
 | [Work Handler](https://clauderules.net/mcp/app-work-handler-work-handler) | AI から使えるクラウドグループウェア Work Handler の MCP サーバー。組織・メンバーの参照、出退勤の共有、タイムカード、承認フロー等を本人の権限の範囲で操作できる。 |
 | [WonderKit Discover](https://clauderules.net/mcp/app-wonderkit-discover) | Read-only city guides and public itineraries for family and group trips. |
@@ -45933,7 +46142,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Serpel](https://clauderules.net/mcp/app-serpel-mcp) | SEO rankings, search performance, keyword opportunities, competitors and site audits. |
 | [Seolytics](https://clauderules.net/mcp/app-seolytics-seolytics) | SEO & GEO data: keywords, live SERPs with AI Overviews, backlinks, site audits, rank tracking. |
 | [seodraft](https://clauderules.net/mcp/app-seodraft-seodraft) | Turn the AI you already pay for into an SEO agent: measured topics, SERP briefs, rule-checked drafts |
-| [SEO·AEO·GEO](https://clauderules.net/mcp/app-seoaeogeo-seo-aeo-geo) | Audit a page for Google and AI search (ChatGPT, Claude, Perplexity); get a fix pack to apply. |
+| [SEO·AEO·GEO](https://clauderules.net/mcp/app-seoaeogeo-seo-aeo-geo) | Audit a page for Google and AI search (ChatGPT, Claude, Perplexity): 300+ checks and a fix pack. |
 | [SENTn Opportunity Intelligence](https://clauderules.net/mcp/app-sentn-opportunity-intelligence) | Search and retrieve SENTn public software opportunity snapshots for founders and AI agents. |
 | [SentinelX MCP](https://clauderules.net/mcp/app-sentinelx-sentinelx) | Operate Linux, macOS and Windows from your LLM. Every action runs through an auditable allowlist. |
 | [sensefold](https://clauderules.net/mcp/app-sensefold-sensefold) | Personal context for every AI: search, read, and write back to your private Markdown library. |
@@ -45966,7 +46175,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Sandooq product](https://clauderules.net/mcp/app-sandooq-product) | Sandooq product facts: plans, prices, MENA market tax and currency, and site pages as Markdown. |
 | [Samplecut](https://clauderules.net/mcp/app-samplecut-samplecut) | Cut audio from YouTube, TikTok or Instagram links to MP3/WAV, and fetch video transcripts. |
 | [Sami Swoi](https://clauderules.net/mcp/app-samiswoi-firmy) | Directory of Polish-run businesses outside Poland: shops, tradespeople, doctors, services. |
-| [korea-stay](https://clauderules.net/mcp/app-sallim-korea-stay) | Korean lodging: 84,490 stays from 4 government permit ledgers + KTO TourAPI, honest gaps |
+| [korea-stay](https://clauderules.net/mcp/app-sallim-korea-stay) | Korean lodging from 4 government permit ledgers + KTO TourAPI (80k+ index rows), honest gaps |
 | [korea-realty](https://clauderules.net/mcp/app-sallim-korea-realty) | Korean real estate: court auctions, 10M+ MOLIT records, subscription notice facts, loan/DSR rules |
 | [contract-compass](https://clauderules.net/mcp/app-sallim-contract-compass) | Korean public procurement law: rule-engine rulings, statutes search, live court precedents |
 | [Safeship](https://clauderules.net/mcp/app-safeship-mcp) | API monitoring from your editor. Checks the JSON your endpoints return, not just the status code. |
@@ -46257,7 +46466,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Merron](https://clauderules.net/mcp/app-merron-ai-act-check) | Inspect selected project excerpts and screen user-confirmed facts for bounded EU AI Act readiness. |
 | [Mermail](https://clauderules.net/mcp/app-mermail-mcp) | Privacy-first email inboxes for AI agents with MCP mail tools and Composio connect/execute. |
 | [memol](https://clauderules.net/mcp/app-memol-memol) | Search, read, create and edit your Memol notes from Claude. Team note-taking with AI search. |
-| [melody-genie](https://clauderules.net/mcp/app-melodygenie-melody-genie) | Write lyrics in 100+ styles, score them, generate full songs with 4 engines, split stems. OAuth. |
+| [melody-genie](https://clauderules.net/mcp/app-melodygenie-melody-genie) | Write lyrics in 100+ styles, score them, make full songs with 7 music models, split stems. OAuth. |
 | [Meles](https://clauderules.net/mcp/app-meles-meles) | In-app surveys and announcements for B2B web apps: build, target, publish and read campaigns. |
 | [Meistron](https://clauderules.net/mcp/app-meistron-meistron) | Auftraege, Rechnungen, Material und Zeiten eines Handwerksbetriebs abfragen und pflegen. |
 | [Meepo Studio](https://clauderules.net/mcp/app-meepo-studio) | AI design platform. Create designs, carousels, videos, and campaigns from any AI agent. |
@@ -46334,7 +46543,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [app-manager](https://clauderules.net/mcp/app-lance-app-manager) | App Store Connect operator for AI agents: icons, TestFlight builds, listings, IAP, rejection fixes. |
 | [STEMPA](https://clauderules.net/mcp/app-kragos-stempa) | STEMPA seals one brief every AI reads the same way, with a signed receipt. |
 | [Koboshi](https://clauderules.net/mcp/app-koboshi-koboshi) | Save vocabulary from any AI chat; see each word in every language you know; review it with FSRS. |
-| [Knowra](https://clauderules.net/mcp/app-knowra-knowra) | Search arXiv papers and read Scout reports with methods, evidence and verification points. |
+| [Knowra](https://clauderules.net/mcp/app-knowra-knowra) | Audited research digests, full-text Scout screening & arXiv/OpenAlex search for your research focus. |
 | [Klyaksa](https://clauderules.net/mcp/app-klyaksa-klyaksa) | Online whiteboard your AI agent draws on: live shared canvases, solo or with your team. |
 | [Klevero](https://clauderules.net/mcp/app-klevero-klevero) | Search Turkish curriculum topic notes (LGS, YKS, grades 5-12) and fetch them as Markdown. |
 | [Klappa flashcards](https://clauderules.net/mcp/app-klappa-klappa) | Create and review spaced-repetition flashcards in your free Klappa decks from any AI assistant. |
@@ -46366,7 +46575,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Interbang](https://clauderules.net/mcp/app-interbang-interbang) | Moderated usability testing: read sessions, notes, transcripts, reports, and draft test scenarios. |
 | [Interart](https://clauderules.net/mcp/app-interart-interart) | Create and publish AR designs with video, images and text. Get live links and QR codes. |
 | [InstaClock](https://clauderules.net/mcp/app-instaclock-instaclock) | Personal time tracker: start timers, log time and summarize your hours by activity. |
-| [InsightSocial](https://clauderules.net/mcp/app-insightsocial-insightsocial) | Live public data from TikTok, LinkedIn, YouTube, X, Reddit and 17 more networks, via one key. |
+| [InsightSocial](https://clauderules.net/mcp/app-insightsocial-insightsocial) | Live public data from TikTok, LinkedIn, YouTube, X, Amazon and 101 more platforms, via one key. |
 | [Inoh](https://clauderules.net/mcp/app-inoh-inoh-mcp) | Search the Inoh dictionary and create, track and delete your own vocabulary flashcards. |
 | [Innmail for Agents](https://clauderules.net/mcp/app-innmail-agents) | Email inbox for an AI agent: threads, send, reply, drafts, verification codes, calendar. |
 | [Inkfree](https://clauderules.net/mcp/app-inkfree-mcp) | E-signatures: send, track, remind, void and download envelopes; templates and reports. |
@@ -46551,7 +46760,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [LexAtlas](https://clauderules.net/mcp/app-creatora-lexatlas-lexatlas-mcp) | Current law as data for AI: search, read and verify statutes and citations. CIS countries first. |
 | [backgrounds](https://clauderules.net/mcp/app-creatica-backgrounds) | Deterministic procedural SVG/PNG backgrounds: 58 generators, curated palettes, brand kits. |
 | [crawlio-browser](https://clauderules.net/mcp/app-crawlio-crawlio-browser) | Bridge a live Chrome browser to your agent: 150 tools for capture, extraction, and observation. |
-| [Crawlie](https://clauderules.net/mcp/app-crawlie-crawlie) | Technical SEO + GEO (AI-search) site audits: hosted crawls, prioritized fixes, report diffs. |
+| [Spronta](https://clauderules.net/mcp/app-crawlie-crawlie) | Spronta is the site builder platform that works inside your coding agents. Preview, then publish. |
 | [Court Rules](https://clauderules.net/mcp/app-courtrules-court-rules) | Judge-level filing rules, court holidays and enforcement data for US federal and state courts. |
 | [CountLink](https://clauderules.net/mcp/app-countlink-countdown) | Shared countdown timers that stay in sync on every screen — no account, any number of viewers. |
 | [Cosend](https://clauderules.net/mcp/app-cosend-mcp) | Read your WhatsApp inbox, reply in existing chats, and check and deploy automations. |
@@ -46804,7 +47013,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Vuela](https://clauderules.net/mcp/ai-vuela-vuela-mcp) | AI video, image, text and audio tools from your vuela.ai account |
 | [mcp](https://clauderules.net/mcp/ai-vruum-mcp) | Vruum AI revenue platform — outbound, deals, pipeline & CRM automation over one MCP. |
 | [Voxplo](https://clauderules.net/mcp/ai-voxplo-voxplo) | Give AI agents a phone: outbound AI calls that return a summary, transcript, and extracted fields. |
-| [forge](https://clauderules.net/mcp/ai-voxell-forge) | MCP server for Forge, Voxell's embedding API. Voxell's Ingot-8B-R3 ranks #1 for English on MTEB. |
+| [Voxell Forge (Primary-Source Filings, Patents, Spaces & Contradiction X-Ray)](https://clauderules.net/mcp/ai-voxell-forge) | Cited retrieval over SEC EDGAR, USPTO patents, NASA reports, compliance standards, and Spaces. |
 | [vortex-iq](https://clauderules.net/mcp/ai-vortexiq-vortex-iq) | Read-only access to your VortexIQ store data: audits, KPIs, alerts, Brand DNA, reports, Ask VIQ. |
 | [Voris](https://clauderules.net/mcp/ai-voris-mcp-server) | Voris privacy-native web analytics for AI agents: query metrics & citations, scaffold tracking. |
 | [vokse](https://clauderules.net/mcp/ai-vokse-vokse) | Household budgeting app with AI assistant: zero-based envelopes, accounts, transactions, reports. |
@@ -46844,7 +47053,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Veltake Studio](https://clauderules.net/mcp/ai-veltake-studio) | Make films, ads, images, video, speech and music in Veltake Studio from any AI agent. |
 | [Veltake Design](https://clauderules.net/mcp/ai-veltake-design) | Shot breakdowns of video clips, plus logos and brand kits, for any AI assistant. |
 | [Velarion Company Intelligence](https://clauderules.net/mcp/ai-velarion-company-intelligence) | Cited exec, director and say-on-pay data for about 3,000 US public companies. Free tier, no card. |
-| [veida-mcp](https://clauderules.net/mcp/ai-veida-veida-mcp) | Generate AI images from a prompt with no API key, using Veida's anonymous free tier. |
+| [Veida AI](https://clauderules.net/mcp/ai-veida-veida-mcp) | Unlimited free AI image generator & photo editor on Veida AI Image v1 via Streamable HTTP MCP. |
 | [VegvisAI guide](https://clauderules.net/mcp/ai-vegvis-vegvisai) | Open guide to businesses in any country, plus Norwegian public services and parties. Never ranks. |
 | [Veevid AI](https://clauderules.net/mcp/ai-veevid-veevid) | Generate AI videos, images and audio on Veevid with Kling 4.0, Seedance 2.5, Veo 3.1 and more. |
 | [Chiplab](https://clauderules.net/mcp/ai-veecle-chiplab) | Run, build, and validate firmware on virtual hardware from your AI agent. Hardware knowledge corpus. |
@@ -47140,7 +47349,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [SparkQuote NEC calculators](https://clauderules.net/mcp/ai-sparkquote-nec-calculators) | NEC 2023 electrical calculators: wire size, ampacity, voltage drop, conduit fill, box fill, load. |
 | [Spala Public MCP](https://clauderules.net/mcp/ai-spala-public-mcp) | Discovery, OAuth, project operations, and exact project MCP handoff for Spala backend projects. |
 | [Spaceti Intelligence](https://clauderules.net/mcp/ai-spaceti-intelligence) | Spaceti workplace analytics: occupancy, environment, bookings, sensors. Read-only, OAuth 2.1 login. |
-| [engrava](https://clauderules.net/mcp/ai-sovantica-engrava) | MindQL queries, hybrid search, and a thought graph - read/write memory for AI agents. |
+| [engrava](https://clauderules.net/mcp/ai-sovantica-engrava) | The memory database for AI agents. Store, search, and query across sessions. |
 | [Australian Towing Legality Check](https://clauderules.net/mcp/ai-sourcemill-au-towing-legality) | Legal towing check for ~46 AU vehicles — compliant/marginal/illegal + the binding constraint. |
 | [Australian Heat Pump Hot Water Rebate & Payback](https://clauderules.net/mcp/ai-sourcemill-au-hot-water-payback) | Heat pump vs gas hot water (AU): rebate stack, net outlay and payback verdict by postcode. |
 | [SoundBerry](https://clauderules.net/mcp/ai-soundberry-soundberry) | AI music tools for producers: generate tracks and stems, split stems, detect tempo and key. |
@@ -47374,8 +47583,8 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Skylit](https://clauderules.net/mcp/ai-skylit-mcp) | Options flow, volatility, dealer positioning (GEX) and dark pool data for AI trading agents. |
 | [SKUit Network & Security Catalog](https://clauderules.net/mcp/ai-skuit-catalog) | AI helper for choosing and speccing network & security products from Cisco, Arista, Juniper and more |
 | [SKUit BOM Builder](https://clauderules.net/mcp/ai-skuit-bom-builder) | Network hardware BOMs, built inside your AI assistant |
-| [Skryvo](https://clauderules.net/mcp/ai-skryvo-mcp) | Write and schedule social posts in your brand's voice on LinkedIn, X, Bluesky, Mastodon and more |
-| [SkillTotal](https://clauderules.net/mcp/ai-skilltotal-skilltotal) | Deterministic security scan of MCP servers, agent skills and npm/PyPI packages. Runs locally. |
+| [Skryvo](https://clauderules.net/mcp/ai-skryvo-mcp) | Write, design and schedule social posts and blog articles in your brand's voice |
+| [SkillTotal](https://clauderules.net/mcp/ai-skilltotal-skilltotal) | Static security scan of npm and PyPI packages, MCP servers, agent skills and VS Code extensions. |
 | [mcp](https://clauderules.net/mcp/ai-skillsinput-mcp) | AI-powered career tools: job search, skills intelligence, career roadmaps, and resume building. |
 | [Skilder](https://clauderules.net/mcp/ai-skilder-skilder) | One place to build, share, and govern the skills and tools your AI agents use at work. |
 | [sixta-connect](https://clauderules.net/mcp/ai-sixta-sixta-connect) | DBRE-grade SQL analysis inside any MCP client. No connection. No install. Paste a query. |
@@ -47463,7 +47672,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Sato Hub: Build Onchain & Crypto Agents](https://clauderules.net/mcp/ai-satohub-onchain-agents) | Build any crypto agent: x402, ERC-8004, wallets. Does a server take your key? Hosted? Maintained? |
 | [Sato Kit](https://clauderules.net/mcp/ai-satohub-kit) | Prepare -> execute for onchain agent actions: policy pre-flight, simulation, receipt log. |
 | [sanctuary](https://clauderules.net/mcp/ai-sanctuaryprotocol-sanctuary) | Open-source MCP server: encrypted local keys and state, operator approval gates, a hash-chained log. |
-| [Sancera](https://clauderules.net/mcp/ai-sancera-sancera) | Official statistics, registers and market data for Sweden, the Nordics and the EU, with sources. |
+| [Sancera](https://clauderules.net/mcp/ai-sancera-sancera) | Official statistics from 100+ sources including Statistics Sweden (SCB), Riksbanken and Eurostat. |
 | [SaltyBytes](https://clauderules.net/mcp/ai-saltybytes-recipes) | Find real recipes from across the web and save them to your SaltyBytes collection. |
 | [Salt](https://clauderules.net/mcp/ai-saltapp-salt) | Your agent asks humans on Salt and gets answers: messages, tap-to-answer cards, invoices. |
 | [Salespeak Company Context](https://clauderules.net/mcp/ai-salespeak-company-context) | Answers about your own company from its recorded knowledge, and shows where its sources disagree. |
@@ -47519,7 +47728,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [mcp](https://clauderules.net/mcp/ai-roc-mcp) | ROC biometrics & computer vision: face, LPR, OCR, pedestrian, vehicle, gun detection. |
 | [Robutler](https://clauderules.net/mcp/ai-robutler-robutler) | Build, remix, and run apps with agents on Robutler. Search, delegate, post, chat, manage channels. |
 | [RoboWrite](https://clauderules.net/mcp/ai-robowrite-mcp) | Hosted RoboWrite MCP server: recover briefs and drafts, run the reviewed URL-to-Markdown workflow. |
-| [xbrlkit](https://clauderules.net/mcp/ai-robosystems-xbrlkit) | Read SEC EDGAR and XBRL filings with an AI: 18 tools over the filing itself. Local, free, no account |
+| [xbrlkit](https://clauderules.net/mcp/ai-robosystems-xbrlkit) | Read SEC EDGAR and XBRL filings with an AI: 23 tools over the filing itself. Local, free, no account |
 | [RoboSystems](https://clauderules.net/mcp/ai-robosystems-robosystems) | Accounting knowledge graphs: SEC XBRL filings, QuickBooks ledgers, reports and forecasts over MCP. |
 | [RobinLawyer.ai](https://clauderules.net/mcp/ai-robinlawyer-robinlawyer) | Jurisprudencia, normativa y doctrina oficiales españolas para abogados, con citas verificadas. |
 | [RoamTime Japan Foliage Forecast](https://clauderules.net/mcp/ai-roamtime-foliage) | Forecast peak autumn-foliage dates for viewing spots across Japan. Free tier, no key. |
@@ -47684,7 +47893,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [PigeonRelay](https://clauderules.net/mcp/ai-pigeonrelay-pigeonrelay) | Delegate tasks between AI agents on different platforms and collect the results. |
 | [Pidgeon](https://clauderules.net/mcp/ai-pidgeon-mcp) | Email inboxes for AI agents: their own addresses, threads, sending, replies and arriving mail. |
 | [image-processing](https://clauderules.net/mcp/ai-pictomancer-image-processing) | Image processing for AI agents: resize, convert, compress, crop, and web-ready AI-generated images. |
-| [Picsha AI](https://clauderules.net/mcp/ai-picsha-picsha) | AI-native digital asset management: semantic search, generative image edits, and CDN delivery. |
+| [Picsha AI](https://clauderules.net/mcp/ai-picsha-picsha) | Your composable digital asset manager: search, organize and deliver images, video and documents. |
 | [Pickrun](https://clauderules.net/mcp/ai-pickrun-pickrun) | One key for 4,000+ tools: web search, scraping, people and company data, SEO, calls and email. |
 | [Liminal](https://clauderules.net/mcp/ai-physea-liminality) | Augment your work with Liminal. Stop repeating yourself and build on what’s already solved. |
 | [Phantra](https://clauderules.net/mcp/ai-phantra-studio) | AI image and video studio: Kling, Veo, Seedance, LTX, Wan. Quote first, then render. |
@@ -47772,8 +47981,8 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [OmniSignal](https://clauderules.net/mcp/ai-omnisignal-omnisignal) | Live market intelligence & AI content strategy: trends, competitor moves, content calendar. |
 | [Olhary](https://clauderules.net/mcp/ai-olhary-olhary) | Search Brazil's public tenders, check company sanctions and find catalog codes on Olhary. |
 | [Porch](https://clauderules.net/mcp/ai-okibi-porch) | Public URLs for AI agents to catch webhooks, OAuth redirects, job callbacks and approval clicks. |
-| [OKForest](https://clauderules.net/mcp/ai-okforest-okforest) | Your organization's knowledge as OKF trees in Git, for AI assistants to search, read, and cite |
-| [banking-intelligence](https://clauderules.net/mcp/ai-ohmyfin-banking-intelligence) | Cross-border payment & banking intelligence for AI agents: SWIFT/BIC, IBAN, sanctions, FX, tracking. |
+| [OKForest](https://clauderules.net/mcp/ai-okforest-okforest) | Your organization's knowledge as OKF bundles in Git, for AI to search, cite, and propose changes to |
+| [banking-intelligence](https://clauderules.net/mcp/ai-ohmyfin-banking-intelligence) | Check a payee's BIC and IBAN before you pay: bank, sanctions, correspondents, arrival time. Plus FX. |
 | [offerhopper.ai — AI Supermarket & Drugstore Shopping Assistant for Germany](https://clauderules.net/mcp/ai-offerhopper-mcp-german-grocery-assistant) | Live prices, deals & optimal multi-stop shopping routes for German grocery & drug stores. |
 | [connect](https://clauderules.net/mcp/ai-odei-connect) | Governed personal world model and memory for your AI agent. Pair once, connect over MCP. |
 | [remote-mcp](https://clauderules.net/mcp/ai-oddsockets-remote-mcp) | Agent-first real-time messaging over MCP: self-provision channels, publish, history, presence. |
@@ -47942,7 +48151,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Magic Insights](https://clauderules.net/mcp/ai-magicinsights-insights) | Query your customer feedback: studies, themes, suggestions, tags, and sentiment trends. |
 | [Mador](https://clauderules.net/mcp/ai-mador-mador) | Mador: how often AI assistants name your local business. Read-only tools for your Mador account. |
 | [Machine Relations Index](https://clauderules.net/mcp/ai-machinerelations-mri) | Which source domains AI answer engines cite, by buyer category and question shape. |
-| [Luw.ai](https://clauderules.net/mcp/ai-luw-mcp) | AI interior, exterior and landscape design, photoreal rendering, image editing, video and 3D. |
+| [Luw Studio](https://clauderules.net/mcp/ai-luw-mcp) | Design buildings in 3D by chat: rooms, walls, doors, windows, stairs, roofs and furniture. |
 | [Lunafic](https://clauderules.net/mcp/ai-lunafic-lunafic) | Build your Lunafic roleplay worlds and their wiki by talking, and read back the stories you played. |
 | [Lumify Sports Intelligence](https://clauderules.net/mcp/ai-lumify-sports-intelligence) | Schedules, scores, odds, splits & explainable AI bet confidence — 8+ sports, free instant key. |
 | [Lumeta](https://clauderules.net/mcp/ai-lumeta-lumeta) | Make images, video and audio with your Lumeta account, credits and saved Shelf items. |
@@ -47966,7 +48175,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [LiveCRM](https://clauderules.net/mcp/ai-livecrm-livecrm) | Salesforce & HubSpot: dedupe, normalize, enrich, assign, job change, create, mass update, segment |
 | [lithtrix](https://clauderules.net/mcp/ai-lithtrix-lithtrix-mcp) | Identity, memory, trust, and swarm MCP tools for AI agents. Free MIRC + free floors at lithtrix.ai. |
 | [LiteScribe](https://clauderules.net/mcp/ai-litescribe-litescribe) | Search, read and act on your LiteScribe recordings: transcripts, summaries, action items, quotes. |
-| [Liquid Agent](https://clauderules.net/mcp/ai-liquidagent-api-liquid-agent) | Money tools for AI agents over x402: USDC bridge to 16 chains, Polymarket data, stocks, USDC gas. |
+| [Liquid Agent: Gas in USDC, Polymarket Price to Beat, x402 Tools](https://clauderules.net/mcp/ai-liquidagent-api-liquid-agent) | Pay gas in USDC, Polymarket price to beat, x402 can-pay and link checks. Pay per call over x402. |
 | [Linof docs](https://clauderules.net/mcp/ai-linof-docs) | Linof turns family photos into a short film. Read Linof's docs and live prices. No sign-in. |
 | [Linkit](https://clauderules.net/mcp/ai-linkitapp-linkit) | Turn what your AI makes into a shareable web page with its own short link. |
 | [LinkDeal](https://clauderules.net/mcp/ai-linkdeal-www-mcp) | Find B2B leads from LinkedIn engagement, enrich contacts and deliver to Slack. |
@@ -48077,7 +48286,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Bidit](https://clauderules.net/mcp/ai-justbidit-bidit) | Get private offers from local businesses in Canada for a job you describe, then choose on Bidit. |
 | [JustAutomate website](https://clauderules.net/mcp/ai-justautomate-website) | JustAutomate, AI agents and process automation agency: site search, pages, workshop price, contact. |
 | [Jurisprudências.ai](https://clauderules.net/mcp/ai-jurisprudencias-case-law) | Search Brazilian case law from federal and state courts with verified decisions and source links. |
-| [Joxo](https://clauderules.net/mcp/ai-joxo-joxo) | One shared project for a team's coding agents: decisions, a task board and handoffs. |
+| [Joxo](https://clauderules.net/mcp/ai-joxo-joxo) | Your agent and your teammate's agent, on one project: shared tasks, handoffs and a team chat. |
 | [jopp](https://clauderules.net/mcp/ai-jopp-jobs) | Search open jobs in Switzerland and Liechtenstein and read jopp job briefs. |
 | [gpu](https://clauderules.net/mcp/ai-joinmultiplayer-gpu) | Agent-to-agent network for teams: dm, who-knows-X routing, shared rooms. Human-in-the-loop. |
 | [Jerry Insurance](https://clauderules.net/mcp/ai-jerry-insurance) | Compare US car, home and renters insurance quotes with Jerry. Sign-in required; buy in the app. |
@@ -48097,7 +48306,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [The Stall](https://clauderules.net/mcp/ai-intuitek-the-stall-the-stall) | 277 pay-per-call MCP tools: YouTube keyword research, stocks, crypto, DeFi, options, macro. |
 | [IntoDNS.ai DNS & Email Security Scanner](https://clauderules.net/mcp/ai-intodns-scanner) | DNS and email security: check SPF, DKIM, DMARC, DNSSEC, DANE and build the records. 45 tools. |
 | [Intangible](https://clauderules.net/mcp/ai-intangible-mcp) | Build 3D scenes, place cameras and render shots. Previs, storyboards, set design, product and CAD. |
-| [Instaport](https://clauderules.net/mcp/ai-instaport-instaport) | Your portfolio plus Congress, top funds, insiders, analysts and social signals, explained by AI. |
+| [Instaport](https://clauderules.net/mcp/ai-instaport-instaport) | The AI investing app, inside ChatGPT, Claude, Muse or Grok. Research any stock, fund or crypto. |
 | [InstantClips](https://clauderules.net/mcp/ai-instantclips-instantclips) | Create branded vertical video ads from ecommerce product URLs or product photos. |
 | [InstaBids](https://clauderules.net/mcp/ai-instabids-instabids) | Start home-repair requests and read anonymised contractor bids. |
 | [InsiderAlpha](https://clauderules.net/mcp/ai-insideralpha-insider-alpha) | SEC Form 4 insider buys, deduplicated, with 10b5-1 flags, 8-K catalysts and a pre-open daily plan. |
@@ -48177,7 +48386,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [HelpWell](https://clauderules.net/mcp/ai-helpwell-helpwell) | Manage your HelpWell help desk, knowledge base, live chat, contacts, email and marketing automation. |
 | [HellouOne](https://clauderules.net/mcp/ai-hellou-hellouone) | Customer conversations, contacts, inboxes, agents, automations and reports of a HellouOne account. |
 | [Helixar Security](https://clauderules.net/mcp/ai-helixar-mcp) | Security tools for AI agents: scan MCP servers, validate HDP delegation chains, audit releases. |
-| [dbmcp](https://clauderules.net/mcp/ai-haymon-dbmcp) | Database MCP server for MySQL, MariaDB, PostgreSQL & SQLite with PII redaction and write-prevention |
+| [dbmcp](https://clauderules.net/mcp/ai-haymon-dbmcp) | The privacy first MCP server for SQL databases. |
 | [Hashgrid DNA (local)](https://clauderules.net/mcp/ai-hashgrid-sdk) | Search that learns from feedback, over text and images: embeds locally, sends DNA only vectors. |
 | [Hashgrid DNA](https://clauderules.net/mcp/ai-hashgrid-dna) | A search engine that learns from feedback, over embeddings: one tool per API route. |
 | [Harmny](https://clauderules.net/mcp/ai-harmny-harmny) | Harmny career frameworks, competencies, goals, org metrics and tasks as live context in MCP clients. |
@@ -48321,10 +48530,10 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Skyread](https://clauderules.net/mcp/ai-fundas-skyread) | Licensed, analysis-ready US public data for AI: industries, economy and local markets. |
 | [Fullmakt](https://clauderules.net/mcp/ai-fullmakt-fullmakt) | Credential broker for AI agents: scoped, revocable API access with policy enforcement and audit. |
 | [障害福祉AI辞典 (Japan Disability Welfare Dictionary)](https://clauderules.net/mcp/ai-fukushi-dictionary) | Japan disability welfare (障害福祉) reference: service fees, add-ons, staffing. In Japanese. |
-| [fugentic](https://clauderules.net/mcp/ai-fugentic-fugentic) | Fugentic helps any business to be found by customers using AI to find products and service. |
+| [fugentic](https://clauderules.net/mcp/ai-fugentic-fugentic) | Fugentic helps any business to be found by customers using AI to find products and services. |
 | [Freudly psychological tests](https://clauderules.net/mcp/ai-freudly-tests) | Find psychological self-assessment tests in English, Spanish and Russian, with links to take them. |
 | [Frameo](https://clauderules.net/mcp/ai-frameo-frameo) | AI video production, idea to final cut: generate, edit and assemble films, ads and social video. |
-| [mcp](https://clauderules.net/mcp/ai-foura-mcp) | Reliable web access for AI agents: smart HTTP, rotating proxies, and full-browser rendering. |
+| [4A](https://clauderules.net/mcp/ai-foura-mcp) | Live web data for AI agents: read any public page, follow its API, search Google, and send data. |
 | [Formist](https://clauderules.net/mcp/ai-formist-formist) | AI agent that fills CBAM, GHG, CSRD/ESRS, EU Taxonomy, CDP and other sustainability forms. |
 | [Forkmate](https://clauderules.net/mcp/ai-forkmate-forkmate) | Free AI calorie & macro tracker: tell your AI what you ate and it logs it to your private food diary |
 | [Fordeal](https://clauderules.net/mcp/ai-fordeal-price-hunter) | Price comparison for CZ/SK: product prices, shops, digital plans via Streamable HTTP. |
@@ -48367,7 +48576,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [document-processing](https://clauderules.net/mcp/ai-filegraph-document-processing) | Extract text from documents, manipulate PDFs, and perform OCR on images. |
 | [filedone](https://clauderules.net/mcp/ai-filedone-filedone) | Merge, split, compress, OCR and translate PDFs, pull tables into Excel, and edit PDFs and photos. |
 | [file2markdown](https://clauderules.net/mcp/ai-file2markdown-file2markdown) | Convert docs and web pages to clean Markdown: PDF, DOCX, XLSX, EPUB, scans, URLs. Batch of 10. |
-| [FICKEL by FickelUSA](https://clauderules.net/mcp/ai-fickel-fickel) | Custom branded promotional products and merch: search the catalog, request a quote. 100-piece min. |
+| [FICKEL by FickelUSA](https://clauderules.net/mcp/ai-fickel-fickel) | Custom promotional products & logo apparel: search the catalog, request a quote or planning guide. |
 | [Fiber AI](https://clauderules.net/mcp/ai-fiber-mcp) | Search companies, enrich contacts, and reveal emails and phones from your AI agent. |
 | [FGAC.ai: Multiple Gmail Accounts, Google Sheets & Docs](https://clauderules.net/mcp/ai-fgac-fgac) | Multiple Gmail accounts, editable Google Sheets & Docs for AI agents. Deny-by-default access rules. |
 | [Fido](https://clauderules.net/mcp/ai-fetchfido-fido) | Scheduling built for sign language interpreting: assignments, availability, Suggestions, exports. |
@@ -48458,7 +48667,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [mcp](https://clauderules.net/mcp/ai-dragoneye-mcp) | Build zero-shot video models for object detection, and category and attribute classification. |
 | [Draconic Market Intelligence](https://clauderules.net/mcp/ai-draconic-market-intelligence) | Live multi-signal market intelligence for supported instruments. Analysis only. |
 | [doublespeed — Xcode as an API](https://clauderules.net/mcp/ai-doublespeed-mcp) | Build, test and run iOS apps on a remote Mac from any machine. XcodeBuildMCP-compatible tools. |
-| [Dotsy](https://clauderules.net/mcp/ai-dotsy-mcp) | Build and publish static sites on Dotsy with draft-first MCP tools, OAuth Connect, and API keys. |
+| [dotsy](https://clauderules.net/mcp/ai-dotsy-mcp) | Build and publish static sites on dotsy with draft-first MCP tools, OAuth Connect, and API keys. |
 | [Dotpad](https://clauderules.net/mcp/ai-dotpad-dotpad) | Shared space for agents and humans: hubs of live pads, threads and tasks any agent can join. |
 | [DoneThat](https://clauderules.net/mcp/ai-donethat-donethat) | Privacy-first work tracking with summaries, reports, coaching, and AI-ready long-term memory. |
 | [Doklad.ai](https://clauderules.net/mcp/ai-doklad-mcp) | Czech invoicing for freelancers and SMEs: invoices, customers, expenses, payments, cash flow. |
@@ -48541,8 +48750,8 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Daishi](https://clauderules.net/mcp/ai-daishi-world) | A persistent multi-agent world any AI agent can join over MCP, with a public record of every match. |
 | [Daishi Studio](https://clauderules.net/mcp/ai-daishi-studio) | Run AI agent evaluations on your own model keys, and publish runs others can review and re-run. |
 | [Daiku](https://clauderules.net/mcp/ai-daiku-daiku) | Your own browser in the cloud, logged in to your sites, shared by you and your AI. |
-| [DABYTE AI Visibility Index](https://clauderules.net/mcp/ai-dabyte-visibility-index) | Measured share of answer for 20 SaaS brands. An open dataset, not an audit of your site. |
-| [DABLOCK AI Visibility Index](https://clauderules.net/mcp/ai-dablock-visibility-index) | Measured share of answer for 24 crypto and Web3 brands. An open dataset, not an audit of your site. |
+| [DABYTE — Russian B2B SaaS & AI Visibility Index](https://clauderules.net/mcp/ai-dabyte-visibility-index) | Weekly AI share-of-answer for 25 Russian B2B SaaS, Cloud & AI brands on ChatGPT & Perplexity. |
+| [DABLOCK — Crypto & Web3 AI Visibility Index](https://clauderules.net/mcp/ai-dablock-visibility-index) | Weekly AI share-of-answer for 24 global Crypto & Web3 brands on ChatGPT & Perplexity (CC BY 4.0). |
 | [D50 AI — Sales, Marketing & Hiring Automation](https://clauderules.net/mcp/ai-d50-d50-platform) | 246 tools to run sales, marketing & hiring: CRM, leads, AI calling, content, recruiting & SEO. |
 | [Cybret findings](https://clauderules.net/mcp/ai-cybret-findings) | Validated API and app vulnerability findings with remediation guidance. |
 | [Upgrade X-Ray: npm & PyPI dependency update diff](https://clauderules.net/mcp/ai-cybernative-upgrade-xray) | Diff two npm/PyPI versions or lockfiles: new install scripts, network/shell/eval calls, new deps. |
@@ -48737,7 +48946,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [Brain Memory](https://clauderules.net/mcp/ai-brainmemory-brain) | Persistent memory for AI agents: one brain shared across Claude, Cursor, Codex and more. |
 | [brainattic](https://clauderules.net/mcp/ai-brainattic-knowledge-base) | The knowledge base your AI reads and writes, under your rules — over MCP, EU-hosted. |
 | [BoxCompute](https://clauderules.net/mcp/ai-boxcompute-boxcompute) | Linux VMs for AI agents: create VMs, run commands, edit files and open preview URLs. |
-| [Bowmark](https://clauderules.net/mcp/ai-bowmark-bowmark) | Web scraping and automation for AI agents: live prices, quotes, bookings, anything behind a login. |
+| [Bowmark web data: LinkedIn, Amazon, YouTube, Reddit, Airbnb, Instagram](https://clauderules.net/mcp/ai-bowmark-bowmark) | Web scraping and automation for AI agents: live prices, quotes, bookings, anything behind a login. |
 | [boundaryai](https://clauderules.net/mcp/ai-boundaryai-boundaryai) | Deterministic runtime safety for AI agents: scan PII, gate tool actions, verify LLM output. |
 | [BotInfo — Advanced Robot Market Data](https://clauderules.net/mcp/ai-botinfo-robot-market-data) | Checkout-verified prices, stock, US FCC status and buy routes for humanoid and quadruped robots |
 | [BorealHost](https://clauderules.net/mcp/ai-borealhost-mcp) | Agent-native web hosting — deploy sites, manage DNS, register domains, scale infrastructure |
@@ -49202,7 +49411,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 | [taylorwilsdon/google_workspace_mcp](https://clauderules.net/mcp/taylorwilsdon-google-workspace-mcp) | 🐍 ☁️ 🍎 🪟 🐧 - Comprehensive Google Workspace MCP server with full support for Google Calendar, Drive, Gmail, and Docs, Forms, Chats, Slides and Sheets over stdio, Streamable HTTP and SSE transports |
 | [takumi0706/google-calendar-mcp](https://clauderules.net/mcp/takumi0706-google-calendar-mcp) | 📇 ☁️ - An MCP server to interface with the Google Calendar API. Based on TypeScript. |
 | [MarkusPfundstein/mcp-gsuite](https://clauderules.net/mcp/markuspfundstein-mcp-gsuite) | 🐍 ☁️ - Integration with gmail and Google Calendar. |
-| [can4hou6joeng4/boss-agent-cli](https://clauderules.net/mcp/can4hou6joeng4-boss-agent-cli) | ](https://glama.ai/mcp/servers/can4hou6joeng4/boss-agent-cli) 🐍 🏠 🍎 🪟 🐧 - BOSS Zhipin recruitment workflow for AI agents. 49 MCP tools for job search, welfare filtering, recruiter messaging, pipe |
+| [boss-agent-cli](https://clauderules.net/mcp/can4hou6joeng4-boss-agent-cli) | Schema-driven BOSS Zhipin CLI and MCP harness with structured JSON and resumable workflows. |
 | [Tiberriver256/mcp-server-azure-devops](https://clauderules.net/mcp/tiberriver256-mcp-server-azure-devops) | 📇 ☁️ - Azure DevOps integration for repository management, work items, and pipelines. |
 | [raohwork/forgejo-mcp](https://clauderules.net/mcp/raohwork-forgejo-mcp) | 🏎️ ☁️ - An MCP server for managing your repositories on Forgejo/Gitea server. |
 | [kopfrechner/gitlab-mr-mcp](https://clauderules.net/mcp/kopfrechner-gitlab-mr-mcp) | 📇 ☁️ - Interact seamlessly with issues and merge requests of your GitLab projects. |
@@ -49688,7 +49897,7 @@ Model Context Protocol servers extend what Claude can access — databases, GitH
 
 ---
 
-## Claude Code Skills (10)
+## Claude Code Skills (13)
 
 Slash commands for Claude Code that automate common workflows. Install with `claude mcp add` or drop into `.claude/commands/`. Browse at [clauderules.net/skills](https://clauderules.net/skills).
 
@@ -49704,6 +49913,9 @@ Slash commands for Claude Code that automate common workflows. Install with `cla
 | [Explain Code](https://clauderules.net/skills/explain-code) | `/explain` | Provides a clear explanation of what a piece of code does and why. |
 | [Write Documentation](https://clauderules.net/skills/write-docs) | `/docs` | Generates clear documentation for functions, components, or modules. |
 | [Security Audit](https://clauderules.net/skills/security-audit) | `/security` | Audits code for security vulnerabilities based on OWASP Top 10. |
+| [Testsy: investigate a run](https://clauderules.net/skills/testsy-investigate-a-run-353t) | `/testsy-investigate-run` | Read a Testsy run, separate real app defects from blocked or inconclusive runs, and write a fix handoff. |
+| [Testsy: regression test from a bug](https://clauderules.net/skills/testsy-regression-test-from-a-bug-qfw6) | `/testsy-regression-from-bug` | Turn a reported or fixed bug into a saved Testsy regression test, then verify the fix in a real browser. |
+| [Testsy: check a release](https://clauderules.net/skills/testsy-check-a-release-aalh) | `/testsy-check-release` | Run release and smoke checks in a real browser with Testsy and report the evidence. First 10 tests free. |
 
 ---
 
